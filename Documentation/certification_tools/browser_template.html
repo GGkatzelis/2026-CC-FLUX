@@ -38,7 +38,13 @@ summary::-webkit-details-marker{display:none}summary .n{color:var(--mut);font-we
 .b-na{background:var(--panel2);color:var(--mut);opacity:.8}
 .b-partial{background:rgba(242,181,68,.16);color:var(--warn)}
 .b-ord{background:rgba(62,207,142,.13);color:var(--ok)}.b-noord{background:rgba(255,107,107,.12);color:var(--bad)}
-.opdf a.file{font-size:11px;margin-left:2px;opacity:.85}
+.orders{flex-basis:100%;margin:5px 0 3px;padding:2px 0 2px 10px;border-left:2px solid var(--edge);display:flex;flex-direction:column;gap:6px}
+.ord{display:flex;flex-direction:column;gap:1px}
+.ordhd{display:flex;gap:9px;align-items:baseline;flex-wrap:wrap}
+.ordno{color:var(--ok);font-weight:700;font-size:13px}
+.ordno.weak{color:var(--warn)}
+.ordwhy{font-size:10px;color:var(--mut);text-transform:uppercase;letter-spacing:.03em}
+.orddocs{display:flex;flex-direction:column;align-items:flex-start;gap:1px;margin-left:14px}
 .devhdr{font-size:11px;font-weight:700;margin:10px 0 2px;text-transform:uppercase;letter-spacing:.04em}
 .devhdr.ok{color:var(--ok)}.devhdr.warn{color:var(--warn)}.devhdr .n{opacity:.7}
 a.file{color:var(--acc);cursor:pointer;text-decoration:none;border-bottom:1px dashed var(--acc);font-size:13px}
@@ -113,15 +119,28 @@ window.openFile=openFile;
 function esc(s){return (s||'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));}
 function hl(s){if(!query)return esc(s);const i=(s||'').toLowerCase().indexOf(query);if(i<0)return esc(s);
   return esc(s.slice(0,i))+'<mark>'+esc(s.slice(i,i+query.length))+'</mark>'+esc(s.slice(i+query.length));}
-function fileLink(f){return '<a class="file'+(f.ok?'':' broken')+'" onclick="openFile(this.dataset.p)" data-p="'+f.rel.replace(/"/g,'&quot;')+'" title="'+(f.ok?f.rel:'MISSING: '+f.rel)+'">'+esc(f.label)+'<span class="x">'+f.ext+'</span></a>'+(f.ok?'':' <span class="badge b-missing">missing</span>');}
+function fileExt(f){const l=f.label||'';return (f.ext||(l.indexOf('.')>=0?l.split('.').pop():'')||'').toLowerCase();}
+function fileLink(f){return '<a class="file'+(f.ok?'':' broken')+'" onclick="openFile(this.dataset.p)" data-p="'+f.rel.replace(/"/g,'&quot;')+'" title="'+(f.ok?f.rel:'MISSING: '+f.rel)+'">'+esc(f.label)+'<span class="x">'+esc(fileExt(f))+'</span></a>'+(f.ok?'':' <span class="badge b-missing">missing</span>');}
 function badge(s){const m={signed:'signed',present:'present',missing:'datasheet missing',ok:'datasheet',note:'no datasheet',none:'no ref',partial:'partial',na:'n/a'};return '<span class="badge b-'+s+'">'+(m[s]||s)+'</span>';}
 function match(t){return !query||(t||'').toLowerCase().includes(query);}
-const PT={'order copy':'copy','delivery note':'note','offer':'offer','content':'doc','terms':'agb','invoice':'inv'};
-function orderPdfs(o){return o.pdfs.map(p=>'<a class="file'+(p.ok?'':' broken')+'" onclick="openFile(this.dataset.p)" data-p="'+p.rel.replace(/"/g,'&quot;')+'" title="'+esc(p.label)+'">'+(PT[p.type]||p.type)+'</a>').join(' ');}
-function orderBadges(c){
+// Per-component orders: the order number (green) with its actual documents
+// listed underneath by real filename. A product-only (weaker) match is amber
+// so a possibly-wrong link is easy to spot.
+const WHY={'id':'ID match','part-no':'part-no match','manual':'confirmed','product':'name match'};
+function orderBlock(c){
   if(!c.orders||!c.orders.length) return '<span class="badge b-noord">no order</span>';
-  return c.orders.map(o=>{const strong=(o.why==='id'||o.why==='part-no'||o.why==='manual');
-    return '<span class="badge '+(strong?'b-ord':'b-partial')+'" title="'+esc((o.manufacturer||'')+' '+(o.description||'')+'  ['+o.why+' match]')+'">ord '+esc(o.no.slice(0,12))+'</span>'+(o.pdfs.length?' <span class="opdf">'+orderPdfs(o)+'</span>':'');}).join(' &nbsp;');
+  return '<div class="orders">'+c.orders.map(o=>{
+    const strong=(o.why==='id'||o.why==='part-no'||o.why==='manual');
+    const docs=(o.pdfs&&o.pdfs.length)
+      ? o.pdfs.map(fileLink).join('')
+      : '<span class="cmeta">'+esc((o.description||'').slice(0,90)||'no document filed (order-list entry)')+'</span>';
+    const meta=[o.manufacturer,o.delivered].filter(Boolean).map(x=>esc(x)).join(' · ');
+    return '<div class="ord"><div class="ordhd">'
+      +'<span class="ordno'+(strong?'':' weak')+'">'+hl(o.no)+'</span>'
+      +'<span class="ordwhy" title="why this order is linked to the component">'+esc(WHY[o.why]||o.why||'')+'</span>'
+      +(meta?'<span class="cmeta">'+meta+'</span>':'')
+      +'</div><div class="orddocs">'+docs+'</div></div>';
+  }).join('')+'</div>';
 }
 
 function paintNav(){document.getElementById('nav').innerHTML=DOSS.map((d,i)=>{
@@ -133,7 +152,11 @@ function meter(l,a,b,ok){const p=b?Math.round(100*a/b):0;return '<div class="met
 function section(t,c,inner,open){return '<details '+(open?'open':'')+'><summary>'+t+' <span class="n">'+c+'</span></summary><div class="body">'+(inner||'<div class="empty">none</div>')+'</div></details>';}
 
 function paintAllOrders(d){
-  let h='<div class="rackhead"><h2>All orders</h2><span class="mut">'+d.all_orders.length+' orders · searches inside order text (type any part number, e.g. DDR-60G, TSW030, SRV2KRIRK)</span></div>';
+  const hint=d.rack==='ZLT / Zeppelin'
+    ? 'services &amp; payments to the integrator (certification, feasibility study, Zeppelin shipments) — kept out of the component (BOM) matching'
+    : 'searches inside order text (type any part number, e.g. DDR-60G, TSW030, SRV2KRIRK)';
+  let h='<div class="rackhead"><h2>'+esc(d.title)+'</h2><span class="mut">'+d.all_orders.length+' orders · '+hint+'</span></div>';
+  if(d.master_file) h+='<div class="row" style="margin:4px 0 2px"><span class="cmeta">master order list:&nbsp;</span>'+fileLink(d.master_file)+'</div>';
   const list=d.all_orders.filter(o=>!query||match(o.no)||match(o.manufacturer)||match(o.description)||match(o.folder_name)||match(o.text)||(o.linked||[]).some(x=>match(x)));
   h+='<div class="mut" style="margin:6px 0">'+list.length+' match'+(list.length===1?'':'es')+'</div>';
   h+=list.slice(0,400).map(o=>{
@@ -200,7 +223,7 @@ function paint(){
       return true;});
     const inner=comps.length?comps.map(c=>{
       const files=c.ds_files.map(fileLink).join(' &nbsp; ');
-      return '<div class="row"><span class="cid">'+hl(c.id)+'</span><span class="ctype">'+hl(c.type)+(c.manufacturer?' <span class="cmeta">&middot; '+hl(c.manufacturer)+'</span>':'')+'</span><span class="cmeta">x'+esc(c.qty||'')+'</span>'+badge(c.ds_status)+(files?'<span class="ctype">'+files+'</span>':'')+'<span class="ctype">'+orderBadges(c)+'</span></div>';}).join(''):'<div class="empty">no components match</div>';
+      return '<div class="row"><span class="cid">'+hl(c.id)+'</span><span class="ctype">'+hl(c.type)+(c.manufacturer?' <span class="cmeta">&middot; '+hl(c.manufacturer)+'</span>':'')+'</span><span class="cmeta">x'+esc(c.qty||'')+'</span>'+badge(c.ds_status)+(files?'<span class="ctype">'+files+'</span>':'')+orderBlock(c)+'</div>';}).join(''):'<div class="empty">no components match</div>';
     h+=section('Components (BOM)',comps.length+(comps.length!==d.components.length?' / '+d.components.length:''),inner,!!query||filt.size>0);
   } else if(!d.is_general){
     h+=section('Components (BOM)',0,'<div class="empty">No structured part list for this instrument. '+esc(d.newer||'')+'</div>');

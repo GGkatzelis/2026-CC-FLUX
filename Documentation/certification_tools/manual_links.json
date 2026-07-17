@@ -1,9 +1,5 @@
 {
   "_comment": "User-confirmed component -> order-number links (baked by build_orders.py, shown with a 'manual' badge). Add pairs here as you verify more in the 'All orders' view.",
-  "MRV1-18": "42368923",
-  "MRV1-26": "42368923",
-  "MRV1-34": "42368923",
-  "MRV1-42": "42368923",
   "MRV2-10": "42358787",
   "MRV2-11": "42355544"
 }

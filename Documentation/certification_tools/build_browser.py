@@ -126,6 +126,12 @@ GENERAL = {
     "files":[f"{I}/00_overview/Signal Caution/2026_06_29_Signal_Caution_final.pdf"]},
    {"name":"Pilot checklist",
     "files":[f"{I}/00_overview/Cabin/documents/Pilot_checklist_start.xlsx"]},
+   {"name":"Power measurement (Strommessung)",
+    "dir":f"{I}/general/documents/Strommessungen"},
+   {"name":"Risk analysis (Risikobeurteilung)",
+    "files":[f"{I}/general/documents/risk analysis/Risikobeurteilung_Racks_0.8.docx"]},
+   {"name":"Noseboom inlets (datasheets)",
+    "dir":f"{I}/09_Nose_boom_inlets/datasheets"},
  ]}
 
 DOC_PARTS = [("001 Kurzbeschreibung","001",["kurzbeschreib","brief"]),

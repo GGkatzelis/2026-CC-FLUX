@@ -38,11 +38,24 @@ OO = "Offers_Orders"
 # Instrument comes from the second path segment (e.g. Instruments/07_koh/...).
 DELIVERY_ROOTS = ["Instruments/07_koh/Lieferscheine"]
 
+# ZLT / Zeppelin orders: payments & services to the integrator (certification,
+# feasibility study, Zeppelin-placed shipments) rather than rack components.
+# They get their OWN section and are kept OUT of BOM component matching, where
+# their scanned-PDF text otherwise produces spurious part-number hits.
+ZLT_FOLDER_MARKERS = ("00_general/certification", "00_general/machbarkeitsstudie",
+                      "zeppelin shipments")
+def is_zlt_order(folder_rel, manufacturer):
+    f = (folder_rel or "").lower()
+    if any(m in f for m in ZLT_FOLDER_MARKERS): return True
+    m = (manufacturer or "").strip().lower()
+    return m == "zlt" or m.startswith("zlt ") or m == "zeppelin"
+
 def ap(rel): return os.path.join(BASE, rel.replace("/", os.sep))
 def rel(absp): return os.path.relpath(absp, BASE).replace(os.sep, "/")
 def squash(s): return re.sub(r"[^a-z0-9]", "", str(s).lower())
 
 INSTR_FOLDER = {"01_miro":"MIRO","02_mr_vocus_1":"MRV1","02_mr_vocus_2":"MRV2",
+                "02_1_gc-sampler":"MRV2",   # GC-Sampler lives inside the MRV2 (VOCUS 2) rack
                 "07_koh":"koH","13_hatchbox":"hatchbox"}
 ID_RE = re.compile(r"\b(MIRO|MRV1|MRV2|MRV|HBX|KOH)[-_ ]?(\d+)", re.I)
 def comp_ids(*texts):
@@ -165,7 +178,11 @@ def scan_orders(xlsx_idx, xlsx_rows):
             elif os.path.abspath(parent) == os.path.abspath(root):
                 key = ("tok", lead_token(f) or f)
             else:
-                key = ("dir", parent)
+                # Split a purchase folder into one order PER order-number found at
+                # the start of the filename (each PDF usually carries its own PO
+                # number). Files with no detectable number stay grouped by folder.
+                lt = lead_token(f)
+                key = ("ord", lt) if lt else ("dir", parent)
             groups.setdefault(key, []).append(full)
     # delivery-note trees (order number lives in the filename)
     for droot in DELIVERY_ROOTS:
@@ -188,7 +205,7 @@ def scan_orders(xlsx_idx, xlsx_rows):
         instrument = INSTR_FOLDER.get(top, "general")
         # order number: most frequent leading token
         toks = [lead_token(n) for n in names if lead_token(n)]
-        if kind in ("zep", "ls"):
+        if kind in ("zep", "ls", "ord"):
             ono = kv
         else:
             ono = max(set(toks), key=toks.count) if toks else (kv if kind == "tok" else folder_name)
@@ -219,6 +236,7 @@ def scan_orders(xlsx_idx, xlsx_rows):
                        "folder_name": folder_name, "manufacturer": manu,
                        "description": desc, "price": meta.get("price", ""),
                        "delivered": meta.get("delivered", ""), "use": meta.get("use", ""),
+                       "zlt": is_zlt_order(rel(folder), manu),
                        "pdfs": pdfs, "comp_ids": sorted(cids), "text": srch,
                        "_pn": pn, "_nm": nm, "_hay": hay})
     # order-number tokens already covered by a filed PDF group
@@ -232,7 +250,8 @@ def scan_orders(xlsx_idx, xlsx_rows):
         orders.append({"no": row["no"], "instrument": row["instrument"], "folder": "",
                        "folder_name": "", "manufacturer": row["manufacturer"],
                        "description": row["description"], "price": row["price"],
-                       "delivered": row["delivered"], "use": row["use"], "pdfs": [],
+                       "delivered": row["delivered"], "use": row["use"],
+                       "zlt": is_zlt_order("", row["manufacturer"]), "pdfs": [],
                        "comp_ids": sorted(comp_ids(row["description"], row["use"])),
                        "text": re.sub(r"\s+", " ", row["description"])[:700],
                        "_pn": pn_tokens(row["description"], row["manufacturer"]),
@@ -258,6 +277,7 @@ def link(components_by_rack, orders):
             c["orders"] = []
     for o in orders:
         o["linked"] = []
+        if o.get("zlt"): continue          # ZLT/Zeppelin service orders: never link to BOM
         for rk, comps in components_by_rack.items():
             # only match orders to same instrument or general
             if o["instrument"] not in (rk, "general"): continue
@@ -314,19 +334,31 @@ link(comps_by, orders)
 OKEYS = ("no","instrument","folder_name","manufacturer","description",
          "delivered","price","pdfs","comp_ids","linked","text")
 for d in racks:
-    d_orders = [o for o in orders if o["instrument"] == d["rack"]
-                or any(l.startswith(d["rack"] + ":") for l in o.get("linked", []))]
+    d_orders = [o for o in orders if not o.get("zlt") and
+                (o["instrument"] == d["rack"]
+                 or any(l.startswith(d["rack"] + ":") for l in o.get("linked", [])))]
     d["orders"] = [{k: o.get(k) for k in OKEYS} for o in d_orders]
     n = len(d.get("components", []))
     matched = sum(1 for c in d.get("components", []) if c.get("orders"))
     d["meters"]["ordered"] = matched
     d["meters"]["n_orders"] = len(d_orders)
 
+# dedicated ZLT / Zeppelin orders section (services & payments to the integrator)
+zlt_orders = [o for o in orders if o.get("zlt")]
+racks.append({"rack": "ZLT / Zeppelin", "title": "ZLT / Zeppelin orders", "drawing": "",
+              "status": f"{len(zlt_orders)} orders", "is_index": True, "newer": None,
+              "docs": [], "drawings": [], "lists": [], "components": [], "deviations": [],
+              "orders_dir": None, "meters": {}, "partlist_ver": "",
+              "all_orders": [{k: o.get(k) for k in OKEYS} for o in zlt_orders]})
+
 # searchable "All orders" index (every order, full text) as a pseudo-rack
+_zx = ap("Offers_Orders/Zeppelin_Orders.xlsx")
+master_file = {"label": os.path.basename(_zx), "rel": rel(_zx),
+               "ext": "xlsx", "ok": os.path.exists(_zx)}
 racks.append({"rack": "All orders", "title": "All orders (searchable)", "drawing": "",
               "status": f"{len(orders)} orders", "is_index": True, "newer": None,
               "docs": [], "drawings": [], "lists": [], "components": [], "deviations": [],
-              "orders_dir": None, "meters": {}, "partlist_ver": "",
+              "orders_dir": None, "meters": {}, "partlist_ver": "", "master_file": master_file,
               "all_orders": [{k: o.get(k) for k in OKEYS} for o in orders]})
 
 # clean private fields from global orders.json
