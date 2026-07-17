@@ -15,9 +15,40 @@ CC-FLUX orders builder + linker  (run AFTER build_browser.py).
 
     <repo>/.venv/Scripts/python.exe build_orders.py
 """
-import openpyxl, os, re, json, sys, warnings
+import openpyxl, os, re, json, sys, warnings, hashlib
 warnings.simplefilter("ignore")
 sys.stdout.reconfigure(encoding="utf-8")
+
+_HASH = {}
+def file_hash(absp):
+    """Content hash (size-keyed cache) to spot the same document filed under
+    several folders / under different names."""
+    try: st = os.path.getsize(absp)
+    except OSError: return None
+    k = (absp, st)
+    if k in _HASH: return _HASH[k]
+    h = hashlib.md5()
+    try:
+        with open(absp, "rb") as f:
+            for chunk in iter(lambda: f.read(1 << 16), b""): h.update(chunk)
+    except OSError: return None
+    _HASH[k] = h.hexdigest(); return _HASH[k]
+
+def dedup_paths(paths):
+    """Drop duplicate copies of a document filed in several folders, keeping the
+    first (sorted) copy. A duplicate = byte-identical content, OR the same
+    filename and size (a re-saved copy that differs only by PDF metadata)."""
+    out, seen_hash, seen_ns = [], set(), set()
+    for p in paths:
+        hh = file_hash(p)
+        try: sz = os.path.getsize(p)
+        except OSError: sz = -1
+        ns = (os.path.basename(p).lower(), sz)
+        if (hh is not None and hh in seen_hash) or ns in seen_ns: continue
+        if hh is not None: seen_hash.add(hh)
+        seen_ns.add(ns)
+        out.append(p)
+    return out
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CFG = json.load(open(os.path.join(HERE, "config.json"), encoding="utf-8"))
@@ -195,7 +226,7 @@ def scan_orders(xlsx_idx, xlsx_rows):
                 key = ("ls", nums[0]) if nums else ("ls", os.path.splitext(f)[0])
                 groups.setdefault(key, []).append(os.path.join(dp, f))
     for (kind, kv), paths in groups.items():
-        paths = sorted(paths)
+        paths = dedup_paths(sorted(paths))   # collapse the same file filed in >1 folder
         names = [os.path.basename(p) for p in paths]
         folder = os.path.dirname(paths[0])
         folder_name = os.path.basename(folder)
@@ -321,13 +352,39 @@ def link(components_by_rack, orders):
             c["orders"] = list(seen.values())[:4]
             for k in ("_id", "_pn", "_nm", "_nmfull", "_sub"): c.pop(k, None)
 
+# ---- cross-order de-duplication ----
+def dedup_across_orders(orders):
+    """A document filed in several places (e.g. a COTEK offer under both the MIRO
+    and MRV2 folders, or the same file under a different name) should appear in ONE
+    order only. Real PO-numbered orders claim their documents first; numberless
+    folder-name groups yield. Orders left with nothing (pure duplicates) are dropped."""
+    def pri(o): return 0 if re.match(r"^(PR\d|\d{5,}|ZLT-)", str(o["no"])) else 1
+    claimed_h, claimed_ns = set(), set()
+    for o in sorted(orders, key=pri):
+        o["_had"] = len(o["pdfs"]); keep = []
+        for p in o["pdfs"]:
+            absp = ap(p["rel"]); hh = file_hash(absp)
+            try: sz = os.path.getsize(absp)
+            except OSError: sz = -1
+            ns = (os.path.basename(p["rel"]).lower(), sz)
+            if (hh and hh in claimed_h) or ns in claimed_ns: continue
+            if hh: claimed_h.add(hh)
+            claimed_ns.add(ns); keep.append(p)
+        o["pdfs"] = keep
+    kept = [o for o in orders if not (o.get("_had") and not o["pdfs"])]
+    for o in kept: o.pop("_had", None)
+    return kept
+
 # ---- run ----
 data = json.load(open(DATA_JSON, encoding="utf-8"))
 racks = data["racks"] if isinstance(data, dict) else data
 racks = [r for r in racks if not r.get("is_index")]   # idempotent: drop prior 'All orders' index
 comps_by = {d["rack"]: d.get("components", []) for d in racks}
 xlsx_idx, xlsx_rows = load_xlsx()
-orders = scan_orders(xlsx_idx, xlsx_rows)
+orders = dedup_across_orders(scan_orders(xlsx_idx, xlsx_rows))
+# drop artifact orders with no documents AND no real PO number (e.g. "MIRO_RACK");
+# xlsx-only rows keep a real order number, so they survive.
+orders = [o for o in orders if o["pdfs"] or re.match(r"^(PR\d|\d{5,}|ZLT-)", str(o["no"]))]
 link(comps_by, orders)
 
 # per-instrument orders list + meters

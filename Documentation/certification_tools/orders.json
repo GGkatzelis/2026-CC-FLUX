@@ -337,12 +337,6 @@
     "label": "42372103_Lieferschein.pdf",
     "rel": "Offers_Orders/00_general/Auffangmatten/42372103_Lieferschein.pdf",
     "ok": true
-   },
-   {
-    "type": "delivery note",
-    "label": "42372103_Lieferschein.pdf",
-    "rel": "Offers_Orders/00_general/RAW Universalflies/42372103_Lieferschein.pdf",
-    "ok": true
    }
   ],
   "comp_ids": [],
@@ -608,12 +602,6 @@
     "type": "order copy",
     "label": "42387478_Bestellkopie.pdf",
     "rel": "Offers_Orders/QM/Werkzeug/42387478_Bestellkopie.pdf",
-    "ok": true
-   },
-   {
-    "type": "content",
-    "label": "42387478_Kalibrierter_Drehmomentschlüssel.pdf",
-    "rel": "Offers_Orders/QM/Werkzeug/42387478_Kalibrierter_Drehmomentschlüssel.pdf",
     "ok": true
    },
    {
@@ -980,12 +968,6 @@
     "label": "42383910_Bestellkopie.pdf",
     "rel": "Offers_Orders/01_MIRO/2025/42383910_Bestellkopie.pdf",
     "ok": true
-   },
-   {
-    "type": "delivery note",
-    "label": "42383910_Lieferschein.pdf",
-    "rel": "Offers_Orders/01_MIRO/2025/42383910_Lieferschein.pdf",
-    "ok": true
    }
   ],
   "comp_ids": [],
@@ -1022,12 +1004,6 @@
     "type": "order copy",
     "label": "42395123_Bestellkopie.pdf",
     "rel": "Offers_Orders/00_general/Kleinteile_Stecker_etc/42395123_Bestellkopie.pdf",
-    "ok": true
-   },
-   {
-    "type": "order copy",
-    "label": "42395123_Bestellkopie.pdf",
-    "rel": "Offers_Orders/00_general/Spannungsstecker/42395123_Bestellkopie.pdf",
     "ok": true
    },
    {
@@ -1249,72 +1225,6 @@
   "text": "Lueftungsgitter MRV1_2 Farnell EBM-PAPST 4414/2HHP AXIALLÜFTER 119MM, 24V + Fingerschutz E3600802 Lieferschein Farnell ANAVNET COMPANY FORSCHUNGSZENTRUMJUELICH FORSCHUNGSZENTRUMJUELICH Farnell GmbH GMBH GMBH Im Technologiepark 2 - 8, F-BK EVAPFANNERSTILL 85586Poing LEO-BRANDT-STRASSE 52425JUELICH Deutschland 52428JUELICH 623. Tel: +49 (0)8961 393939 Lieferadresse Rechnungsadresse Email: verkauf@farnell.com IhreAuftragsnummer Lieferscheinnummer www.farnell.com 1930OBUINSP 6100072439 5360396 Bestellung erteilt von Kundennr. INTERNALUSEONLY: Datum 750608 FRAUEVAPFANNERSTILL DespatchNumber 01/07/2026 Seite: Lieferhinweise Unsere Auftragsnr. Land der Ausfuhr: GB 1991-7053/01 PRIORITY OBU DUK15360",
   "linked": [
    "MRV1:MRV1-2"
-  ]
- },
- {
-  "no": "PR1111924_6100065523",
-  "instrument": "MRV2",
-  "folder": "Offers_Orders/00_general/Lueftungsgitter MRV1_2",
-  "folder_name": "Lueftungsgitter MRV1_2",
-  "manufacturer": "Farnell",
-  "description": "Farnell EBM-Papst LZ30-4 Gitter für Lüfter, 119mm, STAHL E3600803",
-  "price": "20.86",
-  "delivered": "2026-03-13",
-  "use": "ZEPPELIN: MRV1 & MRV2",
-  "zlt": false,
-  "pdfs": [
-   {
-    "type": "content",
-    "label": "PR1111924_6100065523_EBM_Papst LZ30-4.pdf",
-    "rel": "Offers_Orders/00_general/Lueftungsgitter MRV1_2/PR1111924_6100065523_EBM_Papst LZ30-4.pdf",
-    "ok": true
-   }
-  ],
-  "comp_ids": [
-   "MRV1-2"
-  ],
-  "text": "Lueftungsgitter MRV1_2 Farnell EBM-Papst LZ30-4 Gitter für Lüfter, 119mm, STAHL E3600803 Lieferschein FORSCHUNGSZENTRUM JUELICH GMBH WESOLEK, CHRISTIAN LEO-BRANDT-STRASSE 52428 JUELICH 912 FORSCHUNGSZENTRUM JUELICH GMBH F-BK 52425 JUELICH Farnell »MtWSIM^Ü^SSf Farnell GmbH Im Technologiepark 2-8, 85586 Poing Deutschland Tel: Lleferadresse Rechnungsadresse +49 (0)89 61 39 39 39 Ihre Auftragsnummer 1111111111111111111111111 6100065523 Bestellung erteilt von HERRN CHRISTIAN WESOLEK Lieferhinweise PRIORITYOBU Kundennr. 750608 Unsere Auftragsnr. 1849-8963/01 Lieferscheinnummer 4581303 INTERNAL USE ONLY; Desoatch Number DUK14581303 Email: verkauf@farnell.com www.farnell.com 19300BUINSP Datum 13/03",
-  "linked": [
-   "MRV2:MRV2-Rack-9",
-   "MRV2:MRV2-F-Signal",
-   "MRV2:MRV2-18-Noseboom MRV2-18-MIRO/PICARRO MRV2-18-MRV1 MRV2-18-MRV2-GC MRV2-18-koh",
-   "MRV2:F-Heating-Noseboom (3AT) F-heating-MIRO&PICARRO (500mAT) F-heating-MRV1 (1AT) F-heating-MRV2-GC (2AT) F-heating-koh (3AT) F-PID-Noseboom (1AT) F-PID-MIRO&PICARRO (1AT) F-PID-MRV1 (1AT) F-PID-MRV2-GC (1AT) F-PID-koh (1AT)",
-   "MRV2:MRV2-18-Rack-J-Noseboom MRV2-18-Rack-J-MIRO/PICARRO MRV2-18-Rack-J-MRV1 MRV2-18-Rack-J-MRV2-GC MRV2-18-Rack-J-koh",
-   "MRV2:koh-power-AC-MRV2-Rack-J39 koh-power-AC-MRV2-Rack-J40 MRV1-power-AC-MRV2-Rack-J43 Fusion-power-AC-MRV2-Rack-J47 AMS-power-AC-MRV2-Rack-J48",
-   "MRV2:MRV2-Rack-koh-C25 MRV2-Rack-MRV1-C26 MRV2-Rack-MIRO-C30 MRV2-Rack-Router-C31 MRV2-Rack-Noseboom-C32 MRV2-Rack-hatchbox-C33 MRV2-Rack-Fusion-C34 MRV2-Rack-AMS-C35",
-   "MRV2:MRV2-Rack-J11 MRV2-Rack-J37",
-   "MRV2:MRV2-Rack-J7 MRV2-Rack-J9 MRV2-Rack-J35",
-   "MRV2:MRV2-Rack-J45",
-   "MRV2:MRV2-Rack-J52",
-   "MRV2:MRV2-Rack-J53 MRV2-Rack-J54 MRV2-Rack-J55",
-   "MRV2:MRV2-Rack-19",
-   "MRV2:MRV2-Rack-23",
-   "MRV2:MRV2-F-USV-IN",
-   "MRV2:MRV2-JFan",
-   "MRV2:MRV2-F-Fan",
-   "MRV2:MRV2-Fanext-1  MRV2-Fanext-2 MRV2-Fanext-3",
-   "MRV2:MRV2-Rack-GCS MRV2-Rack-CALGAS",
-   "MRV2:MRV2-Rack-MD1 MRV2-Rack-MD4",
-   "MRV2:MRV2-Gas",
-   "MRV2:MRV2-Gas-1",
-   "MRV2:MRV2-Gas-2",
-   "MRV2:MRV2-Gas-3",
-   "MRV2:MRV2-Gas-4",
-   "MRV2:MRV2-Gas-5",
-   "MRV2:MRV2-Gas-5A",
-   "MRV2:MRV2-Gas-5B",
-   "MRV2:MRV2-Gas-6",
-   "MRV2:MRV2-Gas-7",
-   "MRV2:MRV2-Vak-1",
-   "MRV2:MRV2-Vak-2",
-   "MRV2:MRV2-Vak-3",
-   "MRV2:MRV2-Vak-4",
-   "MRV2:MRV2-Vak-5",
-   "MRV2:MRV2-Vak-6",
-   "MRV2:MRV2-Vak-7",
-   "MRV2:MRV2-Rack-Vak",
-   "MRV2:MRV2-MD1-1 MRV2-MD1-2",
-   "MRV2:MRV2-MD4-1"
   ]
  },
  {
@@ -1944,30 +1854,6 @@
     "label": "42355619_Lieferschein.pdf",
     "rel": "Offers_Orders/01_MIRO/2024/COTEK converter/42355619_Lieferschein.pdf",
     "ok": true
-   },
-   {
-    "type": "offer",
-    "label": "42355619_Angebot_COTEK.pdf",
-    "rel": "Offers_Orders/02_MR_VOCUS_2/COTEK converter/42355619_Angebot_COTEK.pdf",
-    "ok": true
-   },
-   {
-    "type": "order copy",
-    "label": "42355619_Bestellkopie.pdf",
-    "rel": "Offers_Orders/02_MR_VOCUS_2/COTEK converter/42355619_Bestellkopie.pdf",
-    "ok": true
-   },
-   {
-    "type": "content",
-    "label": "42355619_COTEK_SP2000224_SP4000224.pdf",
-    "rel": "Offers_Orders/02_MR_VOCUS_2/COTEK converter/42355619_COTEK_SP2000224_SP4000224.pdf",
-    "ok": true
-   },
-   {
-    "type": "delivery note",
-    "label": "42355619_Lieferschein.pdf",
-    "rel": "Offers_Orders/02_MR_VOCUS_2/COTEK converter/42355619_Lieferschein.pdf",
-    "ok": true
    }
   ],
   "comp_ids": [],
@@ -1992,12 +1878,6 @@
     "type": "terms",
     "label": "AGB-TRUSTEC-DE.PDF",
     "rel": "Offers_Orders/01_MIRO/2024/COTEK converter/AGB-TRUSTEC-DE.PDF",
-    "ok": true
-   },
-   {
-    "type": "offer",
-    "label": "Angebot_25101128_24.04.2024.pdf",
-    "rel": "Offers_Orders/01_MIRO/2024/COTEK converter/Angebot_25101128_24.04.2024.pdf",
     "ok": true
    }
   ],
@@ -2488,12 +2368,6 @@
     "label": "PR791949_6100038375_Lieferschein.pdf",
     "rel": "Offers_Orders/01_MIRO/2025/PR791949_6100038375_Lieferschein.pdf",
     "ok": true
-   },
-   {
-    "type": "delivery note",
-    "label": "PR791949_6100038375_Lieferschein.pdf",
-    "rel": "Offers_Orders/13_hatchbox/2025/PR791949_6100038375_Lieferschein.pdf",
-    "ok": true
    }
   ],
   "comp_ids": [],
@@ -2516,12 +2390,6 @@
     "type": "delivery note",
     "label": "PR793765_6100038464_Lieferschein.pdf",
     "rel": "Offers_Orders/01_MIRO/2025/PR793765_6100038464_Lieferschein.pdf",
-    "ok": true
-   },
-   {
-    "type": "delivery note",
-    "label": "PR793765_6100038464_Lieferschein.pdf",
-    "rel": "Offers_Orders/13_hatchbox/2025/PR793765_6100038464_Lieferschein.pdf",
     "ok": true
    }
   ],
@@ -3016,18 +2884,6 @@
     "type": "delivery note",
     "label": "42366918_lieferschein.pdf",
     "rel": "Offers_Orders/02_1_GC-Sampler/PIXTEND_V2/42366918_lieferschein.pdf",
-    "ok": true
-   },
-   {
-    "type": "order copy",
-    "label": "42366918_Bestellkopie.pdf",
-    "rel": "Offers_Orders/13_hatchbox/2024/Pixtend V2/42366918_Bestellkopie.pdf",
-    "ok": true
-   },
-   {
-    "type": "content",
-    "label": "42366918_PixtendV2_Pro.pdf",
-    "rel": "Offers_Orders/13_hatchbox/2024/Pixtend V2/42366918_PixtendV2_Pro.pdf",
     "ok": true
    }
   ],
@@ -3786,37 +3642,6 @@
   "text": "COTEK converter Trustec COTEK SP-1500-224 E3600803 Amtsgericht Ansbach HBR 5117 Commerzbank Ansbach BLZ: 78140000 Kto.Nr. 820 559 300 BIC: COBADEFFXXX IBAN: DE59 7814 0000 0820 5593 00 Gewerbebank Ansbach BLZ: 76560060 Kto.Nr. 1127217 BIC: GENODEF1ANS IBAN: DE83765600600001127217 UST-Id.Nr. DE267493977 TRUSTEC Energy GmbH · Technologiepark 20 · 91522 Ansbach Forschungszentrum Jülich GmbH F-BK Herr Wesolek Wilhelm-Johnen-Straße 52428 Jülich Sachbearbeiter: Domingo Hahn Adress-Nr.: 10638 Beleg-Nr.: 25101383 Belegdatum: 19.08.2025 Angebot Seite 1 Vielen Dank für Ihre Anfrage. Gerne offerieren wir Ihnen wie folgt: Pos. Artikel-Nr. Artikelbezeichnung Menge ME Preis Rab% 1 Gesamt 1 SP1500224 COTEK",
   "linked": [
    "MRV2:MRV2-1"
-  ]
- },
- {
-  "no": "COTEK converter",
-  "instrument": "MRV2",
-  "folder": "Offers_Orders/02_MR_VOCUS_2/COTEK converter",
-  "folder_name": "COTEK converter",
-  "manufacturer": "",
-  "description": "",
-  "price": "",
-  "delivered": "",
-  "use": "",
-  "zlt": false,
-  "pdfs": [
-   {
-    "type": "terms",
-    "label": "AGB-TRUSTEC-DE.PDF",
-    "rel": "Offers_Orders/02_MR_VOCUS_2/COTEK converter/AGB-TRUSTEC-DE.PDF",
-    "ok": true
-   },
-   {
-    "type": "offer",
-    "label": "Angebot_25101128_24.04.2024.pdf",
-    "rel": "Offers_Orders/02_MR_VOCUS_2/COTEK converter/Angebot_25101128_24.04.2024.pdf",
-    "ok": true
-   }
-  ],
-  "comp_ids": [],
-  "text": "COTEK converter Allgemeine Geschäftsbedingungen 1. Geltungsbereich 1.1 Nachfolgende Lieferungs- und Zahlungsbedingungen sind für dieses, sowie alle zukünftig zwischen Ihnen (nachfolgend Kunde) und der Trustec Energy GmbH (nachfolgend Lieferant), Technologiepark 20, 91522 Ansbach, vertreten durch den Geschäftsführer, Herrn Manfred Herrmann, geschlossenen Geschäfte, maßgeblich. 1.2 Entgegenstehende oder abweichende Bedingungen des Kunden werden vom Lieferant nicht anerkannt, sofern diesen nicht ausdrücklich zugestimmt wurde. 1.3 Individualvereinbarungen i.S.d. § 305 b BGB zwischen Lieferant und Kunde haben in jedem Fall Vorrang vor diesen Geschäftsbedingungen. Zur Geltung bedürfen solche Verei",
-  "linked": [
-   "MRV2:MRV2-2"
   ]
  },
  {
@@ -5970,29 +5795,6 @@
   "linked": []
  },
  {
-  "no": "Noseboom",
-  "instrument": "general",
-  "folder": "Offers_Orders/Noseboom",
-  "folder_name": "Noseboom",
-  "manufacturer": "",
-  "description": "",
-  "price": "",
-  "delivered": "",
-  "use": "",
-  "zlt": false,
-  "pdfs": [
-   {
-    "type": "offer",
-    "label": "81405_Angebot_Erweiterung_Windmessung2024.pdf",
-    "rel": "Offers_Orders/Noseboom/81405_Angebot_Erweiterung_Windmessung2024.pdf",
-    "ok": true
-   }
-  ],
-  "comp_ids": [],
-  "text": "Noseboom ZEPPELIN'NT Die schonsteArtzufliegen ZLTZeppelin Luftschifftechnik GmbH&Co.KG, 88046 Friedrichshafen Versand an ForschungszentrumJulichGmbH ForschungszentrumJulichGmbH F-BK F-BK Leo-Brandt-StralBe Leo-Brandt-StraBe 52428Julich 52425Julich Ansprechpartner:FrauRichert,Tel.:02461-615703 KOSTENSCHATZUNG Datum :30.11.23 Seite von Kunde :Julich3 Kostenschatzung : 81405 vom29.11.23 UnserZeichen Gultig bis Uns. USt-ID-Nr. :31.12.2023 DE232492885 Ihre Anfrage : tbd Projekt 710020002-0002 Sachbearbeiter MiriamHochweber Tel +49/7541-5900-561 Fax +49/7541-5900-22561 E-Mail M.Hochweber@zeppelin-nt.de ErweiterungdesUrsprungsangebots81302mitderBestellnummer42327554vom 21.04.2023 DasAngebotenthalt ",
-  "linked": []
- },
- {
   "no": "42391765",
   "instrument": "general",
   "folder": "Offers_Orders/QM/Kalibration",
@@ -6054,29 +5856,6 @@
   ],
   "comp_ids": [],
   "text": "Kalibration Kalibrier- und Pruflabor fur elektrische, mechanische, dimensionelle, thermodynamische, testo analytischeundDurchfluss-MessgroβBen Calibration andtesting laboratoryfor electrical, mechanical, dimensional, thermodynamic, analyticalandflow measurementquantities Kalibrierschein / Calibration certificate ac MRA DAkkS Deutsche Akkreditierungsstelle erstelltdurchdasKalibrierlaboratorium D-K-15070-01-00 issued by the calibration laboratory E312614 Testo Industrial Services GmbH D-K- KurhessenstraBe 11 Kalibrierzeichen 15070-01-00 64546Morfelden-Walldorf Calibration mark 2024-10 Gegenstand Multimeter Dieser Kalibrierschein dokumentiert die Object metrologische Ruckfuhrbarkeit auf das Int",
-  "linked": []
- },
- {
-  "no": "42387478_42391765",
-  "instrument": "general",
-  "folder": "Offers_Orders/QM/Werkzeug",
-  "folder_name": "Werkzeug",
-  "manufacturer": "T.E.A.M.-Industriebedarf GmbH\nMaschinen-Werkzeuge\nSiemensring 26\n53925 Kall",
-  "description": "T.E.A.M.-Industriebedarf GmbH Maschinen-Werkzeuge Siemensring 26 53925 Kall Drehmomentschlüssel 2.5 - 25 Nm DAkkS-akkrediertes Labor z.B.-Wera Click-Torque A 5 05075604001 Drehmomentschlüssel kalibriert (DAkkS-akkreditie",
-  "price": "379",
-  "delivered": "2025-09-26",
-  "use": "Zeppelin Allgemein",
-  "zlt": false,
-  "pdfs": [
-   {
-    "type": "delivery note",
-    "label": "42387478_42391765_Lieferschein.pdf",
-    "rel": "Offers_Orders/QM/Werkzeug/42387478_42391765_Lieferschein.pdf",
-    "ok": true
-   }
-  ],
-  "comp_ids": [],
-  "text": "Werkzeug T.E.A.M.-Industriebedarf GmbH Maschinen-Werkzeuge Siemensring 26 53925 Kall Drehmomentschlüssel 2.5 - 25 Nm DAkkS-akkrediertes Labor z.B.-Wera Click-Torque A 5 05075604001 Drehmomentschlüssel kalibriert (DAkkS-akkreditie ^9. Be sure. Testo Industrial Services GmbH; Kurhessenstraße 11; 64546 Mörfelden-Walldorf Forschungszentrum Jülich GmbH Wilhelm-Johnen-Str. 52425 JÜLICH Auftraggeber RS Components GmbH Mainzer Landstraße 180 60327 FRANKFURT AM MAIN Bestellung : 4507326966-REKAL Besteller : Regina Schandl Bestellung vom : 18.11.2025 Lieferung Versand : DAP Kirchzarten (Incoterms 2020) : DHL Paket Kundenbestell-Nr.:42391765 RS-Nr.:2009207713 LIEFERSCHEIN Nr. 8012360894 zu Auftragsbest",
   "linked": []
  },
  {
@@ -7144,30 +6923,18 @@
     "label": "KOH-3_Setra_Drucksensor_Farbstoff_Lieferschein_42358562.pdf",
     "rel": "Instruments/07_koh/Lieferscheine/KOH-3_FZJ_Farbstoffpumpsystem/KOH-3_Setra_Drucksensor_Farbstoff_Lieferschein_42358562.pdf",
     "ok": true
-   },
-   {
-    "type": "delivery note",
-    "label": "KOH-8_Setra_Drucksensor_Flussrohr_Messzelle_Lieferschein_42358562.pdf",
-    "rel": "Instruments/07_koh/Lieferscheine/KOH-8_FZJ_Laserplatte/KOH-8_Setra_Drucksensor_Flussrohr_Messzelle_Lieferschein_42358562.pdf",
-    "ok": true
    }
   ],
   "comp_ids": [
-   "KOH-3",
-   "KOH-8"
+   "KOH-3"
   ],
-  "text": "KOH-3_FZJ_Farbstoffpumpsystem KOH-3 Setra Drucksensor Farbstoff 42358562 KOH-3_Setra_Drucksensor_Farbstoff_Lieferschein_42358562.pdf KOH-8_Setra_Drucksensor_Flussrohr_Messzelle_Lieferschein_42358562.pdf",
+  "text": "KOH-3_FZJ_Farbstoffpumpsystem KOH-3 Setra Drucksensor Farbstoff 42358562 KOH-3_Setra_Drucksensor_Farbstoff_Lieferschein_42358562.pdf",
   "linked": [
    "koH:KOH-3",
-   "koH:KOH-8",
    "koH:KOH-3",
    "koH:KOH-3 · Drucksensor Farbstoff",
-   "koH:KOH-8",
-   "koH:KOH-8 · Photonendetektor",
-   "koH:KOH-8 · RH-Sensor",
    "koH:KOH-8 · Drucksensor Flussrohr",
-   "koH:KOH-8 · Drucksensor Messzelle",
-   "koH:KOH-8 · Leistungsmesskopf"
+   "koH:KOH-8 · Drucksensor Messzelle"
   ]
  },
  {
@@ -7971,38 +7738,6 @@
   ]
  },
  {
-  "no": "Nummer: 1221",
-  "instrument": "MIRO",
-  "folder": "",
-  "folder_name": "",
-  "manufacturer": "Zeppelin",
-  "description": "Zeppelin Stoppwinkel 070931 1548-230 Seperate Form 1 beigefügt/ 8130-3 20983",
-  "price": "169.55",
-  "delivered": "2025-02-24",
-  "use": "Zeppelin: MIRo_rack",
-  "zlt": true,
-  "pdfs": [],
-  "comp_ids": [],
-  "text": "Zeppelin Stoppwinkel 070931 1548-230 Seperate Form 1 beigefügt/ 8130-3 20983",
-  "linked": []
- },
- {
-  "no": "Muster",
-  "instrument": "general",
-  "folder": "",
-  "folder_name": "",
-  "manufacturer": "JST",
-  "description": "JST Kabelsatz 06GH-GH-28L100-D Seite A: GHR-06V-S m. SSHL-002T-P0.2 Litze: UL1571 #28 Länge= 100±-3mm Seite B: GHR-06V-S m. SSHL-002T-P0.2 Kabelsatz 06GH-GH-28L180-D Seite A: GHR-15V-S m. SSHL-002T-P0.2 Litze:UL1571 #28 ",
-  "price": "0",
-  "delivered": "2025-11-25",
-  "use": "Zeppelin",
-  "zlt": false,
-  "pdfs": [],
-  "comp_ids": [],
-  "text": "JST Kabelsatz 06GH-GH-28L100-D Seite A: GHR-06V-S m. SSHL-002T-P0.2 Litze: UL1571 #28 Länge= 100±-3mm Seite B: GHR-06V-S m. SSHL-002T-P0.2 Kabelsatz 06GH-GH-28L180-D Seite A: GHR-15V-S m. SSHL-002T-P0.2 Litze:UL1571 #28 ",
-  "linked": []
- },
- {
   "no": "PR642230",
   "instrument": "MRV2",
   "folder": "",
@@ -8035,202 +7770,5 @@
   "comp_ids": [],
   "text": "ZLT diverse Stecker, Buchsen, Kleinteile E3600801",
   "linked": []
- },
- {
-  "no": "located in Rack",
-  "instrument": "general",
-  "folder": "",
-  "folder_name": "",
-  "manufacturer": "part",
-  "description": "part price COST Center ",
-  "price": "Ordered",
-  "delivered": "",
-  "use": "",
-  "zlt": false,
-  "pdfs": [],
-  "comp_ids": [],
-  "text": "part price COST Center ",
-  "linked": []
- },
- {
-  "no": "MR_VOCUS_2",
-  "instrument": "MRV2",
-  "folder": "",
-  "folder_name": "",
-  "manufacturer": "Chemie-Membranpumpe MD 4C NT, dreistufig,\nZertifizierung (NRTL): C/US,\n230 V / 50-60 Hz, CEE Netzkabel\nStat. Warennr.: 84141089\nUrsprungsland: DE\nArtikel: 20736400",
-  "description": "Chemie-Membranpumpe MD 4C NT, dreistufig, Zertifizierung (NRTL): C/US, 230 V / 50-60 Hz, CEE Netzkabel Stat. Warennr.: 84141089 Ursprungsland: DE Artikel: 20736400 3332 ERC",
-  "price": "42355544",
-  "delivered": "",
-  "use": "",
-  "zlt": false,
-  "pdfs": [],
-  "comp_ids": [],
-  "text": "Chemie-Membranpumpe MD 4C NT, dreistufig, Zertifizierung (NRTL): C/US, 230 V / 50-60 Hz, CEE Netzkabel Stat. Warennr.: 84141089 Ursprungsland: DE Artikel: 20736400 3332 ERC",
-  "linked": [
-   "MRV2:MRV2-Rack-19"
-  ]
- },
- {
-  "no": "MR_VOCUS_2",
-  "instrument": "MRV2",
-  "folder": "",
-  "folder_name": "",
-  "manufacturer": "- COTEK Rein Sinus Wechselrichter SP 2000-224\nmit Schuko Ausgang \n - COTEK Rein Sinus Wechselrichter SP 4000-224",
-  "description": " - COTEK Rein Sinus Wechselrichter SP 2000-224 mit Schuko Ausgang - COTEK Rein Sinus Wechselrichter SP 4000-224 1886 ERC",
-  "price": "42355619",
-  "delivered": "",
-  "use": "",
-  "zlt": false,
-  "pdfs": [],
-  "comp_ids": [],
-  "text": " - COTEK Rein Sinus Wechselrichter SP 2000-224 mit Schuko Ausgang - COTEK Rein Sinus Wechselrichter SP 4000-224 1886 ERC",
-  "linked": [
-   "MRV2:MRV2-2",
-   "MRV2:MRV2-Rack-J45"
-  ]
- },
- {
-  "no": "MR_VOCUS_2",
-  "instrument": "MRV2",
-  "folder": "",
-  "folder_name": "",
-  "manufacturer": "Alderamin-pico-MK4",
-  "description": "Alderamin-pico-MK4 1490.64 ERC",
-  "price": "42355685",
-  "delivered": "",
-  "use": "",
-  "zlt": false,
-  "pdfs": [],
-  "comp_ids": [],
-  "text": "Alderamin-pico-MK4 1490.64 ERC",
-  "linked": [
-   "MRV2:MRV2-4"
-  ]
- },
- {
-  "no": "MR_VOCUS_2",
-  "instrument": "MRV2",
-  "folder": "",
-  "folder_name": "",
-  "manufacturer": "5g Router + 5G Antenne",
-  "description": "5g Router + 5G Antenne 550.38 ERC",
-  "price": "PR640623",
-  "delivered": "",
-  "use": "",
-  "zlt": false,
-  "pdfs": [],
-  "comp_ids": [],
-  "text": "5g Router + 5G Antenne 550.38 ERC",
-  "linked": []
- },
- {
-  "no": "MR_VOCUS_2",
-  "instrument": "MRV2",
-  "folder": "",
-  "folder_name": "",
-  "manufacturer": "NETGEAR GS116 Switch, 16-Port, Gigabit Ethernet",
-  "description": "NETGEAR GS116 Switch, 16-Port, Gigabit Ethernet 66.06 ERC",
-  "price": "PR642230",
-  "delivered": "",
-  "use": "",
-  "zlt": false,
-  "pdfs": [],
-  "comp_ids": [],
-  "text": "NETGEAR GS116 Switch, 16-Port, Gigabit Ethernet 66.06 ERC",
-  "linked": [
-   "MRV2:MRV2-6"
-  ]
- },
- {
-  "no": "MIRO_RACK",
-  "instrument": "MIRO",
-  "folder": "",
-  "folder_name": "",
-  "manufacturer": "SRV2KRIRK\nAPC Easy UPS On-Line SRV, Rackmount, 2000 VA, 230 V, mit Schienen-Kit\nAP9544\nAPC Network Management Card for Easy UPS, 1-Phase",
-  "description": "SRV2KRIRK APC Easy UPS On-Line SRV, Rackmount, 2000 VA, 230 V, mit Schienen-Kit AP9544 APC Network Management Card for Easy UPS, 1-Phase 933 ERC",
-  "price": "42358403",
-  "delivered": "",
-  "use": "",
-  "zlt": false,
-  "pdfs": [],
-  "comp_ids": [],
-  "text": "SRV2KRIRK APC Easy UPS On-Line SRV, Rackmount, 2000 VA, 230 V, mit Schienen-Kit AP9544 APC Network Management Card for Easy UPS, 1-Phase 933 ERC",
-  "linked": [
-   "MIRO:MIRO-9"
-  ]
- },
- {
-  "no": "MR_VOCUS_1",
-  "instrument": "MRV1",
-  "folder": "",
-  "folder_name": "",
-  "manufacturer": "MD1 pump",
-  "description": "MD1 pump 1360 Institute",
-  "price": "42358787",
-  "delivered": "",
-  "use": "",
-  "zlt": false,
-  "pdfs": [],
-  "comp_ids": [],
-  "text": "MD1 pump 1360 Institute",
-  "linked": []
- },
- {
-  "no": "hatchbox",
-  "instrument": "hatchbox",
-  "folder": "",
-  "folder_name": "",
-  "manufacturer": "Micasense RedEdge-P",
-  "description": "Micasense RedEdge-P 8066 Institute",
-  "price": "42358870",
-  "delivered": "",
-  "use": "",
-  "zlt": false,
-  "pdfs": [],
-  "comp_ids": [],
-  "text": "Micasense RedEdge-P 8066 Institute",
-  "linked": [
-   "hatchbox:HBX-8",
-   "hatchbox:HBX-8.1",
-   "hatchbox:HBX-8.2"
-  ]
- },
- {
-  "no": "MIRO_RACK",
-  "instrument": "MIRO",
-  "folder": "",
-  "folder_name": "",
-  "manufacturer": "MD4NT pump for Picarro",
-  "description": "MD4NT pump for Picarro 2340 Institute",
-  "price": "42358987",
-  "delivered": "",
-  "use": "",
-  "zlt": false,
-  "pdfs": [],
-  "comp_ids": [],
-  "text": "MD4NT pump for Picarro 2340 Institute",
-  "linked": [
-   "MIRO:MIRO-10",
-   "MIRO:MIRO-11",
-   "MIRO:MIRO-14"
-  ]
- },
- {
-  "no": "hatchbox",
-  "instrument": "hatchbox",
-  "folder": "",
-  "folder_name": "",
-  "manufacturer": "TELTONIKA TSW101 Switch, 5-Port, Gigabit Ethernet, PoE+",
-  "description": "TELTONIKA TSW101 Switch, 5-Port, Gigabit Ethernet, PoE+ 54 Institute",
-  "price": "PR667006",
-  "delivered": "",
-  "use": "",
-  "zlt": false,
-  "pdfs": [],
-  "comp_ids": [],
-  "text": "TELTONIKA TSW101 Switch, 5-Port, Gigabit Ethernet, PoE+ 54 Institute",
-  "linked": [
-   "hatchbox:HBX-6"
-  ]
  }
 ]
