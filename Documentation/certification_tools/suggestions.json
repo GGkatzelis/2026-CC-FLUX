@@ -1,0 +1,282 @@
+[
+ {
+  "rack": "MIRO",
+  "id": "MIRO-2",
+  "type": "SOLID STATE Cooling System",
+  "candidates": [
+   {
+    "no": "42397201",
+    "why": "pn0+w1",
+    "manufacturer": "Voltlink GmbH\nMühlenwe",
+    "desc": "Voltlink GmbH Mühlenweg 6 8160 Weiz Österreich Tel.: +433172",
+    "pdfs": 7
+   }
+  ]
+ },
+ {
+  "rack": "MIRO",
+  "id": "zu MIRO-6",
+  "type": "LINDY DVI Kabel",
+  "candidates": [
+   {
+    "no": "PR726557_6100033871",
+    "why": "pn0+w1",
+    "manufacturer": "reichelt",
+    "desc": "reichelt Einbau-Kabel HDMI A Stecker > HDMI A Buchse, 4K, 2 ",
+    "pdfs": 2
+   }
+  ]
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-26",
+  "type": "NH3-MFC F-201DV-AAD-11-K HI-TEC Low Delt",
+  "candidates": [
+   {
+    "no": "42368923",
+    "why": "pn0+w1",
+    "manufacturer": "Bronkhorst Deutschland",
+    "desc": "Bronkhorst Deutschland Nord Gm Südfeld 1 B 59174 Kamen FLEXI",
+    "pdfs": 14
+   }
+  ]
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-47",
+  "type": "Model EA10952C-120",
+  "candidates": [
+   {
+    "no": "42394886",
+    "why": "pn0+w1",
+    "manufacturer": "mouser",
+    "desc": "mouser MS3106A10SL-3P E3600803",
+    "pdfs": 7
+   },
+   {
+    "no": "Leihgabe FS",
+    "why": "pn0+w1",
+    "manufacturer": "",
+    "desc": "",
+    "pdfs": 15
+   }
+  ]
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-17-DO-A",
+  "type": "1551697",
+  "candidates": [
+   {
+    "no": "42397197",
+    "why": "pn0+w1",
+    "manufacturer": "Business Address:\nwww.",
+    "desc": "Business Address: www.USBFireWire.com 3737 N. Hydraulic Wich",
+    "pdfs": 3
+   },
+   {
+    "no": "42397201",
+    "why": "pn0+w1",
+    "manufacturer": "Voltlink GmbH\nMühlenwe",
+    "desc": "Voltlink GmbH Mühlenweg 6 8160 Weiz Österreich Tel.: +433172",
+    "pdfs": 7
+   }
+  ]
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-17-DI-A",
+  "type": "1551697",
+  "candidates": [
+   {
+    "no": "42397197",
+    "why": "pn0+w1",
+    "manufacturer": "Business Address:\nwww.",
+    "desc": "Business Address: www.USBFireWire.com 3737 N. Hydraulic Wich",
+    "pdfs": 3
+   },
+   {
+    "no": "42397201",
+    "why": "pn0+w1",
+    "manufacturer": "Voltlink GmbH\nMühlenwe",
+    "desc": "Voltlink GmbH Mühlenweg 6 8160 Weiz Österreich Tel.: +433172",
+    "pdfs": 7
+   }
+  ]
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-17-Heating#1",
+  "type": "SMZ1089",
+  "candidates": [
+   {
+    "no": "42395834",
+    "why": "pn0+w1",
+    "manufacturer": "WAGO",
+    "desc": "WAGO 859-739 Optokopplermodul Eingangsnennspannung DC 12 V A",
+    "pdfs": 8
+   }
+  ]
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-17-Heating#2",
+  "type": "SMZ1089",
+  "candidates": [
+   {
+    "no": "42395834",
+    "why": "pn0+w1",
+    "manufacturer": "WAGO",
+    "desc": "WAGO 859-739 Optokopplermodul Eingangsnennspannung DC 12 V A",
+    "pdfs": 8
+   }
+  ]
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-17-Heating#3",
+  "type": "SMZ1089",
+  "candidates": [
+   {
+    "no": "42395834",
+    "why": "pn0+w1",
+    "manufacturer": "WAGO",
+    "desc": "WAGO 859-739 Optokopplermodul Eingangsnennspannung DC 12 V A",
+    "pdfs": 8
+   }
+  ]
+ },
+ {
+  "rack": "MRV2",
+  "id": "MRV2-14 MRV2-15 MRV2-16 MRV2-17",
+  "type": "4650 N",
+  "candidates": [
+   {
+    "no": "PR1111924_6100065523",
+    "why": "pn0+w1",
+    "manufacturer": "Farnell",
+    "desc": "Farnell EBM-Papst LZ30-4 Gitter für Lüfter, 119mm, STAHL E36",
+    "pdfs": 2
+   },
+   {
+    "no": "42397210",
+    "why": "pn0+w1",
+    "manufacturer": "mouser",
+    "desc": "mouser Mouser-Nr.: 5912-LZ32-2 Herst.- Nr.: LZ32-2 Herst.: e",
+    "pdfs": 0
+   }
+  ]
+ },
+ {
+  "rack": "MRV2",
+  "id": "-J14",
+  "type": "3‍‐101‍‐144",
+  "candidates": [
+   {
+    "no": "42396529",
+    "why": "pn0+w1",
+    "manufacturer": "günstiger Anbieter dur",
+    "desc": "günstiger Anbieter durch M-E Schurter Sicherungshalter 0031.",
+    "pdfs": 9
+   },
+   {
+    "no": "PR1073213_6100061554",
+    "why": "pn0+w1",
+    "manufacturer": "diverse Anbieter über ",
+    "desc": "diverse Anbieter über ARIBA Schurter 2.2 nF, 100 nF IEC-Filt",
+    "pdfs": 2
+   }
+  ]
+ },
+ {
+  "rack": "MRV2",
+  "id": "D2 D3",
+  "type": "12VDC LED     SMZD08222",
+  "candidates": [
+   {
+    "no": "42395834",
+    "why": "pn0+w1",
+    "manufacturer": "WAGO",
+    "desc": "WAGO 859-739 Optokopplermodul Eingangsnennspannung DC 12 V A",
+    "pdfs": 8
+   }
+  ]
+ },
+ {
+  "rack": "koH",
+  "id": "KOH-8 · RH-Sensor",
+  "type": "RH-Sensor",
+  "candidates": [
+   {
+    "no": "42401198",
+    "why": "pn0+w1",
+    "manufacturer": "snesorshop24",
+    "desc": "snesorshop24 Kabelfühler - Durchmesser 3mm Leitungsmaterial ",
+    "pdfs": 11
+   }
+  ]
+ },
+ {
+  "rack": "hatchbox",
+  "id": "HBX-12",
+  "type": "PRO DCDC 120W 24V 5A",
+  "candidates": [
+   {
+    "no": "PR1088531_6100063057",
+    "why": "pn0+w1",
+    "manufacturer": "Ariba diverse Anbieter",
+    "desc": "Ariba diverse Anbieter siehe Liste E3600803",
+    "pdfs": 1
+   }
+  ]
+ },
+ {
+  "rack": "hatchbox",
+  "id": "HBX-ETH HBX-ETH-NO2",
+  "type": "NE8FDPU-TOP",
+  "candidates": [
+   {
+    "no": "6100070217",
+    "why": "pn0+w1",
+    "manufacturer": "conrad",
+    "desc": "conrad Neutrik NE8MX-B Stecker, gerade Polzahl Sensoren 8P8C",
+    "pdfs": 3
+   }
+  ]
+ },
+ {
+  "rack": "hatchbox",
+  "id": "-",
+  "type": "GOPRO Halter",
+  "candidates": [
+   {
+    "no": "42398167",
+    "why": "pn0+w1",
+    "manufacturer": "ZLT",
+    "desc": "ZLT Folgebestellung 42363995 Kleinteile u.ä. als Abrufauftra",
+    "pdfs": 5
+   }
+  ]
+ },
+ {
+  "rack": "hatchbox",
+  "id": "-",
+  "type": "Standard TH35",
+  "candidates": [
+   {
+    "no": "42396868",
+    "why": "pn0+w1",
+    "manufacturer": "Three Bond",
+    "desc": "Three Bond Artikelnummer: 1537ED Three Bond 1537E - 550 G HS",
+    "pdfs": 8
+   },
+   {
+    "no": "PR1083646_6000084030",
+    "why": "pn0+w1",
+    "manufacturer": "RS online",
+    "desc": "RS online Hutschiene 467-416 E3600803",
+    "pdfs": 0
+   }
+  ]
+ }
+]

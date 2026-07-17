@@ -1,0 +1,36 @@
+# ---------------------------------------------------------------------------
+# CC-FLUX Certification Browser - .gitignore
+# ---------------------------------------------------------------------------
+# The certification DOCUMENTS are NOT part of this repository. They live in the
+# shared Teams / OneDrive "General" folder and are linked by the viewer at run
+# time (see README). Only the tool + the self-contained HTML are versioned here.
+
+# --- confidential documents (already the authoritative copies in Teams) ------
+Documentation/Certification Documentation/
+GC Sampler/
+# stray copies of released drawings / procurement data that sit loose in Documentation/
+Documentation/*.pdf
+Documentation/*.PDF
+Documentation/Zeppelin_Orders.xlsx
+Documentation/*.xlsx
+
+# --- per-user local folder setting (each person keeps their own) -------------
+ccflux_config.js
+Documentation/ccflux_config.js
+
+# --- unrelated / stray archives ----------------------------------------------
+*.zip
+*.7z
+
+# --- python / tooling junk ---------------------------------------------------
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.ipynb_checkpoints/
+
+# --- OS / editor -------------------------------------------------------------
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*

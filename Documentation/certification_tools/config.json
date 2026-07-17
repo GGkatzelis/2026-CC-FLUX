@@ -1,0 +1,4 @@
+{
+  "_comment": "PER-USER SETTING: set 'onedrive_base' to YOUR local path of the shared cloud folder '...Forschungszentrum Juelich GmbH/General'. Everything else in the app is stored relative to this, so the same app works on any computer once each user edits this one line.",
+  "onedrive_base": "C:\\Users\\g.gkatzelis\\OneDrive - Forschungszentrum Jülich GmbH\\General"
+}

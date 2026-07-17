@@ -1,0 +1,238 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CC-FLUX Certification Browser</title>
+<style>
+:root{--bg:#0f1420;--panel:#171e2e;--panel2:#1e2740;--edge:#2b3654;--tx:#e7ecf6;--mut:#93a0bd;--acc:#5b8cff;--ok:#3ecf8e;--warn:#f2b544;--bad:#ff6b6b;--note:#8b9bd4}
+@media(prefers-color-scheme:light){:root{--bg:#f4f6fb;--panel:#fff;--panel2:#eef2fa;--edge:#d7deec;--tx:#1a2233;--mut:#5a6785;--acc:#2f6bff;--ok:#12a06a;--warn:#c98708;--bad:#d64545;--note:#4a5aa0}}
+*{box-sizing:border-box}body{margin:0;font:14px/1.5 system-ui,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--tx)}
+header{position:sticky;top:0;z-index:5;display:flex;gap:14px;align-items:center;padding:12px 18px;background:var(--panel);border-bottom:1px solid var(--edge)}
+header h1{font-size:15px;margin:0;font-weight:650;white-space:nowrap}
+#q{flex:1;max-width:520px;padding:9px 12px;border:1px solid var(--edge);border-radius:9px;background:var(--panel2);color:var(--tx);font-size:14px}
+.filters{display:flex;gap:6px;flex-wrap:wrap}
+.chip{cursor:pointer;user-select:none;padding:5px 10px;border:1px solid var(--edge);border-radius:20px;color:var(--mut);font-size:12px}
+.chip.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.wrap{display:flex;min-height:calc(100vh - 57px)}
+nav{width:214px;flex:none;border-right:1px solid var(--edge);background:var(--panel);padding:10px}
+nav .r{padding:10px 12px;border-radius:9px;cursor:pointer;margin-bottom:4px}
+nav .r:hover{background:var(--panel2)}nav .r.sel{background:var(--panel2);outline:1px solid var(--acc)}
+nav .r b{display:block;font-size:14px}nav .r span{font-size:11px;color:var(--mut)}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px}
+.dot.rel{background:var(--ok)}.dot.prep{background:var(--warn)}
+main{flex:1;padding:20px 26px;max-width:1120px}
+.rackhead{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:baseline;margin-bottom:4px}
+.rackhead h2{margin:0;font-size:22px}.rackhead .mut{color:var(--mut);font-size:13px}
+.note{background:rgba(242,181,68,.12);border:1px solid var(--warn);color:var(--warn);border-radius:8px;padding:8px 12px;margin:8px 0;font-size:12.5px}
+.meters{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0 4px}
+.meter{min-width:140px}.meter .lab{font-size:11px;color:var(--mut);margin-bottom:3px}
+.bar{height:8px;border-radius:5px;background:var(--panel2);overflow:hidden}.bar>i{display:block;height:100%;background:var(--acc)}.bar.ok>i{background:var(--ok)}
+details{background:var(--panel);border:1px solid var(--edge);border-radius:11px;margin:12px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 16px;font-weight:600;list-style:none;display:flex;justify-content:space-between;align-items:center}
+summary::-webkit-details-marker{display:none}summary .n{color:var(--mut);font-weight:500;font-size:12px}
+.body{padding:4px 16px 14px}
+.row{display:flex;gap:10px;align-items:center;padding:7px 0;border-top:1px solid var(--edge);flex-wrap:wrap}
+.row:first-child{border-top:none}
+.badge{font-size:11px;padding:2px 8px;border-radius:20px;white-space:nowrap}
+.b-signed{background:rgba(62,207,142,.16);color:var(--ok)}.b-present{background:rgba(91,140,255,.16);color:var(--acc)}
+.b-missing{background:rgba(255,107,107,.16);color:var(--bad)}.b-note{background:rgba(139,155,212,.16);color:var(--note)}
+.b-none{background:var(--panel2);color:var(--mut)}.b-ok{background:rgba(62,207,142,.16);color:var(--ok)}
+.b-na{background:var(--panel2);color:var(--mut);opacity:.8}
+.b-partial{background:rgba(242,181,68,.16);color:var(--warn)}
+.b-ord{background:rgba(62,207,142,.13);color:var(--ok)}.b-noord{background:rgba(255,107,107,.12);color:var(--bad)}
+.opdf a.file{font-size:11px;margin-left:2px;opacity:.85}
+.devhdr{font-size:11px;font-weight:700;margin:10px 0 2px;text-transform:uppercase;letter-spacing:.04em}
+.devhdr.ok{color:var(--ok)}.devhdr.warn{color:var(--warn)}.devhdr .n{opacity:.7}
+a.file{color:var(--acc);cursor:pointer;text-decoration:none;border-bottom:1px dashed var(--acc);font-size:13px}
+a.file:hover{background:var(--panel2)}
+a.file.broken{color:var(--bad);border-bottom-color:var(--bad);text-decoration:line-through}
+.file .x{color:var(--mut);font-size:11px;text-transform:uppercase;margin-left:3px}
+.cid{font-weight:600;min-width:120px}.ctype{flex:1;min-width:180px}.cmeta{color:var(--mut);font-size:12px}
+.empty{color:var(--mut);font-style:italic;padding:6px 0}
+.launch{font-size:12px;color:var(--mut)}.launch b{color:var(--tx)}
+mark{background:var(--warn);color:#000;border-radius:2px}
+</style></head><body>
+<header>
+  <h1>CC-FLUX Certification</h1>
+  <input id="q" placeholder="Search components, part numbers, documents, order no...">
+  <div class="filters">
+    <span class="chip" data-f="missing">missing datasheet</span>
+    <span class="chip" data-f="noord">no order</span>
+    <span class="chip" data-f="unsigned">unsigned docs</span>
+    <span class="chip" data-f="broken">broken links</span>
+  </div>
+  <span class="launch" id="baseTag"></span>
+  <span class="launch" id="ls">launcher: <b>checking...</b></span>
+</header>
+<div class="wrap"><nav id="nav"></nav><main id="main"></main></div>
+<!-- Optional: place a small file named "ccflux_config.js" NEXT TO this HTML that
+     sets  window.CCFLUX_BASE = "C:\\your\\path\\to\\General";  to preset the folder
+     for everyone who opens this copy. Individual viewers can also set it in-app
+     (the "files:" button, stored in their browser). Precedence: in-app > sidecar > built-in. -->
+<script src="ccflux_config.js" onerror="void 0"></script>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+const APP = JSON.parse(document.getElementById('data').textContent);
+const DOSS = APP.racks; const DEFAULT_BASE = APP.base; const LPORT = 8731; let LIVE=false;
+let sel = DOSS.findIndex(d=>d.components&&d.components.length); if(sel<0) sel=0;
+let filt=new Set(); let query="";
+
+// The synced Teams/OneDrive "General" folder is at a different absolute path on
+// every machine. Resolve it at view time so a shared HTML works for everyone.
+function effectiveBase(){
+  return (localStorage.getItem('ccflux_base')||'').trim()
+      || ((typeof window.CCFLUX_BASE==='string' && window.CCFLUX_BASE.trim())||'')
+      || DEFAULT_BASE;
+}
+function setBase(){
+  const v=window.prompt('Local path to YOUR synced Teams/OneDrive folder that contains '
+    +'"Instruments" and "Offers_Orders"\n(e.g. C:\\Users\\you\\Forschungszentrum Jülich GmbH\\General _ Zeppelin).'
+    +'\n\nLeave blank and press OK to reset to the built-in default.', effectiveBase());
+  if(v===null) return;                                  // cancelled
+  const t=v.trim().replace(/[\\/]+$/,'');               // drop trailing slash
+  if(t) localStorage.setItem('ccflux_base',t); else localStorage.removeItem('ccflux_base');
+  paintBaseTag();
+}
+function paintBaseTag(){
+  const el=document.getElementById('baseTag'); if(!el) return;
+  const set=!!((localStorage.getItem('ccflux_base')||'').trim()
+    || (typeof window.CCFLUX_BASE==='string' && window.CCFLUX_BASE.trim()));
+  const b=effectiveBase(), short=b.split(/[\\/]/).filter(Boolean).slice(-2).join('\\');
+  el.innerHTML='files: <b style="cursor:pointer;color:'+(set?'var(--tx)':'var(--warn)')
+    +'" title="'+esc(b)+' — click to set your local folder">'+(set?'':'⚠ ')+esc(short)+' ✎</b>';
+  el.querySelector('b').onclick=setBase;
+}
+window.setBase=setBase;
+
+fetch('http://127.0.0.1:'+LPORT+'/ping').then(r=>{LIVE=r.ok;paintLauncher();}).catch(()=>paintLauncher());
+function paintLauncher(){document.getElementById('ls').innerHTML='launcher: <b style="color:'+(LIVE?'var(--ok)':'var(--mut)')+'">'+(LIVE?'on (1-click open)':'off - run open_file.py')+'</b>';}
+function openFile(relp){
+  if(LIVE){ fetch('http://127.0.0.1:'+LPORT+'/open?rel='+encodeURIComponent(relp)).catch(()=>{}); return; }
+  const abs=(effectiveBase()+'\\'+relp.replace(/\//g,'\\'));
+  window.open('file:///'+abs.replace(/\\/g,'/'),'_blank');
+}
+window.openFile=openFile;
+function esc(s){return (s||'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));}
+function hl(s){if(!query)return esc(s);const i=(s||'').toLowerCase().indexOf(query);if(i<0)return esc(s);
+  return esc(s.slice(0,i))+'<mark>'+esc(s.slice(i,i+query.length))+'</mark>'+esc(s.slice(i+query.length));}
+function fileLink(f){return '<a class="file'+(f.ok?'':' broken')+'" onclick="openFile(this.dataset.p)" data-p="'+f.rel.replace(/"/g,'&quot;')+'" title="'+(f.ok?f.rel:'MISSING: '+f.rel)+'">'+esc(f.label)+'<span class="x">'+f.ext+'</span></a>'+(f.ok?'':' <span class="badge b-missing">missing</span>');}
+function badge(s){const m={signed:'signed',present:'present',missing:'datasheet missing',ok:'datasheet',note:'no datasheet',none:'no ref',partial:'partial',na:'n/a'};return '<span class="badge b-'+s+'">'+(m[s]||s)+'</span>';}
+function match(t){return !query||(t||'').toLowerCase().includes(query);}
+const PT={'order copy':'copy','delivery note':'note','offer':'offer','content':'doc','terms':'agb','invoice':'inv'};
+function orderPdfs(o){return o.pdfs.map(p=>'<a class="file'+(p.ok?'':' broken')+'" onclick="openFile(this.dataset.p)" data-p="'+p.rel.replace(/"/g,'&quot;')+'" title="'+esc(p.label)+'">'+(PT[p.type]||p.type)+'</a>').join(' ');}
+function orderBadges(c){
+  if(!c.orders||!c.orders.length) return '<span class="badge b-noord">no order</span>';
+  return c.orders.map(o=>{const strong=(o.why==='id'||o.why==='part-no'||o.why==='manual');
+    return '<span class="badge '+(strong?'b-ord':'b-partial')+'" title="'+esc((o.manufacturer||'')+' '+(o.description||'')+'  ['+o.why+' match]')+'">ord '+esc(o.no.slice(0,12))+'</span>'+(o.pdfs.length?' <span class="opdf">'+orderPdfs(o)+'</span>':'');}).join(' &nbsp;');
+}
+
+function paintNav(){document.getElementById('nav').innerHTML=DOSS.map((d,i)=>{
+  const cls=d.status.startsWith('In')?'prep':'rel';
+  const sub=d.components&&d.components.length?d.components.length+' components':d.status;
+  return '<div class="r '+(i===sel?'sel':'')+'" onclick="pick('+i+')"><b><span class="dot '+cls+'"></span>'+esc(d.title)+'</b><span>'+esc(d.drawing)+' &middot; '+esc(sub)+'</span></div>';}).join('');}
+window.pick=i=>{sel=i;paint();};
+function meter(l,a,b,ok){const p=b?Math.round(100*a/b):0;return '<div class="meter"><div class="lab">'+l+' '+a+'/'+b+'</div><div class="bar '+(ok?'ok':'')+'"><i style="width:'+p+'%"></i></div></div>';}
+function section(t,c,inner,open){return '<details '+(open?'open':'')+'><summary>'+t+' <span class="n">'+c+'</span></summary><div class="body">'+(inner||'<div class="empty">none</div>')+'</div></details>';}
+
+function paintAllOrders(d){
+  let h='<div class="rackhead"><h2>All orders</h2><span class="mut">'+d.all_orders.length+' orders · searches inside order text (type any part number, e.g. DDR-60G, TSW030, SRV2KRIRK)</span></div>';
+  const list=d.all_orders.filter(o=>!query||match(o.no)||match(o.manufacturer)||match(o.description)||match(o.folder_name)||match(o.text)||(o.linked||[]).some(x=>match(x)));
+  h+='<div class="mut" style="margin:6px 0">'+list.length+' match'+(list.length===1?'':'es')+'</div>';
+  h+=list.slice(0,400).map(o=>{
+    const links=o.pdfs.length?o.pdfs.map(fileLink).join(' &nbsp; '):'<span class="cmeta">no PDF filed (Excel row only)</span>';
+    const comps=(o.linked||[]).map(x=>x.split(':')[1]).filter((v,i,a)=>a.indexOf(v)===i).slice(0,10).join(', ');
+    return '<details><summary>'+hl(o.no.slice(0,18))+' <span class="n">'+esc(o.instrument)+' &middot; '+hl((o.manufacturer||o.folder_name||'').slice(0,40))+(o.delivered?' &middot; '+esc(o.delivered):'')+'</span></summary><div class="body">'
+      +'<div class="row"><span class="ctype">'+hl((o.description||'').slice(0,160))+'</span></div>'
+      +(comps?'<div class="row"><span class="cmeta">components: '+esc(comps)+'</span></div>':'')
+      +'<div class="row"><span class="ctype">'+links+'</span></div>'
+      +(o.text&&query&&o.text.toLowerCase().includes(query)?'<div class="row"><span class="cmeta">'+hl(o.text.slice(0,300))+'…</span></div>':'')
+      +'</div></details>';
+  }).join('');
+  document.getElementById('main').innerHTML=h;
+}
+function paint(){
+  paintNav();
+  const d=DOSS[sel];
+  if(d.is_index){ paintAllOrders(d); return; }
+  const M=d.meters||{};
+  let h='<div class="rackhead"><h2>'+esc(d.title)+'</h2><span class="mut">'+esc(d.drawing)+'</span><span class="mut">'+esc(d.status)+(d.partlist_ver?' &middot; part list v'+esc(d.partlist_ver):'')+'</span></div>';
+  if(d.newer) h+='<div class="note">&#9888; '+esc(d.newer)+'</div>';
+  if(M.docs_total){h+='<div class="meters">'+meter('docs signed',M.docs_signed,M.docs_total,M.docs_signed===M.docs_total)
+    +(M.ds_refd?meter('datasheets',M.ds_ok,M.ds_refd,M.ds_missing===0):'')
+    +(M.n_comp?meter('orders matched',M.ordered,M.n_comp,false):'')+'</div>';}
+
+  // docs
+  const docsInner=d.docs.map(x=>{
+    if(x.status==='na' && (filt.has('unsigned')||filt.has('broken')))return '';
+    if(filt.has('unsigned')&&x.status==='signed')return '';
+    if(filt.has('broken')&&!x.files.some(f=>!f.ok))return '';
+    if(query&&!match(x.name)&&!x.files.some(f=>match(f.label)))return '';
+    const files=x.status==='na'?'<span class="cmeta">not applicable for this instrument</span>':(x.files.map(fileLink).join(' &nbsp; ')||'<span class="empty">not found</span>');
+    return '<div class="row"><span class="cid">'+esc(x.name)+'</span>'+badge(x.status)+'<span class="ctype">'+files+'</span></div>';}).join('');
+  const dTot=d.docs.filter(x=>x.status!=='na').length, dOk=d.docs.filter(x=>x.status==='signed'||x.status==='present').length;
+  if(d.docs.length) h+=section('Certification documents',dOk+'/'+dTot,docsInner,true);
+
+  // lists (part / cable / fluid; a list with no file may carry an explanatory note)
+  const listsInner=d.lists.map(l=>{if(query&&!match(l.name)&&!l.files.some(f=>match(f.label)))return '';
+    const body=l.files.length?l.files.map(fileLink).join(' &nbsp; ')
+      :(l.note?'<span class="cmeta">'+esc(l.note)+'</span>':'<span class="empty">none</span>');
+    return '<div class="row"><span class="cid">'+esc(l.name)+'</span><span class="ctype">'+body+'</span></div>';}).join('');
+  if(d.lists.length) h+=section('Part, cable &amp; fluid lists',d.lists.reduce((a,l)=>a+l.files.length,0),listsInner);
+
+  // drawings
+  const draw=d.drawings.filter(f=>match(f.label)&&(!filt.has('broken')||!f.ok));
+  if(d.drawings.length) h+=section('Drawings &amp; schemes',d.drawings.length,draw.map(f=>'<div class="row">'+fileLink(f)+'</div>').join(''));
+
+  // named subsections (koh-Pump, GC-Sampler, cabin documents)
+  for(const s of (d.subsections||[])){
+    const fs=s.files.filter(f=>match(f.label)&&(!filt.has('broken')||!f.ok));
+    if(query&&!fs.length&&!match(s.name)) continue;
+    const inner=(s.note?'<div class="row"><span class="cmeta">'+esc(s.note)+'</span></div>':'')
+      +fs.map(f=>'<div class="row">'+fileLink(f)+'</div>').join('');
+    h+=section(esc(s.name),s.files.length,inner,!!d.is_general);
+  }
+
+  // components
+  if(d.components.length){
+    let comps=d.components.filter(c=>{
+      if(filt.has('missing')&&!(c.ds_status==='missing'||c.ds_status==='partial'))return false;
+      if(filt.has('noord')&&c.orders&&c.orders.length)return false;
+      if(filt.has('broken')&&!c.ds_files.some(f=>!f.ok))return false;
+      if(query&&!match(c.id)&&!match(c.type)&&!match(c.manufacturer)&&!match(c.ref)&&!(c.orders&&c.orders.some(o=>match(o.no)||match(o.manufacturer))))return false;
+      return true;});
+    const inner=comps.length?comps.map(c=>{
+      const files=c.ds_files.map(fileLink).join(' &nbsp; ');
+      return '<div class="row"><span class="cid">'+hl(c.id)+'</span><span class="ctype">'+hl(c.type)+(c.manufacturer?' <span class="cmeta">&middot; '+hl(c.manufacturer)+'</span>':'')+'</span><span class="cmeta">x'+esc(c.qty||'')+'</span>'+badge(c.ds_status)+(files?'<span class="ctype">'+files+'</span>':'')+'<span class="ctype">'+orderBadges(c)+'</span></div>';}).join(''):'<div class="empty">no components match</div>';
+    h+=section('Components (BOM)',comps.length+(comps.length!==d.components.length?' / '+d.components.length:''),inner,!!query||filt.size>0);
+  } else if(!d.is_general){
+    h+=section('Components (BOM)',0,'<div class="empty">No structured part list for this instrument. '+esc(d.newer||'')+'</div>');
+  }
+
+  // deviations (Released / Not released groups)
+  const devg = (d.deviations && !Array.isArray(d.deviations)) ? Object.keys(d.deviations) : [];
+  if(devg.length){
+    const total=devg.reduce((a,g)=>a+d.deviations[g].length,0);
+    const inner=devg.map(g=>{
+      const fs=d.deviations[g].filter(f=>match(f.label));
+      if(query && !fs.length) return '';
+      const cls=g.toLowerCase().startsWith('rel')?'ok':'warn';
+      return '<div class="devhdr '+cls+'">'+esc(g)+' <span class="n">'+d.deviations[g].length+'</span></div>'+fs.map(f=>'<div class="row">'+fileLink(f)+'</div>').join('');
+    }).join('');
+    h+=section('Deviations (Abweichungen)',total,inner);
+  }
+  // orders
+  if(d.orders&&d.orders.length){
+    const oi=d.orders.filter(o=>!query||match(o.no)||match(o.manufacturer)||match(o.description)||match(o.folder_name)).map(o=>{
+      const links=o.pdfs.length?o.pdfs.map(fileLink).join(' &nbsp; '):'<span class="cmeta">no PDF filed (Excel row only)</span>';
+      const who=esc(o.manufacturer||o.folder_name||'');
+      const comps=(o.linked||[]).map(x=>x.split(':')[1]).filter((v,i,a)=>a.indexOf(v)===i).slice(0,8).join(', ');
+      return '<div class="row"><span class="cid">'+hl(o.no.slice(0,16))+'</span><span class="ctype"><b>'+who+'</b> <span class="cmeta">'+esc((o.description||'').slice(0,80))+'</span>'+(comps?' <span class="cmeta">&rarr; '+esc(comps)+'</span>':'')+'</span>'+(o.delivered?'<span class="cmeta">'+esc(o.delivered)+'</span>':'')+'<span class="ctype">'+links+'</span></div>';}).join('');
+    h+=section('Orders ('+d.meters.ordered+' of '+d.components.length+' components matched)',d.orders.length,oi);
+  }
+  if(d.orders_dir){h+=section('Orders folder',1,'<div class="row"><span class="ctype">'+fileLink(d.orders_dir)+'</span></div>');}
+
+  document.getElementById('main').innerHTML=h;
+}
+document.getElementById('q').addEventListener('input',e=>{query=e.target.value.trim().toLowerCase();paint();});
+document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>{const f=c.dataset.f;if(filt.has(f)){filt.delete(f);c.classList.remove('on');}else{filt.add(f);c.classList.add('on');}paint();}));
+paintBaseTag();
+paint();
+</script></body></html>

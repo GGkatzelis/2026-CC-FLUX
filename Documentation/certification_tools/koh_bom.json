@@ -1,0 +1,216 @@
+{
+ "components": [
+  {
+   "id": "KOH-1",
+   "type": "Technotrans Wasserkühler",
+   "manufacturer": "Technotrans PE0040"
+  },
+  {
+   "id": "KOH-2",
+   "type": "Ultra-100 Laser Netzteil",
+   "manufacturer": "Quantel Ultra 100"
+  },
+  {
+   "id": "KOH-3",
+   "type": "FZJ Farbstoff- pumpensystem",
+   "manufacturer": "Eigenbau FZJ"
+  },
+  {
+   "id": "KOH-4",
+   "type": "FZJ Elektronik",
+   "manufacturer": "Eigenbau FZJ"
+  },
+  {
+   "id": "KOH-5",
+   "type": "Talon Laser Netzteil",
+   "manufacturer": "Spectra Physics Talon-532-20SH"
+  },
+  {
+   "id": "KOH-6",
+   "type": "Computer",
+   "manufacturer": "Plugin PICE3910E2"
+  },
+  {
+   "id": "KOH-7",
+   "type": "Ametek Blower",
+   "manufacturer": "Ametek SE12RE21S"
+  },
+  {
+   "id": "KOH-8",
+   "type": "FZJ Laserplatte",
+   "manufacturer": "Eigenbau FZJ"
+  },
+  {
+   "id": "KOH-100",
+   "type": "Leybold-Pumpe",
+   "manufacturer": "Leybold Scrollvac 18 plus"
+  },
+  {
+   "id": "KOH-100 · Rack-Ventilatoren",
+   "type": "Rack-Ventilatoren",
+   "manufacturer": "Sunon MEC0382V3- 000U-A99"
+  },
+  {
+   "id": "KOH-3",
+   "type": "Farbstoffpumpe",
+   "manufacturer": "Axflow Micropump GJ-N27"
+  },
+  {
+   "id": "KOH-3 · Drucksensor Farbstoff",
+   "type": "Drucksensor Farbstoff",
+   "manufacturer": "Setra 209"
+  },
+  {
+   "id": "KOH-4",
+   "type": "Monochromator",
+   "manufacturer": "Ocean Optics HR4"
+  },
+  {
+   "id": "KOH-4 · Spiegelmotor",
+   "type": "Spiegelmotor",
+   "manufacturer": "Newport Picomotor Motion Controller"
+  },
+  {
+   "id": "KOH-4 · Temperaturregler",
+   "type": "Temperaturregler",
+   "manufacturer": "Omega CN32PT-145"
+  },
+  {
+   "id": "KOH-8",
+   "type": "Gating-Modul",
+   "manufacturer": "Photek GM-300-3"
+  },
+  {
+   "id": "KOH-8 · Photonendetektor",
+   "type": "Photonendetektor",
+   "manufacturer": "Photek MCP"
+  },
+  {
+   "id": "KOH-8 · RH-Sensor",
+   "type": "RH-Sensor",
+   "manufacturer": "Vaisala HMP-110"
+  },
+  {
+   "id": "KOH-8 · Drucksensor Flussrohr",
+   "type": "Drucksensor Flussrohr",
+   "manufacturer": "Setra 276"
+  },
+  {
+   "id": "KOH-8 · Drucksensor Messzelle",
+   "type": "Drucksensor Messzelle",
+   "manufacturer": "Setra 730"
+  },
+  {
+   "id": "KOH-8 · Leistungsmesskopf",
+   "type": "Leistungsmesskopf",
+   "manufacturer": "Thorlabs S120VC"
+  },
+  {
+   "id": "KOH-Rack (Rückseite) · Edelstahlwellschlauch",
+   "type": "Edelstahlwellschlauch",
+   "manufacturer": "Vacom FX40K25-304"
+  },
+  {
+   "id": "KOH-Rack (Rückseite) · Amphenol-Stecker",
+   "type": "Amphenol-Stecker",
+   "manufacturer": "MS3102A-10SL-3P"
+  },
+  {
+   "id": "KOH-Rack (Rückseite) · KOH-100 Pumpensteuerung",
+   "type": "KOH-100 Pumpensteuerung",
+   "manufacturer": "Lemo ERA.0S.304.CLL"
+  },
+  {
+   "id": "KOH-Rack (Rückseite) · Swagelok- Schottverschraubung",
+   "type": "Swagelok- Schottverschraubung",
+   "manufacturer": "SS-10M0-61"
+  },
+  {
+   "id": "KOH-Rack (Rückseite) · Netzwerkbuchse",
+   "type": "Netzwerkbuchse",
+   "manufacturer": "Neutrik etherCON TOP airtight Einbaubuchse NE8FDPS-TOP"
+  }
+ ],
+ "cables": [
+  {
+   "von": "KOH-Power-AC",
+   "zu": "KOH-4-JPowerIn",
+   "cable": "W1"
+  },
+  {
+   "von": "VOCUS-JPowerPump CW fragen",
+   "zu": "KOH-100- JPowerPump",
+   "cable": "W- Power- koh- pump"
+  },
+  {
+   "von": "KOH-4-JHVDetektor",
+   "zu": "KOH-8- JHVDetektor",
+   "cable": "W3"
+  },
+  {
+   "von": "KOH-4-JPowerTalon",
+   "zu": "KOH-5- JPowerTalon",
+   "cable": "W4"
+  },
+  {
+   "von": "KOH-4-JPowerUltra",
+   "zu": "KOH-2- JPowerUltra",
+   "cable": "W5"
+  },
+  {
+   "von": "KOH-4-JPowerChiller",
+   "zu": "KOH-1- JPowerChiller",
+   "cable": "W6"
+  },
+  {
+   "von": "KOH-4-JComputer",
+   "zu": "KOH-6-JComputer",
+   "cable": "W7"
+  },
+  {
+   "von": "KOH-4-JPump",
+   "zu": "KOH-JPump",
+   "cable": "W8"
+  },
+  {
+   "von": "KOH-JPump",
+   "zu": "KOH-100-JPump",
+   "cable": "W36"
+  },
+  {
+   "von": "KOH-4-JFans",
+   "zu": "--",
+   "cable": "W9"
+  },
+  {
+   "von": "KOH-4-JZeroMeas",
+   "zu": "Nicht verbunden",
+   "cable": "W10"
+  },
+  {
+   "von": "KOH-4-JChiller",
+   "zu": "KOH-1-JChiller",
+   "cable": "W11"
+  },
+  {
+   "von": "KOH-4-JDye-Pump",
+   "zu": "KOH-3-JDye-Pump",
+   "cable": "W12"
+  },
+  {
+   "von": "KOH-4-JBlower",
+   "zu": "KOH-7-JBlower",
+   "cable": "W13"
+  },
+  {
+   "von": "KOH-8-TTalon",
+   "zu": "KOH-6-TTalon",
+   "cable": "W14"
+  },
+  {
+   "von": "KOH-8-JInterlockTalon",
+   "zu": "KOH-4-",
+   "cable": "W15"
+  }
+ ]
+}

@@ -1,0 +1,650 @@
+[
+ {
+  "rack": "MIRO",
+  "id": "MIRO-1",
+  "type": "MIRO Multicompound Gas Analyzer",
+  "manufacturer": ""
+ },
+ {
+  "rack": "MIRO",
+  "id": "MIRO-2",
+  "type": "SOLID STATE Cooling System",
+  "manufacturer": ""
+ },
+ {
+  "rack": "MIRO",
+  "id": "MIRO-3",
+  "type": "KNF Membran Pumpe",
+  "manufacturer": ""
+ },
+ {
+  "rack": "MIRO",
+  "id": "MIRO-4",
+  "type": "ALICAT Pressure Controller",
+  "manufacturer": ""
+ },
+ {
+  "rack": "MIRO",
+  "id": "MIRO-12",
+  "type": "TELTONIKA TSW030",
+  "manufacturer": ""
+ },
+ {
+  "rack": "MIRO",
+  "id": "zu MIRO-6",
+  "type": "HIRSCHMANN STASEI 3N (932 145-106)",
+  "manufacturer": ""
+ },
+ {
+  "rack": "MIRO",
+  "id": "zu MIRO-6",
+  "type": "HIRSCHMANN STAS 3 N (932 143-106)",
+  "manufacturer": ""
+ },
+ {
+  "rack": "MIRO",
+  "id": "zu MIRO-6",
+  "type": "HIRSCHMANN STAK 3N (932140106)",
+  "manufacturer": ""
+ },
+ {
+  "rack": "MIRO",
+  "id": "zu MIRO-6",
+  "type": "LINDY DVI Kabel",
+  "manufacturer": ""
+ },
+ {
+  "rack": "MIRO",
+  "id": "zu MIRO-6",
+  "type": "RS PRO EMV-Filter",
+  "manufacturer": ""
+ },
+ {
+  "rack": "MIRO",
+  "id": "zu MIRO-6",
+  "type": "CNMB/3/KIT Leergehäuse für nachfolgende komponenten",
+  "manufacturer": ""
+ },
+ {
+  "rack": "MIRO",
+  "id": "-",
+  "type": "Swagelock 1/4\" Schottverschraubung",
+  "manufacturer": ""
+ },
+ {
+  "rack": "MIRO",
+  "id": "-",
+  "type": "SWAGELOK Schottverschraubung 6mm",
+  "manufacturer": ""
+ },
+ {
+  "rack": "MIRO",
+  "id": "MIRO-8",
+  "type": "Nullluftkartuschen",
+  "manufacturer": ""
+ },
+ {
+  "rack": "MIRO",
+  "id": "MIRO-15",
+  "type": "WERMA MC55 RGB Blink Summer",
+  "manufacturer": ""
+ },
+ {
+  "rack": "MIRO",
+  "id": "MIRO-Rack-C36",
+  "type": "Lemo ERA.0S.302.CLL",
+  "manufacturer": ""
+ },
+ {
+  "rack": "MIRO",
+  "id": "-",
+  "type": "Reihenklemmen",
+  "manufacturer": ""
+ },
+ {
+  "rack": "MIRO",
+  "id": "-",
+  "type": "MIRO-Rack ZLT Leerrack",
+  "manufacturer": ""
+ },
+ {
+  "rack": "MIRO",
+  "id": "zuletzt bearbeitet",
+  "type": "Änderungsverlauf",
+  "manufacturer": ""
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-3",
+  "type": "Giraff",
+  "manufacturer": "Tofwerk"
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-4",
+  "type": "Pulser",
+  "manufacturer": "Tofwerk"
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-5",
+  "type": "CAN-Distributor",
+  "manufacturer": "Tofwerk"
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-7",
+  "type": "Preamp",
+  "manufacturer": "Tofwerk"
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-8",
+  "type": "ADQ",
+  "manufacturer": "Tofwerk"
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-9",
+  "type": "RF Box BSQ",
+  "manufacturer": "Tofwerk"
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-10",
+  "type": "RF Box",
+  "manufacturer": "Tofwerk"
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-11",
+  "type": "Ion Source PTR",
+  "manufacturer": "Tofwerk"
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-12",
+  "type": "BSQ",
+  "manufacturer": "Tofwerk"
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-13",
+  "type": "T-Stück",
+  "manufacturer": "Huber&Suhner"
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-14",
+  "type": "SMA1 (sa6h -06 2305)",
+  "manufacturer": ""
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-15",
+  "type": "SMA2 (sa6h -06 2305)",
+  "manufacturer": ""
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-16",
+  "type": "1,5kV Heinzinger",
+  "manufacturer": "Heinzinger"
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-19",
+  "type": "H2O Reservoir",
+  "manufacturer": "Tofwerk"
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-20",
+  "type": "TOF Pressure Gauge PBR360",
+  "manufacturer": "Pfeiffer"
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-21",
+  "type": "TOF Temperaturesensor",
+  "manufacturer": ""
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-22",
+  "type": "BSQ Pressure Gauge TPR 280",
+  "manufacturer": "Pfeiffer"
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-23",
+  "type": "IMR Pressure Gauge TPR281",
+  "manufacturer": "Pfeiffer"
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-24",
+  "type": "Fore Pressure Gauge TPR 280",
+  "manufacturer": "Pfeiffer"
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-25",
+  "type": "Housing Temperaturesensor",
+  "manufacturer": ""
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-27",
+  "type": "Zero Valve Typ 075T3MP24-46-5M",
+  "manufacturer": "Bio-Chem Fluidics"
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-28",
+  "type": "Cal Valve Typ 075T3MP24-46-5M",
+  "manufacturer": "Bio-Chem Fluidics"
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-29",
+  "type": "Turbo Pfeiffer SF270",
+  "manufacturer": "Pfeiffer"
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-29-1",
+  "type": "Turbo Cooling Fan für SF270",
+  "manufacturer": "Pfeiffer"
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-32",
+  "type": "Solenoid Fore Valve EVC110M",
+  "manufacturer": "Pfeiffer"
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-36",
+  "type": "Standby Valve",
+  "manufacturer": ""
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-37",
+  "type": "Pressure Control Valve",
+  "manufacturer": "Nanotec Munich (Stellmotor) ST4118D1804-D"
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-38",
+  "type": "PC Giada DE67",
+  "manufacturer": "Giada"
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-43",
+  "type": "Adapterplatine für Zero Air und Cal MFC",
+  "manufacturer": "Tofwerk"
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-45",
+  "type": "NH3 Reservoir",
+  "manufacturer": "Tofwerk"
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-47",
+  "type": "Model EA10952C-120",
+  "manufacturer": "RS PRO"
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-48",
+  "type": "HKA06519034-6J",
+  "manufacturer": "HUNTKEY"
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-17-DO-A",
+  "type": "1551697",
+  "manufacturer": "PHOENIX CONTACT"
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-17-DI-A",
+  "type": "1551697",
+  "manufacturer": "PHOENIX CONTACT"
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-17-TPSAC-A",
+  "type": "Wippschalter 5500 Lit Roker Series (5503PT)",
+  "manufacturer": "BULGIN"
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-17-Gas-MD1  MRV1-17-Gas-MD4",
+  "type": "6mm Schottverschraubung",
+  "manufacturer": "SWAGELOK"
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-17-Gas-Reserve",
+  "type": "1/4\" Schottverschraubung SS-400-61",
+  "manufacturer": "SWAGELOK"
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-17-Gas-CAL",
+  "type": "1/8\" Schottverschraubung SS-200-61",
+  "manufacturer": "SWAGELOK"
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-17-Heating#1",
+  "type": "SMZ1089",
+  "manufacturer": "SIGNAL CONSTRUCT"
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-17-Heating#2",
+  "type": "SMZ1089",
+  "manufacturer": "SIGNAL CONSTRUCT"
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-17-Heating#3",
+  "type": "SMZ1089",
+  "manufacturer": "SIGNAL CONSTRUCT"
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-54",
+  "type": "Heizungssteuerung: Eigenentwicklung Platine im Gehäuse",
+  "manufacturer": "FZJ"
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-58",
+  "type": "Nadelventil Aalborg VM3-TT-0A",
+  "manufacturer": "Aalborg"
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-60",
+  "type": "Nadelventil SS-6MG-MM",
+  "manufacturer": "Swagelok"
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-46",
+  "type": "Molexstecker HT",
+  "manufacturer": "Molex"
+ },
+ {
+  "rack": "MRV1",
+  "id": "MRV1-49",
+  "type": "Molexstecker TT",
+  "manufacturer": "Molex"
+ },
+ {
+  "rack": "MRV2",
+  "id": "MRV2-5",
+  "type": "SMX3000RMHV2UNC",
+  "manufacturer": "APC"
+ },
+ {
+  "rack": "MRV2",
+  "id": "MRV2-12",
+  "type": "EV-PA500",
+  "manufacturer": "EBARA"
+ },
+ {
+  "rack": "MRV2",
+  "id": "MRV2-13",
+  "type": "EBARA Pumpcontrol + Temperaturemonitoring",
+  "manufacturer": "FZJ"
+ },
+ {
+  "rack": "MRV2",
+  "id": "-",
+  "type": "Heizungen",
+  "manufacturer": "KLETTI"
+ },
+ {
+  "rack": "MRV2",
+  "id": "kein Kürzel, da im Heizkreis verbaut",
+  "type": "",
+  "manufacturer": ""
+ },
+ {
+  "rack": "MRV2",
+  "id": "S-Fusion S-AMS S-koh-Rack S-kohpump S-fans S-EBARA-pump S-PumpTempc S-MD4CNT S-MD1",
+  "type": "Wippschalter 5500 Lit Roker Series (5503PT)",
+  "manufacturer": "BULGIN"
+ },
+ {
+  "rack": "MRV2",
+  "id": "Gasflascheneinheit",
+  "type": "",
+  "manufacturer": "Gasflascheneinheit in Verbindung mit MRV2-EMS"
+ },
+ {
+  "rack": "koH",
+  "id": "KOH-2",
+  "type": "Ultra-100 Laser Netzteil",
+  "manufacturer": "Quantel Ultra 100"
+ },
+ {
+  "rack": "koH",
+  "id": "KOH-3",
+  "type": "FZJ Farbstoff- pumpensystem",
+  "manufacturer": "Eigenbau FZJ"
+ },
+ {
+  "rack": "koH",
+  "id": "KOH-5",
+  "type": "Talon Laser Netzteil",
+  "manufacturer": "Spectra Physics Talon-532-20SH"
+ },
+ {
+  "rack": "koH",
+  "id": "KOH-6",
+  "type": "Computer",
+  "manufacturer": "Plugin PICE3910E2"
+ },
+ {
+  "rack": "koH",
+  "id": "KOH-7",
+  "type": "Ametek Blower",
+  "manufacturer": "Ametek SE12RE21S"
+ },
+ {
+  "rack": "koH",
+  "id": "KOH-8",
+  "type": "FZJ Laserplatte",
+  "manufacturer": "Eigenbau FZJ"
+ },
+ {
+  "rack": "koH",
+  "id": "KOH-100",
+  "type": "Leybold-Pumpe",
+  "manufacturer": "Leybold Scrollvac 18 plus"
+ },
+ {
+  "rack": "koH",
+  "id": "KOH-100 · Rack-Ventilatoren",
+  "type": "Rack-Ventilatoren",
+  "manufacturer": "Sunon MEC0382V3- 000U-A99"
+ },
+ {
+  "rack": "koH",
+  "id": "KOH-3",
+  "type": "Farbstoffpumpe",
+  "manufacturer": "Axflow Micropump GJ-N27"
+ },
+ {
+  "rack": "koH",
+  "id": "KOH-3 · Drucksensor Farbstoff",
+  "type": "Drucksensor Farbstoff",
+  "manufacturer": "Setra 209"
+ },
+ {
+  "rack": "koH",
+  "id": "KOH-4",
+  "type": "Monochromator",
+  "manufacturer": "Ocean Optics HR4"
+ },
+ {
+  "rack": "koH",
+  "id": "KOH-4 · Spiegelmotor",
+  "type": "Spiegelmotor",
+  "manufacturer": "Newport Picomotor Motion Controller"
+ },
+ {
+  "rack": "koH",
+  "id": "KOH-4 · Temperaturregler",
+  "type": "Temperaturregler",
+  "manufacturer": "Omega CN32PT-145"
+ },
+ {
+  "rack": "koH",
+  "id": "KOH-8",
+  "type": "Gating-Modul",
+  "manufacturer": "Photek GM-300-3"
+ },
+ {
+  "rack": "koH",
+  "id": "KOH-8 · Photonendetektor",
+  "type": "Photonendetektor",
+  "manufacturer": "Photek MCP"
+ },
+ {
+  "rack": "koH",
+  "id": "KOH-8 · RH-Sensor",
+  "type": "RH-Sensor",
+  "manufacturer": "Vaisala HMP-110"
+ },
+ {
+  "rack": "koH",
+  "id": "KOH-8 · Drucksensor Flussrohr",
+  "type": "Drucksensor Flussrohr",
+  "manufacturer": "Setra 276"
+ },
+ {
+  "rack": "koH",
+  "id": "KOH-8 · Drucksensor Messzelle",
+  "type": "Drucksensor Messzelle",
+  "manufacturer": "Setra 730"
+ },
+ {
+  "rack": "koH",
+  "id": "KOH-8 · Leistungsmesskopf",
+  "type": "Leistungsmesskopf",
+  "manufacturer": "Thorlabs S120VC"
+ },
+ {
+  "rack": "koH",
+  "id": "KOH-Rack (Rückseite) · Edelstahlwellschlauch",
+  "type": "Edelstahlwellschlauch",
+  "manufacturer": "Vacom FX40K25-304"
+ },
+ {
+  "rack": "koH",
+  "id": "KOH-Rack (Rückseite) · Swagelok- Schottverschraubung",
+  "type": "Swagelok- Schottverschraubung",
+  "manufacturer": "SS-10M0-61"
+ },
+ {
+  "rack": "hatchbox",
+  "id": "F1",
+  "type": "Flugzeugsicherung entweder 7,5A oder 10A",
+  "manufacturer": "genauer Typ wird noch mitgeteilt"
+ },
+ {
+  "rack": "hatchbox",
+  "id": "HBX-OPC-Inlet",
+  "type": "Lufteinlass/Einlassdüse",
+  "manufacturer": "FZJ"
+ },
+ {
+  "rack": "hatchbox",
+  "id": "HBX-12",
+  "type": "PRO DCDC 120W 24V 5A",
+  "manufacturer": "WEIDMÜLLER"
+ },
+ {
+  "rack": "hatchbox",
+  "id": "HBX-13",
+  "type": "DDR-60G-12",
+  "manufacturer": "MEANWELL"
+ },
+ {
+  "rack": "hatchbox",
+  "id": "HBX-14",
+  "type": "DDR-60G-24",
+  "manufacturer": "MEANWELL"
+ },
+ {
+  "rack": "hatchbox",
+  "id": "HBX-2",
+  "type": "MAX",
+  "manufacturer": "GOPRO"
+ },
+ {
+  "rack": "hatchbox",
+  "id": "HBX-4 HBX-5",
+  "type": "OPC-N3",
+  "manufacturer": "ALPHASENSE METEK"
+ },
+ {
+  "rack": "hatchbox",
+  "id": "HBX-99",
+  "type": "AvaSpec UV/VIS/NIR",
+  "manufacturer": "AVANTES"
+ },
+ {
+  "rack": "hatchbox",
+  "id": "HBX-ETH HBX-ETH-NO2",
+  "type": "NE8FDPU-TOP",
+  "manufacturer": "NEUTRIK"
+ },
+ {
+  "rack": "hatchbox",
+  "id": "HBX-11",
+  "type": "Lüftungsführung",
+  "manufacturer": "FZJ"
+ },
+ {
+  "rack": "hatchbox",
+  "id": "HBX-IN",
+  "type": "851 07 R 12 3 P50",
+  "manufacturer": "SOURIAU"
+ },
+ {
+  "rack": "hatchbox",
+  "id": "-",
+  "type": "GOPRO Halter",
+  "manufacturer": "ZLT"
+ },
+ {
+  "rack": "hatchbox",
+  "id": "-X….",
+  "type": "Reihenklemme  1521740000",
+  "manufacturer": "WEIDMÜLLER"
+ },
+ {
+  "rack": "hatchbox",
+  "id": "-",
+  "type": "Standard TH35",
+  "manufacturer": "Hutschiene"
+ },
+ {
+  "rack": "hatchbox",
+  "id": "-",
+  "type": "Lüftungsführung_v2",
+  "manufacturer": "FZJ"
+ }
+]
