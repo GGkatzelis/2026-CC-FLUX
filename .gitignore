@@ -7,7 +7,9 @@
 
 # --- confidential documents (already the authoritative copies in Teams) ------
 Documentation/Certification Documentation/
-GC Sampler/
+# GC Sampler is versioned (PID source + notes); keep large released drawings out
+GC Sampler/**/*.pdf
+GC Sampler/**/*.PDF
 # stray copies of released drawings / procurement data that sit loose in Documentation/
 Documentation/*.pdf
 Documentation/*.PDF
