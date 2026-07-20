@@ -35,18 +35,16 @@ def file_hash(absp):
     _HASH[k] = h.hexdigest(); return _HASH[k]
 
 def dedup_paths(paths):
-    """Drop duplicate copies of a document filed in several folders, keeping the
-    first (sorted) copy. A duplicate = byte-identical content, OR the same
-    filename and size (a re-saved copy that differs only by PDF metadata)."""
-    out, seen_hash, seen_ns = [], set(), set()
+    """Drop duplicate copies of a document within ONE order, keeping the first
+    (sorted) copy. A duplicate = byte-identical content, OR the same filename
+    (a re-saved copy under another folder that differs only by PDF metadata)."""
+    out, seen_hash, seen_name = [], set(), set()
     for p in paths:
         hh = file_hash(p)
-        try: sz = os.path.getsize(p)
-        except OSError: sz = -1
-        ns = (os.path.basename(p).lower(), sz)
-        if (hh is not None and hh in seen_hash) or ns in seen_ns: continue
+        bn = os.path.basename(p).lower()
+        if (hh is not None and hh in seen_hash) or bn in seen_name: continue
         if hh is not None: seen_hash.add(hh)
-        seen_ns.add(ns)
+        seen_name.add(bn)
         out.append(p)
     return out
 
@@ -60,6 +58,23 @@ ORDER_TEXT = json.load(open(_otpath, encoding="utf-8")) if os.path.exists(_otpat
 _mlpath = os.path.join(HERE, "manual_links.json")   # {"MRV1-53":"42395789", ...} user-confirmed
 MANUAL = json.load(open(_mlpath, encoding="utf-8")) if os.path.exists(_mlpath) else {}
 MANUAL = {k: v for k, v in MANUAL.items() if not k.startswith("_")}
+_crpath = os.path.join(HERE, "corrections.json")    # human-verified QA corrections
+CORR = json.load(open(_crpath, encoding="utf-8")) if os.path.exists(_crpath) else {}
+NBM = CORR.get("no_bom_match", {})
+SUPPRESS = {k: v for k, v in CORR.get("component_suppress_orders", {}).items() if not k.startswith("_")}
+DROP_FILES = {k: v for k, v in CORR.get("drop_order_files", {}).items() if not k.startswith("_")}
+ORDER_INSTR = {k.lower(): v for k, v in CORR.get("order_instrument", {}).items() if not k.startswith("_")}
+
+_NBM_NO = {s.lower() for s in NBM.get("order_no", [])}
+def order_blocked_from_bom(o):
+    """True if a correction says this order must not auto-link to any component."""
+    if str(o.get("no", "")).lower() in _NBM_NO: return True
+    fl = (o.get("folder", "") or "").lower()
+    if any(s.lower() in fl for s in NBM.get("folder_substr", [])): return True
+    labels = " ".join(p.get("label", "") for p in o.get("pdfs", [])).lower()
+    if any(s.lower() in labels for s in NBM.get("file_substr", [])): return True
+    return False
+
 OUT_HTML = os.path.abspath(os.path.join(HERE, "..", "CC-FLUX_Certification_Browser.html"))
 OO = "Offers_Orders"
 
@@ -244,8 +259,10 @@ def scan_orders(xlsx_idx, xlsx_rows):
         meta = {}
         for t in re.findall(r"PR\d+|\d{6,}", " ".join([ono] + names)):
             if t in xlsx_idx: meta = xlsx_idx[t]; break
+        _drop = DROP_FILES.get(str(ono), [])                      # QA-corrections: stale files
         pdfs = [{"type": pdf_type(n), "label": n, "rel": rel(p), "ok": os.path.exists(p)}
-                for n, p in zip(names, paths)]
+                for n, p in zip(names, paths)
+                if not any(s.lower() in rel(p).lower() for s in _drop)]
         # extracted PDF text (digital/OCR) for these order files
         otext = " ".join(ORDER_TEXT.get(rel(p), {}).get("text", "") for p in paths)
         cids = comp_ids(folder_name, *names, otext)
@@ -309,6 +326,7 @@ def link(components_by_rack, orders):
     for o in orders:
         o["linked"] = []
         if o.get("zlt"): continue          # ZLT/Zeppelin service orders: never link to BOM
+        if order_blocked_from_bom(o): continue   # QA-corrections: carts / GC / over-matchers
         for rk, comps in components_by_rack.items():
             # only match orders to same instrument or general
             if o["instrument"] not in (rk, "general"): continue
@@ -349,7 +367,8 @@ def link(components_by_rack, orders):
                              "pdfs": o["pdfs"], "folder": o["folder"]}
             for score, e in sorted(c["orders"], key=lambda x: -x[0]):
                 if e["no"] not in seen: seen[e["no"]] = e
-            c["orders"] = list(seen.values())[:4]
+            drop = set(SUPPRESS.get(c["id"], []))               # QA-corrections: wrong orders
+            c["orders"] = [e for e in seen.values() if e["no"] not in drop][:4]
             for k in ("_id", "_pn", "_nm", "_nmfull", "_sub"): c.pop(k, None)
 
 # ---- cross-order de-duplication ----
@@ -385,6 +404,8 @@ orders = dedup_across_orders(scan_orders(xlsx_idx, xlsx_rows))
 # drop artifact orders with no documents AND no real PO number (e.g. "MIRO_RACK");
 # xlsx-only rows keep a real order number, so they survive.
 orders = [o for o in orders if o["pdfs"] or re.match(r"^(PR\d|\d{5,}|ZLT-)", str(o["no"]))]
+for o in orders:                                    # QA-corrections: fix rack assignment
+    if str(o["no"]).lower() in ORDER_INSTR: o["instrument"] = ORDER_INSTR[str(o["no"]).lower()]
 link(comps_by, orders)
 
 # per-instrument orders list + meters

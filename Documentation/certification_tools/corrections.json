@@ -1,0 +1,38 @@
+{
+  "_comment": "Human-verified corrections from the 'Error Corrections' review (hatchbox/MRV1/MRV2 docx). Applied on top of the automatic matcher. Extend as more are verified.",
+
+  "no_bom_match": {
+    "_comment": "Orders that must NOT auto-link to any BOM component (carts, generic connectors, folder-name pseudo-orders, GC-Sampler subsystem). They still appear in the order lists / All orders.",
+    "order_no": ["00_general", "RS-PRO LED24V", "PR1190240", "COTEK converter",
+                 "PR1111924_6100065523", "Water bottle", "Option 1"],
+    "folder_substr": ["02_1_gc-sampler"],
+    "file_substr": ["EBM_Papst LZ30-4", "SAP Ariba Buying", "Patchkabel-Flach_CAT6e"]
+  },
+
+  "component_suppress_orders": {
+    "_comment": "Remove specific wrongly-matched orders from a component (component id -> [order no / label]). Display/network adapters wrongly matched to gas fittings, PFA tube wrongly matched to a KF break-through, etc.",
+    "MRV1-G-PFA1/8": ["PR1120858", "PR1120864", "PR1111958_6100065521", "PR1111958_6100065522"],
+    "MRV1-G-KFA":    ["PR1120858", "PR1120864", "PR1111958_6100065521", "PR1111958_6100065522"],
+    "MRV1-G-KFA2":   ["PR1120858", "PR1120864", "PR1111958_6100065521", "PR1111958_6100065522"],
+    "MRV1-17-Vak0":  ["42395601"],
+    "MRV2-Rack-Vak": ["42395601"],
+    "MRV2-Vak-1":    ["PR1111958_6100065521", "PR1111958_6100065522"],
+    "MRV2-Vak-2":    ["PR1111958_6100065521", "PR1111958_6100065522"],
+    "MRV2-Vak-3":    ["PR1111958_6100065521", "PR1111958_6100065522"]
+  },
+
+  "order_instrument": {
+    "_comment": "Force an order's rack assignment (order no -> rack). The water-bottle order is not part of MRV2.",
+    "water bottle": "general"
+  },
+
+  "drop_order_files": {
+    "_comment": "Drop specific stale/duplicate files (order no -> [path substring]). Keeps the newer calibration certificate filed under QM.",
+    "42363681": ["00_general/Calibration/42363681_Kalibrierung_FLUKE_179"]
+  },
+
+  "datasheet_override": {
+    "_comment": "Force a component's datasheet to the correct file (component id -> path relative to onedrive_base). MRV1-18 resolved to MRV1-26's -K sheet; it must be its own -V.",
+    "MRV1-18": "Instruments/05_MR_Vocus_1/documents/Vorbereitung Freigabeunterlagen/datasheets/MRV1-18_-26_-34_-35_-42_BRONKHORST/MRV1-18 WaterMFC/F-201dv-AAD-11-V.pdf"
+  }
+}

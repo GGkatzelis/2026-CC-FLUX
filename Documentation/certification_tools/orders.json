@@ -96,14 +96,7 @@
   ],
   "comp_ids": [],
   "text": "00_general v^' reichelt \"Telektronik BEI SCHRIFTWECHSEL BITTE ANGEBEN reichen elektronik GmbH • Elektronikring 1 •26452 Sande FORSCHUNGSZENTRUM JÜLICH GMBH F-BK 52425 JÜLICH DEUTSCHLAND Versandanschrift Bestellnummer Service zu: 1774795 Rechnung: Kunde: Datum: 1944039 151682R 15.12.2025 118 FORSCHUNGSZENTRUM JÜLICH GMBH WARENANNAHME (M-ME) GEB. 20.05 WESOLEK, CHRISTIAN LEO-BRANDT-STR. 52428 JÜLICH DEUTSCHLAND Lieferschein Lieferdatum: 15.12.2025 Bestellhotline Tel. +49 (0)4422 955-333 Fax +49 (0)4422 955-11 1 www.reichelt.de Buchhaltung Tel.+49 (0)4422 955-105 Fax+49 (0)4422 955-210 verwaltung@reichelt.de Retouren Tel. +49 (0)4422 955-421 Fax+49 (0)4422 955-211 service@reichelt.de Service (E",
-  "linked": [
-   "MIRO:MIRO-V1, MIRO-V2, MIRO-V3,MIRO-V4",
-   "MIRO:MIRO-V5,MIRO-V6",
-   "MRV1:MRV1-17-C03-A",
-   "MRV1:MRV1-61-FanExt-1 MRV1-61-FanExt-2 MRV1-61-FanExt-3",
-   "MRV2:MRV2-14 MRV2-15 MRV2-16 MRV2-17",
-   "MRV2:MRV2-Fanext-1  MRV2-Fanext-2 MRV2-Fanext-3"
-  ]
+  "linked": []
  },
  {
   "no": "PR1083646_6100062544",
@@ -544,12 +537,6 @@
     "ok": true
    },
    {
-    "type": "content",
-    "label": "42363681_Kalibrierung_FLUKE_179.pdf",
-    "rel": "Offers_Orders/00_general/Calibration/42363681_Kalibrierung_FLUKE_179.pdf",
-    "ok": true
-   },
-   {
     "type": "offer",
     "label": "42363681_Angebot_Kalibrierung_FLUKE_179.pdf",
     "rel": "Offers_Orders/QM/Kalibration/42363681_Angebot_Kalibrierung_FLUKE_179.pdf",
@@ -596,12 +583,6 @@
     "type": "content",
     "label": "42387478_Kalibrierter_Drehmomentschlüssel.pdf",
     "rel": "Offers_Orders/00_general/Calibration/42387478_Kalibrierter_Drehmomentschlüssel.pdf",
-    "ok": true
-   },
-   {
-    "type": "order copy",
-    "label": "42387478_Bestellkopie.pdf",
-    "rel": "Offers_Orders/QM/Werkzeug/42387478_Bestellkopie.pdf",
     "ok": true
    },
    {
@@ -1463,14 +1444,7 @@
   ],
   "comp_ids": [],
   "text": "RS-PRO LED24V RS RS Components GmbH Mainzer Landstrae 180, 60327 Frankfurt am Main LIEFERSCHEIN Telefon:069 580014-234 Fax:069 580014-100 Warenempfanger-Nr. E-Mail:kunden.service@rs-components.com 1242032615 Lieferschein-Nr. 11310409 Intermet: de.rs-online.com Bestelldatum 1242032615 Ust.-Id.-Nr.: DE 115 302 343 Lieferdatum 23.10.2024 Steuer-Nr.: 047 242 86741 181. Seite WEEE -Registrierungs-Nr.: DE 41403304 23.10.2024 Paket 1 von 1 RS Components GmbH / Postfach 12 02 52 / 60115 Frankfurt am Main 1von1 Forschungszentrum Julich GmbH Ihre Auftrags-Nr. Wesolek, Christian RS Auftrags-Nr. 6100034306 Leo-Brandt-StraBe 52428Julich 194214335 Pos. Bestell-Nr. Bezeichnung Liefermenge 10 210967 VPE LED",
-  "linked": [
-   "MIRO:zu MIRO-6",
-   "MIRO:zu MIRO-6",
-   "MIRO:MIRO-16",
-   "MRV1:MRV1-53",
-   "MRV2:MRV2-24",
-   "MRV2:D1"
-  ]
+  "linked": []
  },
  {
   "no": "PR696540_6100031859",
@@ -1883,9 +1857,7 @@
   ],
   "comp_ids": [],
   "text": "COTEK converter Allgemeine Geschäftsbedingungen 1. Geltungsbereich 1.1 Nachfolgende Lieferungs- und Zahlungsbedingungen sind für dieses, sowie alle zukünftig zwischen Ihnen (nachfolgend Kunde) und der Trustec Energy GmbH (nachfolgend Lieferant), Technologiepark 20, 91522 Ansbach, vertreten durch den Geschäftsführer, Herrn Manfred Herrmann, geschlossenen Geschäfte, maßgeblich. 1.2 Entgegenstehende oder abweichende Bedingungen des Kunden werden vom Lieferant nicht anerkannt, sofern diesen nicht ausdrücklich zugestimmt wurde. 1.3 Individualvereinbarungen i.S.d. § 305 b BGB zwischen Lieferant und Kunde haben in jedem Fall Vorrang vor diesen Geschäftsbedingungen. Zur Geltung bedürfen solche Verei",
-  "linked": [
-   "MIRO:MIRO-5"
-  ]
+  "linked": []
  },
  {
   "no": "PR647743_6100028611",
@@ -2542,11 +2514,7 @@
   ],
   "comp_ids": [],
   "text": "02_1_GC-Sampler Bronkhorst Deutschland Nord Gm Südfeld 1 B 59174 Kamen FLEXI-FLOW Compact FF-C10 Massendurchflussregler Modellnummer : FF-C10 DBA0237900000000 ANGEBOT An : Forschungszentrum Jülich GmbH Angebot Nr. : D2411925-B z.Hd. : Herrn Wesolek Datum : 4 November, 2024 Tel.-Nr. : 02461/61-85146 Seiten : 3 Fax-Nr. : Haupt-Nr: 02461/618100 E-mail : c.wesolek@fz-juelich.de Referenz : Ihre Anfrage vom 17.10.2024 Forschungszentrum Jülich GmbH Wilhelm-Johnen-Straße 52428 Jülich Germany Sehr geehrter Herr Wesolek, wir danken für Ihre Anfrage und bieten zu unseren Geschäftsbedingungen freibleibend an: 001/000 1 Stk 7.11.731 FLEXI-FLOW Compact FF-C10 Massendurchflussregler Modellnummer : FF-C10 P",
-  "linked": [
-   "MRV2:MRV2-8",
-   "MRV2:MRV2-24",
-   "MRV2:D1"
-  ]
+  "linked": []
  },
  {
   "no": "42397210",
@@ -2587,13 +2555,7 @@
   ],
   "comp_ids": [],
   "text": "02_1_GC-Sampler mouser Mouser-Nr.: 5912-LZ32-2 Herst.- Nr.: LZ32-2 Herst.: ebm-papst S-Index: 000 Kein Index zutreffend (z.B. Büromaterial, Handwerkzeuge, Kleingeräte) Keine Software enthalten Kein Edelmetall oder seltene Erden enthalte Mouser-Nr.: 5912-LZ32-2 Herst.- Nr.: LZ32-2 Herst.: ebm-papst Kunden-Teilenr: Zubehör für Lüfter Guard Grille for 80mm Size Fans or 8000, Plastic, Screw Connection, 4.5mm Hole RoHS-konform 2 2 Versand sofort 3,61 € 7,22 € Mouser-Nr.: 5912-8414NL Herst.- Nr.: 8414NL Herst.: ebm-papst Kunden-Teilenr: DC-Lüfter DC Tubeaxial Fan, 80x80x25mm, 24VDC, 19.4CFM, 0.7W, 17dBA, 1500RPM, Ball Bearing RoHS-konform 2 2 Versand sofort 31,49 € 62,98 € Mouser-Nr.: 739-38700670",
-  "linked": [
-   "MRV2:MRV2-8",
-   "MRV2:MRV2-F-Signal",
-   "MRV2:MRV2-24",
-   "MRV2:F-Heating-Noseboom (3AT) F-heating-MIRO&PICARRO (500mAT) F-heating-MRV1 (1AT) F-heating-MRV2-GC (2AT) F-heating-koh (3AT) F-PID-Noseboom (1AT) F-PID-MIRO&PICARRO (1AT) F-PID-MRV1 (1AT) F-PID-MRV2-GC (1AT) F-PID-koh (1AT)",
-   "MRV2:D1"
-  ]
+  "linked": []
  },
  {
   "no": "02_1_GC-Sampler",
@@ -2618,51 +2580,7 @@
    "MRV1-2"
   ],
   "text": "02_1_GC-Sampler Klicken Sie auf die Position, um Genehmiger hinzuzufügen. Eingereicht Genehmigungsablauf Anmerkungen Anlagen  Verschieben Sie die Datei per Drag-and-Drop hierher oder durchsuchen Sie für den Upload, und klicken Sie dann auf die Schaltfläche „Hinzufügen“. Lieferanschrift Leo-Brandt-Straße 52428 Jülich Deutschland Kontierung: Sachkonto (0000040040 (EDV- Hardware, Datenträger uä.))- 2 Artikel Sachkonto (0000040021 (Werkstoffe, Klein- und Normteile))- 1 Artikel Sachkonto (0000040065 (Geräte nicht aktivierungspflichtig))- 1 Artikel Mehr... €550,76 EUR Gesamtkosten Erweiterte Optionen anzeigen Artikel (8) Anforderung Kreutzer... Genehmigt Schreiben Sie Ihre Anmerkung... Mit dem L",
-  "linked": [
-   "MRV2:MRV2-8",
-   "MRV2:MRV2-Rack-9",
-   "MRV2:MRV2-F-Signal",
-   "MRV2:MRV2-24",
-   "MRV2:MRV2-18-Noseboom MRV2-18-MIRO/PICARRO MRV2-18-MRV1 MRV2-18-MRV2-GC MRV2-18-koh",
-   "MRV2:F-Heating-Noseboom (3AT) F-heating-MIRO&PICARRO (500mAT) F-heating-MRV1 (1AT) F-heating-MRV2-GC (2AT) F-heating-koh (3AT) F-PID-Noseboom (1AT) F-PID-MIRO&PICARRO (1AT) F-PID-MRV1 (1AT) F-PID-MRV2-GC (1AT) F-PID-koh (1AT)",
-   "MRV2:MRV2-18-Rack-J-Noseboom MRV2-18-Rack-J-MIRO/PICARRO MRV2-18-Rack-J-MRV1 MRV2-18-Rack-J-MRV2-GC MRV2-18-Rack-J-koh",
-   "MRV2:D1",
-   "MRV2:koh-power-AC-MRV2-Rack-J39 koh-power-AC-MRV2-Rack-J40 MRV1-power-AC-MRV2-Rack-J43 Fusion-power-AC-MRV2-Rack-J47 AMS-power-AC-MRV2-Rack-J48",
-   "MRV2:MRV2-Rack-koh-C25 MRV2-Rack-MRV1-C26 MRV2-Rack-MIRO-C30 MRV2-Rack-Router-C31 MRV2-Rack-Noseboom-C32 MRV2-Rack-hatchbox-C33 MRV2-Rack-Fusion-C34 MRV2-Rack-AMS-C35",
-   "MRV2:MRV2-Rack-J11 MRV2-Rack-J37",
-   "MRV2:MRV2-Rack-J7 MRV2-Rack-J9 MRV2-Rack-J35",
-   "MRV2:MRV2-Rack-J45",
-   "MRV2:MRV2-Rack-J52",
-   "MRV2:MRV2-Rack-J53 MRV2-Rack-J54 MRV2-Rack-J55",
-   "MRV2:MRV2-Rack-19",
-   "MRV2:MRV2-Rack-23",
-   "MRV2:MRV2-F-USV-IN",
-   "MRV2:MRV2-JFan",
-   "MRV2:MRV2-F-Fan",
-   "MRV2:MRV2-Fanext-1  MRV2-Fanext-2 MRV2-Fanext-3",
-   "MRV2:MRV2-Rack-GCS MRV2-Rack-CALGAS",
-   "MRV2:MRV2-Rack-MD1 MRV2-Rack-MD4",
-   "MRV2:MRV2-Gas",
-   "MRV2:MRV2-Gas-1",
-   "MRV2:MRV2-Gas-2",
-   "MRV2:MRV2-Gas-3",
-   "MRV2:MRV2-Gas-4",
-   "MRV2:MRV2-Gas-5",
-   "MRV2:MRV2-Gas-5A",
-   "MRV2:MRV2-Gas-5B",
-   "MRV2:MRV2-Gas-6",
-   "MRV2:MRV2-Gas-7",
-   "MRV2:MRV2-Vak-1",
-   "MRV2:MRV2-Vak-2",
-   "MRV2:MRV2-Vak-3",
-   "MRV2:MRV2-Vak-4",
-   "MRV2:MRV2-Vak-5",
-   "MRV2:MRV2-Vak-6",
-   "MRV2:MRV2-Vak-7",
-   "MRV2:MRV2-Rack-Vak",
-   "MRV2:MRV2-MD1-1 MRV2-MD1-2",
-   "MRV2:MRV2-MD4-1"
-  ]
+  "linked": []
  },
  {
   "no": "PR1088531_6100063055",
@@ -2685,9 +2603,7 @@
   ],
   "comp_ids": [],
   "text": "02_1_GC-Sampler Ariba diverse Anbieter siehe Liste E3600803 fS7reichelt elektronik BEI SCHRIFTWECHSEL BITTE ANGEBEN reichelt elektronik GmbH • Elektronikring 1 •26452 Sande FORSCHUNGSZENTRUM JÜLICH GMBH F-BK 52425 JÜLICH DEUTSCHLAND Bestellnummer 6100063055 392;. Versandanschrift Rechnung: 2211220 Kunde: USt-ID: Datum: FORSCHUNGSZENTRUM JÜLICH GMBH WAR-ENANNAHME (M-ME) GEB. 20.05 WESOLEK, CHRISTIAN LEO-BRANDT-STR. 52428 JÜLICH DEUTSCHLAND 151682R DE122624631 10.02.2026 177 Lieferschein Lieferdatum: 10.02.2026 Bestellholline Tel. +49 (0)4422 955-333 Fax+49 (0)4422 955-111 www.reichelt.de Buchhaltung Tel.+49 (0)4422 955-105 Fax+49 (0)4422 955-210 verwaltung@reichelt.de Retouren Tel. +49 (0)442",
-  "linked": [
-   "MRV2:MRV2-8"
-  ]
+  "linked": []
  },
  {
   "no": "PR1088531_6100063056",
@@ -2716,9 +2632,7 @@
   ],
   "comp_ids": [],
   "text": "02_1_GC-Sampler Ariba diverse Anbieter siehe Liste E3600803 RS Components GmbH Mainzer Landstraße 180, 60327 Frankfurt am Main Telefon: 069 580014-234 E-Mail: kiuiden.seivice@rs.rsgroup.com Internet: de.rs-onliiie.com Ust.-Id.-Nr.: DE 115 302 343 WEEE -Registrierungs-Nr.: DE 41403304 1262113433 RS Components GmbH / Maiiuer Landstraße 180 / 60327 Frankfurt am Main Forschungszentrum Jülich OmbH Wesolek, Christian Leo-Brandt-Straße 52428 Jülich Ihre Auftrags-Nr. RS Auftrags-Nr. LIEFERSCHEIN Warenempfänger-Nr. Lieferschein-Nr. Bestelldatum Lieferdatum Seite Paket 11310409 1262113433 09.02.2026 09.02.2026 l von l l von l 6100063056 3016188449 723 Pos. BesteU-Nr. Bezeichnung Liefennenge VPE 10 740",
-  "linked": [
-   "MRV2:MRV2-8"
-  ]
+  "linked": []
  },
  {
   "no": "PR1088892_6100063099",
@@ -2741,9 +2655,7 @@
   ],
   "comp_ids": [],
   "text": "02_1_GC-Sampler Farnell HARTING 09670090435 D-SUB-ENDGEHÄUSE, 75/180ø, GRÖSSE D E3600803 Lieferschein Farnell ui»A^i:t«..mimi FORSCHUNGSZENTRUM JUELICH GMBH WESOLEK, CHRISTIAN LEO-BRANDT-STRASSE 52428 JUELICH Lleferadresse 3-73- FORSCHUNGSZENTRUM JUELICH GMBH F-BK 52425 JUELICH Rechnungsadresse Farnell GmbH Im Technologiepark 2-8, 85586 Poing Deutschland Tel: +49 (0)89 61 39 39 39 Ihre Auftragsnummer 1111111111111111111111111 6100063099 Bestellung erteilt von HERRN CHRISTIAN WESOLEK Lieferhinweise PRIORITYOBU Kundennr. 750608 Unsere Auftragsnr, 1805-9290/01 Lieferscheinnummer lifffflinmn 4351095 INTERNAL USE ONLY: Despatch Nymber iuunflmBBm DUK14351095 Email: verkauf@farnell.com www.farnell.",
-  "linked": [
-   "MRV2:MRV2-8"
-  ]
+  "linked": []
  },
  {
   "no": "42397197",
@@ -3575,6 +3487,29 @@
   "linked": [
    "MRV2:\"MRV2-3\""
   ]
+ },
+ {
+  "no": "PR1190240_6100073542",
+  "instrument": "MRV2",
+  "folder": "Offers_Orders/02_MR_VOCUS_2",
+  "folder_name": "02_MR_VOCUS_2",
+  "manufacturer": "rs-components",
+  "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
+  "price": "69.24",
+  "delivered": "2026-07-15",
+  "use": "MRV2, MRV1, MIRO",
+  "zlt": false,
+  "pdfs": [
+   {
+    "type": "content",
+    "label": "PR1190240_6100073542_Antennenkabel.pdf",
+    "rel": "Offers_Orders/02_MR_VOCUS_2/PR1190240_6100073542_Antennenkabel.pdf",
+    "ok": true
+   }
+  ],
+  "comp_ids": [],
+  "text": "02_MR_VOCUS_2 rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803 PR1190240_6100073542_Antennenkabel.pdf",
+  "linked": []
  },
  {
   "no": "16 Port switch",
@@ -4591,7 +4526,7 @@
  },
  {
   "no": "water bottle",
-  "instrument": "MRV2",
+  "instrument": "general",
   "folder": "Offers_Orders/02_MR_VOCUS_2/water bottle",
   "folder_name": "water bottle",
   "manufacturer": "",
@@ -5341,10 +5276,16 @@
     "label": "42406801_Kugelsperrbolzen.pdf",
     "rel": "Offers_Orders/13_hatchbox/2026/42406801_Kugelsperrbolzen.pdf",
     "ok": true
+   },
+   {
+    "type": "delivery note",
+    "label": "42406801_Lieferschein.pdf",
+    "rel": "Offers_Orders/13_hatchbox/2026/42406801_Lieferschein.pdf",
+    "ok": true
    }
   ],
   "comp_ids": [],
-  "text": "2026 Otto Ganter GmbH & Co. KG Normteilfabrik Triberger Str. 3 78120 Furtwangen GN 113.7 Kugelsperrbolzen Artikelnummer: 113.7-5-10 E3600804 42406801_Bestellkopie.pdf 42406801_Kugelsperrbolzen.pdf",
+  "text": "2026 Otto Ganter GmbH & Co. KG Normteilfabrik Triberger Str. 3 78120 Furtwangen GN 113.7 Kugelsperrbolzen Artikelnummer: 113.7-5-10 E3600804 42406801_Bestellkopie.pdf 42406801_Kugelsperrbolzen.pdf 42406801_Lieferschein.pdf",
   "linked": []
  },
  {
@@ -5560,9 +5501,7 @@
   ],
   "comp_ids": [],
   "text": "option 1 REVIBIONB (CAD CONTROLLED DO NOT MANUALLY PEVISE) ALT IM7OO DO Drt AG LTR DCN DATE DESCRIPTION APPROVED PH 11-29-05 5299 MULTPLE CHANGES UHN, 1022 GENERIC I.D. LABEL (OPTIONAL) 0.13 Notes: 1. BETRIEBSDRUCK: 300 BAR 2. FRUEFDRUCK: 450 BAR 3. MNDEBTBERBTCRWUCK: GOO BAR 4.MAXGEWCHT:3.4KG 6. VLUME: 4.7 UTEr 8. LEBENBDALERJAHRE: 3O YRS 7.PRUEFUNG:EN12245 23.3+2 CARBONGLASS/EPOXY RESN COMPOGMEOVERRAP 20.13 -PORT PER DETAIL 'A' 20.13 M1B X 1.5-BH 13 THREADS MIN. 81,48 [37.可] 6.28 [134.1] MAX DETAIL \"A\" SERAL NO. I.D. LABEL SCALE: NONE 0.B0[20.3JMIN (DIMENSION IN MILLIMETERS) 20.70 [526.7] MAX BHELL DWG.: 1272275 SPUNPORTED LINER DWG.: 1271836 THIS DWG.DESCRIBES SCIMODEL:ALT-047C QUALJTEST ",
-  "linked": [
-   "MRV2:MRV2-Gas-1"
-  ]
+  "linked": []
  },
  {
   "no": "32601024",
@@ -5747,6 +5686,41 @@
   "linked": [
    "hatchbox:HBX-3"
   ]
+ },
+ {
+  "no": "mobilfunk",
+  "instrument": "general",
+  "folder": "Offers_Orders/mobilfunk",
+  "folder_name": "mobilfunk",
+  "manufacturer": "",
+  "description": "",
+  "price": "",
+  "delivered": "",
+  "use": "",
+  "zlt": false,
+  "pdfs": [
+   {
+    "type": "content",
+    "label": "Vertragsverlängerung 01709050740.pdf",
+    "rel": "Offers_Orders/mobilfunk/Vertragsverlängerung 01709050740.pdf",
+    "ok": true
+   },
+   {
+    "type": "content",
+    "label": "Vertragsverlängerung 01709050740_signed_CW.pdf",
+    "rel": "Offers_Orders/mobilfunk/Vertragsverlängerung 01709050740_signed_CW.pdf",
+    "ok": true
+   },
+   {
+    "type": "content",
+    "label": "Vertragsverlängerung 01709050740_signed_CW_ep.pdf",
+    "rel": "Offers_Orders/mobilfunk/Vertragsverlängerung 01709050740_signed_CW_ep.pdf",
+    "ok": true
+   }
+  ],
+  "comp_ids": [],
+  "text": "mobilfunk Vertragsverlängerung 01709050740.pdf Vertragsverlängerung 01709050740_signed_CW.pdf Vertragsverlängerung 01709050740_signed_CW_ep.pdf",
+  "linked": []
  },
  {
   "no": "42327554",
@@ -7674,68 +7648,6 @@
   "comp_ids": [],
   "text": "Automation Optoengineering - Köpenicker Straße 325 - 12555 Berlin LWL IR400 PVC1600 2xSMA Schutzschlauch PVC-schwarz beidseitig SMA mit 6-kant E3600803",
   "linked": []
- },
- {
-  "no": "PR1190240",
-  "instrument": "MRV2",
-  "folder": "",
-  "folder_name": "",
-  "manufacturer": "rs-components",
-  "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
-  "price": "69.24",
-  "delivered": "2026-07-15",
-  "use": "MRV2, MRV1, MIRO",
-  "zlt": false,
-  "pdfs": [],
-  "comp_ids": [
-   "MRV1-1",
-   "MRV1-2"
-  ],
-  "text": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
-  "linked": [
-   "MRV2:MRV2-Rack-9",
-   "MRV2:MRV2-F-Signal",
-   "MRV2:MRV2-18-Noseboom MRV2-18-MIRO/PICARRO MRV2-18-MRV1 MRV2-18-MRV2-GC MRV2-18-koh",
-   "MRV2:F-Heating-Noseboom (3AT) F-heating-MIRO&PICARRO (500mAT) F-heating-MRV1 (1AT) F-heating-MRV2-GC (2AT) F-heating-koh (3AT) F-PID-Noseboom (1AT) F-PID-MIRO&PICARRO (1AT) F-PID-MRV1 (1AT) F-PID-MRV2-GC (1AT) F-PID-koh (1AT)",
-   "MRV2:MRV2-18-Rack-J-Noseboom MRV2-18-Rack-J-MIRO/PICARRO MRV2-18-Rack-J-MRV1 MRV2-18-Rack-J-MRV2-GC MRV2-18-Rack-J-koh",
-   "MRV2:S-Fusion S-AMS S-koh-Rack S-kohpump S-fans S-EBARA-pump S-PumpTempc S-MD4CNT S-MD1",
-   "MRV2:F-router F-switch F-MD1 F-MD4CNT F-PC F-PumpTempc F-EBARA-pump F-Fans F-kohpump F-koh-Rack F-MRV1 F-socket F-AMS  F-Fusion",
-   "MRV2:koh-power-AC-MRV2-Rack-J39 koh-power-AC-MRV2-Rack-J40 MRV1-power-AC-MRV2-Rack-J43 Fusion-power-AC-MRV2-Rack-J47 AMS-power-AC-MRV2-Rack-J48",
-   "MRV2:MRV2-Rack-koh-C25 MRV2-Rack-MRV1-C26 MRV2-Rack-MIRO-C30 MRV2-Rack-Router-C31 MRV2-Rack-Noseboom-C32 MRV2-Rack-hatchbox-C33 MRV2-Rack-Fusion-C34 MRV2-Rack-AMS-C35",
-   "MRV2:MRV2-Rack-J11 MRV2-Rack-J37",
-   "MRV2:MRV2-Rack-J7 MRV2-Rack-J9 MRV2-Rack-J35",
-   "MRV2:MRV2-Rack-J45",
-   "MRV2:MRV2-Rack-J52",
-   "MRV2:MRV2-Rack-J53 MRV2-Rack-J54 MRV2-Rack-J55",
-   "MRV2:MRV2-Rack-19",
-   "MRV2:MRV2-Rack-23",
-   "MRV2:MRV2-F-USV-IN",
-   "MRV2:MRV2-JFan",
-   "MRV2:MRV2-F-Fan",
-   "MRV2:MRV2-Fanext-1  MRV2-Fanext-2 MRV2-Fanext-3",
-   "MRV2:MRV2-Rack-GCS MRV2-Rack-CALGAS",
-   "MRV2:MRV2-Rack-MD1 MRV2-Rack-MD4",
-   "MRV2:MRV2-Gas",
-   "MRV2:MRV2-Gas-1",
-   "MRV2:MRV2-Gas-2",
-   "MRV2:MRV2-Gas-3",
-   "MRV2:MRV2-Gas-4",
-   "MRV2:MRV2-Gas-5",
-   "MRV2:MRV2-Gas-5A",
-   "MRV2:MRV2-Gas-5B",
-   "MRV2:MRV2-Gas-6",
-   "MRV2:MRV2-Gas-7",
-   "MRV2:MRV2-Vak-1",
-   "MRV2:MRV2-Vak-2",
-   "MRV2:MRV2-Vak-3",
-   "MRV2:MRV2-Vak-4",
-   "MRV2:MRV2-Vak-5",
-   "MRV2:MRV2-Vak-6",
-   "MRV2:MRV2-Vak-7",
-   "MRV2:MRV2-Rack-Vak",
-   "MRV2:MRV2-MD1-1 MRV2-MD1-2",
-   "MRV2:MRV2-MD4-1"
-  ]
  },
  {
   "no": "PR642230",

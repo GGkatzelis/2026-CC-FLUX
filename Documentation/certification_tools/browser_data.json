@@ -88,6 +88,12 @@
     "ok": true
    },
    {
+    "label": "07 931 0161-000-01-001.pdf",
+    "rel": "Instruments/01_MIRO/Freigabeunterlagen/Freigegeben durch ZLT/07 931 0161-000-01-001.pdf",
+    "ext": "pdf",
+    "ok": true
+   },
+   {
     "label": "07_931_3620-000_000.pdf",
     "rel": "Instruments/01_MIRO/Freigabeunterlagen/Freigegeben durch ZLT/07_931_3620-000_000.pdf",
     "ext": "pdf",
@@ -120,6 +126,12 @@
    {
     "label": "A07_931_3620-00E_A-.pdf",
     "rel": "Instruments/01_MIRO/Freigabeunterlagen/Freigegeben durch ZLT/A07_931_3620-00E_A-.pdf",
+    "ext": "pdf",
+    "ok": true
+   },
+   {
+    "label": "Feuerloescher_Kit_LH-+-N07 931 0161-000_01 (002).pdf",
+    "rel": "Instruments/01_MIRO/Freigabeunterlagen/Freigegeben durch ZLT/Feuerloescher_Kit_LH-+-N07 931 0161-000_01 (002).pdf",
     "ext": "pdf",
     "ok": true
    },
@@ -351,22 +363,6 @@
         "type": "delivery note",
         "label": "42355619_Lieferschein.pdf",
         "rel": "Offers_Orders/01_MIRO/2024/COTEK converter/42355619_Lieferschein.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/01_MIRO/2024/COTEK converter"
-     },
-     {
-      "no": "COTEK converter",
-      "why": "part-no",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "terms",
-        "label": "AGB-TRUSTEC-DE.PDF",
-        "rel": "Offers_Orders/01_MIRO/2024/COTEK converter/AGB-TRUSTEC-DE.PDF",
         "ok": true
        }
       ],
@@ -742,22 +738,6 @@
     "ref": "\"2drl_e.pdf\"",
     "order": null,
     "orders": [
-     {
-      "no": "RS-PRO LED24V",
-      "why": "part-no",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "delivery note",
-        "label": "Lieferschein.pdf",
-        "rel": "Offers_Orders/00_general/RS-PRO LED24V/Lieferschein.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/00_general/RS-PRO LED24V"
-     },
      {
       "no": "PR738240_6100034602",
       "why": "part-no",
@@ -1243,22 +1223,6 @@
     "ref": "\"LED-swzu08728cra.pdf\"",
     "order": null,
     "orders": [
-     {
-      "no": "RS-PRO LED24V",
-      "why": "part-no",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "delivery note",
-        "label": "Lieferschein.pdf",
-        "rel": "Offers_Orders/00_general/RS-PRO LED24V/Lieferschein.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/00_general/RS-PRO LED24V"
-     },
      {
       "no": "WELOTEC PC-system",
       "why": "part-no",
@@ -1863,22 +1827,6 @@
     "order": null,
     "orders": [
      {
-      "no": "RS-PRO LED24V",
-      "why": "part-no",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "delivery note",
-        "label": "Lieferschein.pdf",
-        "rel": "Offers_Orders/00_general/RS-PRO LED24V/Lieferschein.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/00_general/RS-PRO LED24V"
-     },
-     {
       "no": "PR1041031_6100058244",
       "why": "part-no",
       "delivered": "2025-11-20",
@@ -2000,40 +1948,6 @@
        }
       ],
       "folder": "Offers_Orders/00_general"
-     },
-     {
-      "no": "00_general",
-      "why": "part-no",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "delivery note",
-        "label": "Patchkabel-Flach_CAT6e_Lieferschein.pdf",
-        "rel": "Offers_Orders/00_general/Patchkabel-Flach_CAT6e_Lieferschein.pdf",
-        "ok": true
-       },
-       {
-        "type": "delivery note",
-        "label": "Sicherungsmuttern_M3_Lieferschein.pdf",
-        "rel": "Offers_Orders/00_general/Sicherungsmuttern_M3_Lieferschein.pdf",
-        "ok": true
-       },
-       {
-        "type": "delivery note",
-        "label": "Sicherungsmuttern_M3_M4_M5_Lieferschein.pdf",
-        "rel": "Offers_Orders/00_general/Sicherungsmuttern_M3_M4_M5_Lieferschein.pdf",
-        "ok": true
-       },
-       {
-        "type": "content",
-        "label": "Zusatzluefter_120x120_230VAC.pdf",
-        "rel": "Offers_Orders/00_general/Zusatzluefter_120x120_230VAC.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/00_general"
      }
     ]
    },
@@ -2109,40 +2023,6 @@
        }
       ],
       "folder": "Offers_Orders/00_general"
-     },
-     {
-      "no": "00_general",
-      "why": "part-no",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "delivery note",
-        "label": "Patchkabel-Flach_CAT6e_Lieferschein.pdf",
-        "rel": "Offers_Orders/00_general/Patchkabel-Flach_CAT6e_Lieferschein.pdf",
-        "ok": true
-       },
-       {
-        "type": "delivery note",
-        "label": "Sicherungsmuttern_M3_Lieferschein.pdf",
-        "rel": "Offers_Orders/00_general/Sicherungsmuttern_M3_Lieferschein.pdf",
-        "ok": true
-       },
-       {
-        "type": "delivery note",
-        "label": "Sicherungsmuttern_M3_M4_M5_Lieferschein.pdf",
-        "rel": "Offers_Orders/00_general/Sicherungsmuttern_M3_M4_M5_Lieferschein.pdf",
-        "ok": true
-       },
-       {
-        "type": "content",
-        "label": "Zusatzluefter_120x120_230VAC.pdf",
-        "rel": "Offers_Orders/00_general/Zusatzluefter_120x120_230VAC.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/00_general"
      }
     ]
    },
@@ -2194,11 +2074,11 @@
    "ds_missing": 3,
    "n_comp": 49,
    "ordered": 29,
-   "n_orders": 58
+   "n_orders": 56
   },
   "notes": [],
   "subsections": [],
-  "ds_pool_size": 553,
+  "ds_pool_size": 555,
   "orders": [
    {
     "no": "6100072119",
@@ -2231,51 +2111,6 @@
      "MRV2:MRV2-Fanext-1  MRV2-Fanext-2 MRV2-Fanext-3"
     ],
     "text": "00_general Farnell Lüfter 230VAC + Fingerschutz E3600803 Lieferschein Farnell waHiViiasaasssRn FORSCHUNGSZENTRUM JUELICH GMBH EVA PFANNERSTILL LEO-BRANDT-STRASSE 52428 JUELICH / 270. FORSCHUNGSZENTRUM JUELICH GMBH F-BK 52425 JUELICH Farnell GmbH Im Technologiepark 2-8, 85586 Poing Deutschland Lleferadresse Rechnungsadresse Tel: +49 (0)89 61 39 39 39 Ihre Auftragsnummer 1111111111111111111111111 6100072119 Bestellungerteiltvon FRAU EVA PFANNERSTILL Lieferhinweise PRIORITY OBU Kundennr. 750608 Unsere Auftragsnr. 1986-3948/01 Lieferscheinnummer 111111111111111111111 5323104- INTERNAL USE ONLY; Des patch My mber iiiiiMffliiiii DUK15323104 Email: verkauf@farnell.com www.farnell.com 19300BUINSP Da"
-   },
-   {
-    "no": "00_general",
-    "instrument": "general",
-    "folder_name": "00_general",
-    "manufacturer": "",
-    "description": "",
-    "delivered": "",
-    "price": "",
-    "pdfs": [
-     {
-      "type": "delivery note",
-      "label": "Patchkabel-Flach_CAT6e_Lieferschein.pdf",
-      "rel": "Offers_Orders/00_general/Patchkabel-Flach_CAT6e_Lieferschein.pdf",
-      "ok": true
-     },
-     {
-      "type": "delivery note",
-      "label": "Sicherungsmuttern_M3_Lieferschein.pdf",
-      "rel": "Offers_Orders/00_general/Sicherungsmuttern_M3_Lieferschein.pdf",
-      "ok": true
-     },
-     {
-      "type": "delivery note",
-      "label": "Sicherungsmuttern_M3_M4_M5_Lieferschein.pdf",
-      "rel": "Offers_Orders/00_general/Sicherungsmuttern_M3_M4_M5_Lieferschein.pdf",
-      "ok": true
-     },
-     {
-      "type": "content",
-      "label": "Zusatzluefter_120x120_230VAC.pdf",
-      "rel": "Offers_Orders/00_general/Zusatzluefter_120x120_230VAC.pdf",
-      "ok": true
-     }
-    ],
-    "comp_ids": [],
-    "linked": [
-     "MIRO:MIRO-V1, MIRO-V2, MIRO-V3,MIRO-V4",
-     "MIRO:MIRO-V5,MIRO-V6",
-     "MRV1:MRV1-17-C03-A",
-     "MRV1:MRV1-61-FanExt-1 MRV1-61-FanExt-2 MRV1-61-FanExt-3",
-     "MRV2:MRV2-14 MRV2-15 MRV2-16 MRV2-17",
-     "MRV2:MRV2-Fanext-1  MRV2-Fanext-2 MRV2-Fanext-3"
-    ],
-    "text": "00_general v^' reichelt \"Telektronik BEI SCHRIFTWECHSEL BITTE ANGEBEN reichen elektronik GmbH • Elektronikring 1 •26452 Sande FORSCHUNGSZENTRUM JÜLICH GMBH F-BK 52425 JÜLICH DEUTSCHLAND Versandanschrift Bestellnummer Service zu: 1774795 Rechnung: Kunde: Datum: 1944039 151682R 15.12.2025 118 FORSCHUNGSZENTRUM JÜLICH GMBH WARENANNAHME (M-ME) GEB. 20.05 WESOLEK, CHRISTIAN LEO-BRANDT-STR. 52428 JÜLICH DEUTSCHLAND Lieferschein Lieferdatum: 15.12.2025 Bestellhotline Tel. +49 (0)4422 955-333 Fax +49 (0)4422 955-11 1 www.reichelt.de Buchhaltung Tel.+49 (0)4422 955-105 Fax+49 (0)4422 955-210 verwaltung@reichelt.de Retouren Tel. +49 (0)4422 955-421 Fax+49 (0)4422 955-211 service@reichelt.de Service (E"
    },
    {
     "no": "42372103",
@@ -2651,33 +2486,6 @@
     "text": "NEUTRIK 01 W:00001 14 V5 10 CM0 co^ö ^fNR^D 272 Lieferschein Rechnungs-/Leistungsdatum 12.05.2026 Lieferschein-Nr. 9785840713 Kundennummer 4012714 Bestelldatum 11.05.2026 UID-Nr des Leistungsempf.DE210861826 Referenz 6100069396 Conrad Electronic SE * Klaus-Conrad-Str.1 * 92242 Hirschau Forschungszentrum Jülich Gmbh Wesolek, Christian 6100069396 Leo-Brandt-Straße 52428 Jülich Pos. 10 Art.-Nr. Artikelbezeichnung PAYLOADID:1778502541005.1985131998.000004495@rvWbEjCX6vwLt/bNbr w3ePVR f PAYLOADID2:Us= 3123458 etherCON TOP airtight Einbaubuchse ARTIKELNR: 3123458-BP HS-Code:85366990 CoO: CN DUAL USE:NO ECCN:NO Menge W Sie möchten Ware zurücksenden? QR-Code scannen - Artikel auswählen - Label druck"
    },
    {
-    "no": "RS-PRO LED24V",
-    "instrument": "general",
-    "folder_name": "RS-PRO LED24V",
-    "manufacturer": "",
-    "description": "",
-    "delivered": "",
-    "price": "",
-    "pdfs": [
-     {
-      "type": "delivery note",
-      "label": "Lieferschein.pdf",
-      "rel": "Offers_Orders/00_general/RS-PRO LED24V/Lieferschein.pdf",
-      "ok": true
-     }
-    ],
-    "comp_ids": [],
-    "linked": [
-     "MIRO:zu MIRO-6",
-     "MIRO:zu MIRO-6",
-     "MIRO:MIRO-16",
-     "MRV1:MRV1-53",
-     "MRV2:MRV2-24",
-     "MRV2:D1"
-    ],
-    "text": "RS-PRO LED24V RS RS Components GmbH Mainzer Landstrae 180, 60327 Frankfurt am Main LIEFERSCHEIN Telefon:069 580014-234 Fax:069 580014-100 Warenempfanger-Nr. E-Mail:kunden.service@rs-components.com 1242032615 Lieferschein-Nr. 11310409 Intermet: de.rs-online.com Bestelldatum 1242032615 Ust.-Id.-Nr.: DE 115 302 343 Lieferdatum 23.10.2024 Steuer-Nr.: 047 242 86741 181. Seite WEEE -Registrierungs-Nr.: DE 41403304 23.10.2024 Paket 1 von 1 RS Components GmbH / Postfach 12 02 52 / 60115 Frankfurt am Main 1von1 Forschungszentrum Julich GmbH Ihre Auftrags-Nr. Wesolek, Christian RS Auftrags-Nr. 6100034306 Leo-Brandt-StraBe 52428Julich 194214335 Pos. Bestell-Nr. Bezeichnung Liefermenge 10 210967 VPE LED"
-   },
-   {
     "no": "PR696540_6100031859",
     "instrument": "general",
     "folder_name": "RS_PRO Druckschalter",
@@ -2974,9 +2782,7 @@
      }
     ],
     "comp_ids": [],
-    "linked": [
-     "MIRO:MIRO-5"
-    ],
+    "linked": [],
     "text": "COTEK converter Allgemeine Geschäftsbedingungen 1. Geltungsbereich 1.1 Nachfolgende Lieferungs- und Zahlungsbedingungen sind für dieses, sowie alle zukünftig zwischen Ihnen (nachfolgend Kunde) und der Trustec Energy GmbH (nachfolgend Lieferant), Technologiepark 20, 91522 Ansbach, vertreten durch den Geschäftsführer, Herrn Manfred Herrmann, geschlossenen Geschäfte, maßgeblich. 1.2 Entgegenstehende oder abweichende Bedingungen des Kunden werden vom Lieferant nicht anerkannt, sofern diesen nicht ausdrücklich zugestimmt wurde. 1.3 Individualvereinbarungen i.S.d. § 305 b BGB zwischen Lieferant und Kunde haben in jedem Fall Vorrang vor diesen Geschäftsbedingungen. Zur Geltung bedürfen solche Verei"
    },
    {
@@ -3827,6 +3633,12 @@
   ],
   "drawings": [
    {
+    "label": "07 931 0161-000-01-001.pdf",
+    "rel": "Instruments/05_MR_Vocus_1/documents/Freigabeunterlagen/Freigegeben durch ZLT/07 931 0161-000-01-001.pdf",
+    "ext": "pdf",
+    "ok": true
+   },
+   {
     "label": "07 931 3900-000-01-002.pdf",
     "rel": "Instruments/05_MR_Vocus_1/documents/Freigabeunterlagen/Freigegeben durch ZLT/07 931 3900-000-01-002.pdf",
     "ext": "pdf",
@@ -3847,6 +3659,12 @@
    {
     "label": "07 931 3900-000-7-A.pdf",
     "rel": "Instruments/05_MR_Vocus_1/documents/Freigabeunterlagen/Freigegeben durch ZLT/07 931 3900-000-7-A.pdf",
+    "ext": "pdf",
+    "ok": true
+   },
+   {
+    "label": "Feuerloescher_Kit_LH-+-N07 931 0161-000_01 (002).pdf",
+    "rel": "Instruments/05_MR_Vocus_1/documents/Freigabeunterlagen/Freigegeben durch ZLT/Feuerloescher_Kit_LH-+-N07 931 0161-000_01 (002).pdf",
     "ext": "pdf",
     "ok": true
    },
@@ -4224,8 +4042,8 @@
     "ds_status": "ok",
     "ds_files": [
      {
-      "label": "F-201dv-AAD-11-K.pdf",
-      "rel": "Instruments/05_MR_Vocus_1/documents/Vorbereitung Freigabeunterlagen/datasheets/MRV1-18_-26_-34_-35_-42_BRONKHORST/MRV1-26 Ammoniak MFC/F-201dv-AAD-11-K.pdf",
+      "label": "F-201dv-AAD-11-V.pdf",
+      "rel": "Instruments/05_MR_Vocus_1/documents/Vorbereitung Freigabeunterlagen/datasheets/MRV1-18_-26_-34_-35_-42_BRONKHORST/MRV1-18 WaterMFC/F-201dv-AAD-11-V.pdf",
       "ext": "pdf",
       "ok": true
      }
@@ -4688,12 +4506,6 @@
         "ok": true
        },
        {
-        "type": "content",
-        "label": "42363681_Kalibrierung_FLUKE_179.pdf",
-        "rel": "Offers_Orders/00_general/Calibration/42363681_Kalibrierung_FLUKE_179.pdf",
-        "ok": true
-       },
-       {
         "type": "offer",
         "label": "42363681_Angebot_Kalibrierung_FLUKE_179.pdf",
         "rel": "Offers_Orders/QM/Kalibration/42363681_Angebot_Kalibrierung_FLUKE_179.pdf",
@@ -4731,12 +4543,6 @@
         "type": "content",
         "label": "42387478_Kalibrierter_Drehmomentschlüssel.pdf",
         "rel": "Offers_Orders/00_general/Calibration/42387478_Kalibrierter_Drehmomentschlüssel.pdf",
-        "ok": true
-       },
-       {
-        "type": "order copy",
-        "label": "42387478_Bestellkopie.pdf",
-        "rel": "Offers_Orders/QM/Werkzeug/42387478_Bestellkopie.pdf",
         "ok": true
        },
        {
@@ -5380,40 +5186,6 @@
     },
     "orders": [
      {
-      "no": "00_general",
-      "why": "part-no",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "delivery note",
-        "label": "Patchkabel-Flach_CAT6e_Lieferschein.pdf",
-        "rel": "Offers_Orders/00_general/Patchkabel-Flach_CAT6e_Lieferschein.pdf",
-        "ok": true
-       },
-       {
-        "type": "delivery note",
-        "label": "Sicherungsmuttern_M3_Lieferschein.pdf",
-        "rel": "Offers_Orders/00_general/Sicherungsmuttern_M3_Lieferschein.pdf",
-        "ok": true
-       },
-       {
-        "type": "delivery note",
-        "label": "Sicherungsmuttern_M3_M4_M5_Lieferschein.pdf",
-        "rel": "Offers_Orders/00_general/Sicherungsmuttern_M3_M4_M5_Lieferschein.pdf",
-        "ok": true
-       },
-       {
-        "type": "content",
-        "label": "Zusatzluefter_120x120_230VAC.pdf",
-        "rel": "Offers_Orders/00_general/Zusatzluefter_120x120_230VAC.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/00_general"
-     },
-     {
       "no": "6100065808",
       "why": "part-no",
       "delivered": "2026-03-26",
@@ -5984,22 +5756,6 @@
     "order": null,
     "orders": [
      {
-      "no": "RS-PRO LED24V",
-      "why": "part-no",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "delivery note",
-        "label": "Lieferschein.pdf",
-        "rel": "Offers_Orders/00_general/RS-PRO LED24V/Lieferschein.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/00_general/RS-PRO LED24V"
-     },
-     {
       "no": "080921",
       "why": "part-no",
       "delivered": "",
@@ -6076,6 +5832,22 @@
        }
       ],
       "folder": "Offers_Orders/02_MR_VOCUS_1/winkler Heizung"
+     },
+     {
+      "no": "WELOTEC PC-system",
+      "why": "part-no",
+      "delivered": "",
+      "manufacturer": "",
+      "description": "",
+      "pdfs": [
+       {
+        "type": "offer",
+        "label": "Angebot AN2400664.pdf",
+        "rel": "Offers_Orders/WELOTEC PC-system/Angebot AN2400664.pdf",
+        "ok": true
+       }
+      ],
+      "folder": "Offers_Orders/WELOTEC PC-system"
      }
     ]
    },
@@ -7377,58 +7149,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
-    "orders": [
-     {
-      "no": "PR1120858",
-      "why": "id",
-      "delivered": "2026-03-26",
-      "manufacturer": "Conrad",
-      "description": "Conrad FT METAL DISPLAYPORT F-F M3 Adapter, Buchse, Einbau DisplayPort Buchse - Display E3600803",
-      "pdfs": [],
-      "folder": ""
-     },
-     {
-      "no": "PR1120864",
-      "why": "id",
-      "delivered": "2026-03-26",
-      "manufacturer": "Reichelt",
-      "description": "Reichelt Cat.6a Patchkabel, S/FTP, oben gewinkelt / gerade, 1 m E3600803",
-      "pdfs": [],
-      "folder": ""
-     },
-     {
-      "no": "PR1111958_6100065521",
-      "why": "product",
-      "delivered": "2026-03-13",
-      "manufacturer": "conrad & Reichelt",
-      "description": "conrad & Reichelt Value 14993447 HDMI EDID Emulator Schwarz Adapter USB C > DP+HDMI+DVI+VGA, 4K 60 Hz E3600803",
-      "pdfs": [
-       {
-        "type": "delivery note",
-        "label": "PR1111958_6100065521_Lieferschein_Monitor Adapter.pdf",
-        "rel": "Offers_Orders/00_general/PR1111958_6100065521_Lieferschein_Monitor Adapter.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/00_general"
-     },
-     {
-      "no": "PR1111958_6100065522",
-      "why": "product",
-      "delivered": "2026-03-13",
-      "manufacturer": "conrad & Reichelt",
-      "description": "conrad & Reichelt Value 14993447 HDMI EDID Emulator Schwarz Adapter USB C > DP+HDMI+DVI+VGA, 4K 60 Hz E3600803",
-      "pdfs": [
-       {
-        "type": "delivery note",
-        "label": "PR1111958_6100065522_Lieferschein_USBC Adapter.pdf",
-        "rel": "Offers_Orders/00_general/PR1111958_6100065522_Lieferschein_USBC Adapter.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/00_general"
-     }
-    ]
+    "orders": []
    },
    {
     "id": "MRV1-SS1/4T",
@@ -7501,54 +7222,32 @@
     "order": null,
     "orders": [
      {
-      "no": "PR1120858",
-      "why": "id",
-      "delivered": "2026-03-26",
-      "manufacturer": "Conrad",
-      "description": "Conrad FT METAL DISPLAYPORT F-F M3 Adapter, Buchse, Einbau DisplayPort Buchse - Display E3600803",
-      "pdfs": [],
-      "folder": ""
-     },
-     {
-      "no": "PR1120864",
-      "why": "id",
-      "delivered": "2026-03-26",
-      "manufacturer": "Reichelt",
-      "description": "Reichelt Cat.6a Patchkabel, S/FTP, oben gewinkelt / gerade, 1 m E3600803",
-      "pdfs": [],
-      "folder": ""
-     },
-     {
-      "no": "PR1111958_6100065521",
+      "no": "42395601",
       "why": "product",
-      "delivered": "2026-03-13",
-      "manufacturer": "conrad & Reichelt",
-      "description": "conrad & Reichelt Value 14993447 HDMI EDID Emulator Schwarz Adapter USB C > DP+HDMI+DVI+VGA, 4K 60 Hz E3600803",
+      "delivered": "2026-01-23",
+      "manufacturer": "Fluortechnik-Deutschland e.K.\nRohrackerweg 9\n73734 Esslingen-Berkheim",
+      "description": "Fluortechnik-Deutschland e.K. Rohrackerweg 9 73734 Esslingen-Berkheim SQ 250-047-PFA-Fluortech 41-3,96x6,35-1/4\"-50m-Ro PFA Schlauch 4,00x6,00 - 50m-Rolle E3600803",
       "pdfs": [
        {
+        "type": "content",
+        "label": "42395601_AG5245.pdf",
+        "rel": "Offers_Orders/00_general/PFA Schlauch/42395601_AG5245.pdf",
+        "ok": true
+       },
+       {
+        "type": "order copy",
+        "label": "42395601_Bestellkopie.pdf",
+        "rel": "Offers_Orders/00_general/PFA Schlauch/42395601_Bestellkopie.pdf",
+        "ok": true
+       },
+       {
         "type": "delivery note",
-        "label": "PR1111958_6100065521_Lieferschein_Monitor Adapter.pdf",
-        "rel": "Offers_Orders/00_general/PR1111958_6100065521_Lieferschein_Monitor Adapter.pdf",
+        "label": "42395601_Lieferschein.pdf",
+        "rel": "Offers_Orders/00_general/PFA Schlauch/42395601_Lieferschein.pdf",
         "ok": true
        }
       ],
-      "folder": "Offers_Orders/00_general"
-     },
-     {
-      "no": "PR1111958_6100065522",
-      "why": "product",
-      "delivered": "2026-03-13",
-      "manufacturer": "conrad & Reichelt",
-      "description": "conrad & Reichelt Value 14993447 HDMI EDID Emulator Schwarz Adapter USB C > DP+HDMI+DVI+VGA, 4K 60 Hz E3600803",
-      "pdfs": [
-       {
-        "type": "delivery note",
-        "label": "PR1111958_6100065522_Lieferschein_USBC Adapter.pdf",
-        "rel": "Offers_Orders/00_general/PR1111958_6100065522_Lieferschein_USBC Adapter.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/00_general"
+      "folder": "Offers_Orders/00_general/PFA Schlauch"
      }
     ]
    },
@@ -7561,58 +7260,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
-    "orders": [
-     {
-      "no": "PR1120858",
-      "why": "id",
-      "delivered": "2026-03-26",
-      "manufacturer": "Conrad",
-      "description": "Conrad FT METAL DISPLAYPORT F-F M3 Adapter, Buchse, Einbau DisplayPort Buchse - Display E3600803",
-      "pdfs": [],
-      "folder": ""
-     },
-     {
-      "no": "PR1120864",
-      "why": "id",
-      "delivered": "2026-03-26",
-      "manufacturer": "Reichelt",
-      "description": "Reichelt Cat.6a Patchkabel, S/FTP, oben gewinkelt / gerade, 1 m E3600803",
-      "pdfs": [],
-      "folder": ""
-     },
-     {
-      "no": "PR1111958_6100065521",
-      "why": "product",
-      "delivered": "2026-03-13",
-      "manufacturer": "conrad & Reichelt",
-      "description": "conrad & Reichelt Value 14993447 HDMI EDID Emulator Schwarz Adapter USB C > DP+HDMI+DVI+VGA, 4K 60 Hz E3600803",
-      "pdfs": [
-       {
-        "type": "delivery note",
-        "label": "PR1111958_6100065521_Lieferschein_Monitor Adapter.pdf",
-        "rel": "Offers_Orders/00_general/PR1111958_6100065521_Lieferschein_Monitor Adapter.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/00_general"
-     },
-     {
-      "no": "PR1111958_6100065522",
-      "why": "product",
-      "delivered": "2026-03-13",
-      "manufacturer": "conrad & Reichelt",
-      "description": "conrad & Reichelt Value 14993447 HDMI EDID Emulator Schwarz Adapter USB C > DP+HDMI+DVI+VGA, 4K 60 Hz E3600803",
-      "pdfs": [
-       {
-        "type": "delivery note",
-        "label": "PR1111958_6100065522_Lieferschein_USBC Adapter.pdf",
-        "rel": "Offers_Orders/00_general/PR1111958_6100065522_Lieferschein_USBC Adapter.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/00_general"
-     }
-    ]
+    "orders": []
    },
    {
     "id": "MRV1-G-Stopfen MRV1-G-Stopfen2",
@@ -7653,36 +7301,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
-    "orders": [
-     {
-      "no": "42395601",
-      "why": "product",
-      "delivered": "2026-01-23",
-      "manufacturer": "Fluortechnik-Deutschland e.K.\nRohrackerweg 9\n73734 Esslingen-Berkheim",
-      "description": "Fluortechnik-Deutschland e.K. Rohrackerweg 9 73734 Esslingen-Berkheim SQ 250-047-PFA-Fluortech 41-3,96x6,35-1/4\"-50m-Ro PFA Schlauch 4,00x6,00 - 50m-Rolle E3600803",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "42395601_AG5245.pdf",
-        "rel": "Offers_Orders/00_general/PFA Schlauch/42395601_AG5245.pdf",
-        "ok": true
-       },
-       {
-        "type": "order copy",
-        "label": "42395601_Bestellkopie.pdf",
-        "rel": "Offers_Orders/00_general/PFA Schlauch/42395601_Bestellkopie.pdf",
-        "ok": true
-       },
-       {
-        "type": "delivery note",
-        "label": "42395601_Lieferschein.pdf",
-        "rel": "Offers_Orders/00_general/PFA Schlauch/42395601_Lieferschein.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/00_general/PFA Schlauch"
-     }
-    ]
+    "orders": []
    },
    {
     "id": "MRV1-G-RSV",
@@ -7816,40 +7435,6 @@
         "type": "content",
         "label": "6100072119_Zusatzluefter_120x120_230VAC.pdf",
         "rel": "Offers_Orders/00_general/6100072119_Zusatzluefter_120x120_230VAC.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/00_general"
-     },
-     {
-      "no": "00_general",
-      "why": "part-no",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "delivery note",
-        "label": "Patchkabel-Flach_CAT6e_Lieferschein.pdf",
-        "rel": "Offers_Orders/00_general/Patchkabel-Flach_CAT6e_Lieferschein.pdf",
-        "ok": true
-       },
-       {
-        "type": "delivery note",
-        "label": "Sicherungsmuttern_M3_Lieferschein.pdf",
-        "rel": "Offers_Orders/00_general/Sicherungsmuttern_M3_Lieferschein.pdf",
-        "ok": true
-       },
-       {
-        "type": "delivery note",
-        "label": "Sicherungsmuttern_M3_M4_M5_Lieferschein.pdf",
-        "rel": "Offers_Orders/00_general/Sicherungsmuttern_M3_M4_M5_Lieferschein.pdf",
-        "ok": true
-       },
-       {
-        "type": "content",
-        "label": "Zusatzluefter_120x120_230VAC.pdf",
-        "rel": "Offers_Orders/00_general/Zusatzluefter_120x120_230VAC.pdf",
         "ok": true
        }
       ],
@@ -8059,6 +7644,12 @@
      "rel": "Instruments/05_MR_Vocus_1/documents/Abweichungen/error report 06.07.2026/FB Anlage Formular MRV1_FB7161_Elektrik.docx",
      "ext": "docx",
      "ok": true
+    },
+    {
+     "label": "MRV1 Elektrik V2.9.pdf",
+     "rel": "Instruments/05_MR_Vocus_1/documents/Abweichungen/error report 06.07.2026/MRV1 Elektrik V2.9.pdf",
+     "ext": "pdf",
+     "ok": true
     }
    ]
   },
@@ -8076,12 +7667,12 @@
    "ds_refd": 63,
    "ds_missing": 13,
    "n_comp": 124,
-   "ordered": 71,
-   "n_orders": 35
+   "ordered": 68,
+   "n_orders": 33
   },
   "notes": [],
   "subsections": [],
-  "ds_pool_size": 980,
+  "ds_pool_size": 985,
   "orders": [
    {
     "no": "6100072119",
@@ -8114,51 +7705,6 @@
      "MRV2:MRV2-Fanext-1  MRV2-Fanext-2 MRV2-Fanext-3"
     ],
     "text": "00_general Farnell Lüfter 230VAC + Fingerschutz E3600803 Lieferschein Farnell waHiViiasaasssRn FORSCHUNGSZENTRUM JUELICH GMBH EVA PFANNERSTILL LEO-BRANDT-STRASSE 52428 JUELICH / 270. FORSCHUNGSZENTRUM JUELICH GMBH F-BK 52425 JUELICH Farnell GmbH Im Technologiepark 2-8, 85586 Poing Deutschland Lleferadresse Rechnungsadresse Tel: +49 (0)89 61 39 39 39 Ihre Auftragsnummer 1111111111111111111111111 6100072119 Bestellungerteiltvon FRAU EVA PFANNERSTILL Lieferhinweise PRIORITY OBU Kundennr. 750608 Unsere Auftragsnr. 1986-3948/01 Lieferscheinnummer 111111111111111111111 5323104- INTERNAL USE ONLY; Des patch My mber iiiiiMffliiiii DUK15323104 Email: verkauf@farnell.com www.farnell.com 19300BUINSP Da"
-   },
-   {
-    "no": "00_general",
-    "instrument": "general",
-    "folder_name": "00_general",
-    "manufacturer": "",
-    "description": "",
-    "delivered": "",
-    "price": "",
-    "pdfs": [
-     {
-      "type": "delivery note",
-      "label": "Patchkabel-Flach_CAT6e_Lieferschein.pdf",
-      "rel": "Offers_Orders/00_general/Patchkabel-Flach_CAT6e_Lieferschein.pdf",
-      "ok": true
-     },
-     {
-      "type": "delivery note",
-      "label": "Sicherungsmuttern_M3_Lieferschein.pdf",
-      "rel": "Offers_Orders/00_general/Sicherungsmuttern_M3_Lieferschein.pdf",
-      "ok": true
-     },
-     {
-      "type": "delivery note",
-      "label": "Sicherungsmuttern_M3_M4_M5_Lieferschein.pdf",
-      "rel": "Offers_Orders/00_general/Sicherungsmuttern_M3_M4_M5_Lieferschein.pdf",
-      "ok": true
-     },
-     {
-      "type": "content",
-      "label": "Zusatzluefter_120x120_230VAC.pdf",
-      "rel": "Offers_Orders/00_general/Zusatzluefter_120x120_230VAC.pdf",
-      "ok": true
-     }
-    ],
-    "comp_ids": [],
-    "linked": [
-     "MIRO:MIRO-V1, MIRO-V2, MIRO-V3,MIRO-V4",
-     "MIRO:MIRO-V5,MIRO-V6",
-     "MRV1:MRV1-17-C03-A",
-     "MRV1:MRV1-61-FanExt-1 MRV1-61-FanExt-2 MRV1-61-FanExt-3",
-     "MRV2:MRV2-14 MRV2-15 MRV2-16 MRV2-17",
-     "MRV2:MRV2-Fanext-1  MRV2-Fanext-2 MRV2-Fanext-3"
-    ],
-    "text": "00_general v^' reichelt \"Telektronik BEI SCHRIFTWECHSEL BITTE ANGEBEN reichen elektronik GmbH • Elektronikring 1 •26452 Sande FORSCHUNGSZENTRUM JÜLICH GMBH F-BK 52425 JÜLICH DEUTSCHLAND Versandanschrift Bestellnummer Service zu: 1774795 Rechnung: Kunde: Datum: 1944039 151682R 15.12.2025 118 FORSCHUNGSZENTRUM JÜLICH GMBH WARENANNAHME (M-ME) GEB. 20.05 WESOLEK, CHRISTIAN LEO-BRANDT-STR. 52428 JÜLICH DEUTSCHLAND Lieferschein Lieferdatum: 15.12.2025 Bestellhotline Tel. +49 (0)4422 955-333 Fax +49 (0)4422 955-11 1 www.reichelt.de Buchhaltung Tel.+49 (0)4422 955-105 Fax+49 (0)4422 955-210 verwaltung@reichelt.de Retouren Tel. +49 (0)4422 955-421 Fax+49 (0)4422 955-211 service@reichelt.de Service (E"
    },
    {
     "no": "PR1111958_6100065521",
@@ -8234,12 +7780,6 @@
       "ok": true
      },
      {
-      "type": "content",
-      "label": "42363681_Kalibrierung_FLUKE_179.pdf",
-      "rel": "Offers_Orders/00_general/Calibration/42363681_Kalibrierung_FLUKE_179.pdf",
-      "ok": true
-     },
-     {
       "type": "offer",
       "label": "42363681_Angebot_Kalibrierung_FLUKE_179.pdf",
       "rel": "Offers_Orders/QM/Kalibration/42363681_Angebot_Kalibrierung_FLUKE_179.pdf",
@@ -8283,12 +7823,6 @@
       "type": "content",
       "label": "42387478_Kalibrierter_Drehmomentschlüssel.pdf",
       "rel": "Offers_Orders/00_general/Calibration/42387478_Kalibrierter_Drehmomentschlüssel.pdf",
-      "ok": true
-     },
-     {
-      "type": "order copy",
-      "label": "42387478_Bestellkopie.pdf",
-      "rel": "Offers_Orders/QM/Werkzeug/42387478_Bestellkopie.pdf",
       "ok": true
      },
      {
@@ -8574,33 +8108,6 @@
      "MRV2:MRV2-Rack-Vak"
     ],
     "text": "PFA Schlauch Fluortechnik-Deutschland e.K. Rohrackerweg 9 73734 Esslingen-Berkheim SQ 250-047-PFA-Fluortech 41-3,96x6,35-1/4\"-50m-Ro PFA Schlauch 4,00x6,00 - 50m-Rolle E3600803 Fluortechnik-Deutschland e.K., Rohrackerweg 9, 73734 Esslingen-Berkheim Fluortechnik-Deutschland e.K., Rohrackerweg 9, 73734 Esslingen-Berkheim Forschungszentrum Jülich GmbH 52425 Jülich Deutschland Kunden Nr.: 11269 Lieferdatum: 19.01.2026 Datum: 19.01.2026 Angebot Nr. 5245 Pos Menge Text Einzelpreis EUR Gesamtpreis EUR 1 1,00 Stück Zusatz: Ihre Anfrage 19.01.2026 Sergej Wedel 2 1,00 Wir danken für Ihre Anfrage und bieten wie folgt freibleibend an: 3 50,00 m SQ 250-047-PFA-Fluortech 41-3,96x6,35-1/4\"-50m-Ro 5,30 265,"
-   },
-   {
-    "no": "RS-PRO LED24V",
-    "instrument": "general",
-    "folder_name": "RS-PRO LED24V",
-    "manufacturer": "",
-    "description": "",
-    "delivered": "",
-    "price": "",
-    "pdfs": [
-     {
-      "type": "delivery note",
-      "label": "Lieferschein.pdf",
-      "rel": "Offers_Orders/00_general/RS-PRO LED24V/Lieferschein.pdf",
-      "ok": true
-     }
-    ],
-    "comp_ids": [],
-    "linked": [
-     "MIRO:zu MIRO-6",
-     "MIRO:zu MIRO-6",
-     "MIRO:MIRO-16",
-     "MRV1:MRV1-53",
-     "MRV2:MRV2-24",
-     "MRV2:D1"
-    ],
-    "text": "RS-PRO LED24V RS RS Components GmbH Mainzer Landstrae 180, 60327 Frankfurt am Main LIEFERSCHEIN Telefon:069 580014-234 Fax:069 580014-100 Warenempfanger-Nr. E-Mail:kunden.service@rs-components.com 1242032615 Lieferschein-Nr. 11310409 Intermet: de.rs-online.com Bestelldatum 1242032615 Ust.-Id.-Nr.: DE 115 302 343 Lieferdatum 23.10.2024 Steuer-Nr.: 047 242 86741 181. Seite WEEE -Registrierungs-Nr.: DE 41403304 23.10.2024 Paket 1 von 1 RS Components GmbH / Postfach 12 02 52 / 60115 Frankfurt am Main 1von1 Forschungszentrum Julich GmbH Ihre Auftrags-Nr. Wesolek, Christian RS Auftrags-Nr. 6100034306 Leo-Brandt-StraBe 52428Julich 194214335 Pos. Bestell-Nr. Bezeichnung Liefermenge 10 210967 VPE LED"
    },
    {
     "no": "PR697093_6100031858",
@@ -9269,6 +8776,12 @@
     "ok": true
    },
    {
+    "label": "07 931 0161-000-01-001.pdf",
+    "rel": "Instruments/02_MR_Vocus_2/Freigabeunterlagen/Freigegeben durch ZLT/07 931 0161-000-01-001.pdf",
+    "ext": "pdf",
+    "ok": true
+   },
+   {
     "label": "07 931 4000-000-01-002.pdf",
     "rel": "Instruments/02_MR_Vocus_2/Freigabeunterlagen/Freigegeben durch ZLT/07 931 4000-000-01-002.pdf",
     "ext": "pdf",
@@ -9283,6 +8796,12 @@
    {
     "label": "07 931 4000-000-3-C.pdf",
     "rel": "Instruments/02_MR_Vocus_2/Freigabeunterlagen/Freigegeben durch ZLT/07 931 4000-000-3-C.pdf",
+    "ext": "pdf",
+    "ok": true
+   },
+   {
+    "label": "Feuerloescher_Kit_LH-+-N07 931 0161-000_01 (002).pdf",
+    "rel": "Instruments/02_MR_Vocus_2/Freigabeunterlagen/Freigegeben durch ZLT/Feuerloescher_Kit_LH-+-N07 931 0161-000_01 (002).pdf",
     "ext": "pdf",
     "ok": true
    },
@@ -9613,114 +9132,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
-    "orders": [
-     {
-      "no": "42368923",
-      "why": "product",
-      "delivered": "2024-12-03",
-      "manufacturer": "Bronkhorst Deutschland Nord Gm\nSüdfeld 1 B\n59174 Kamen",
-      "description": "Bronkhorst Deutschland Nord Gm Südfeld 1 B 59174 Kamen FLEXI-FLOW Compact FF-C10 Massendurchflussregler Modellnummer : FF-C10 DBA0237900000000",
-      "pdfs": [
-       {
-        "type": "offer",
-        "label": "42368923_Angebot.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/42368923_Angebot.pdf",
-        "ok": true
-       },
-       {
-        "type": "order copy",
-        "label": "42368923_Bestellkopie.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/42368923_Bestellkopie.pdf",
-        "ok": true
-       },
-       {
-        "type": "order copy",
-        "label": "42368923_Bestellkopie2.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/42368923_Bestellkopie2.pdf",
-        "ok": true
-       },
-       {
-        "type": "delivery note",
-        "label": "42368923_Lieferschein.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/42368923_Lieferschein.pdf",
-        "ok": true
-       },
-       {
-        "type": "content",
-        "label": "42368923_MFCFlexicompact_GC-sampler.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/42368923_MFCFlexicompact_GC-sampler.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
-      "no": "42397210",
-      "why": "product",
-      "delivered": "2026-03-11",
-      "manufacturer": "mouser",
-      "description": "mouser Mouser-Nr.: 5912-LZ32-2 Herst.- Nr.: LZ32-2 Herst.: ebm-papst S-Index: 000 Kein Index zutreffend (z.B. Büromaterial, Handwerkzeuge, Kleingeräte) Keine Software enthalten Kein Edelmetall oder seltene Erden enthalte",
-      "pdfs": [
-       {
-        "type": "offer",
-        "label": "42397210_Angebot.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/42397210_Angebot.pdf",
-        "ok": true
-       },
-       {
-        "type": "order copy",
-        "label": "42397210_Bestellkopie.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/42397210_Bestellkopie.pdf",
-        "ok": true
-       },
-       {
-        "type": "content",
-        "label": "42397210_GC-sampler_parts_fan_secure_Peltier.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/42397210_GC-sampler_parts_fan_secure_Peltier.pdf",
-        "ok": true
-       },
-       {
-        "type": "delivery note",
-        "label": "42397210_Lieferschein.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/42397210_Lieferschein.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
-      "no": "02_1_GC-Sampler",
-      "why": "product",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
-      "no": "PR1088531_6100063055",
-      "why": "product",
-      "delivered": "2026-02-09",
-      "manufacturer": "Ariba diverse Anbieter",
-      "description": "Ariba diverse Anbieter siehe Liste E3600803",
-      "pdfs": [
-       {
-        "type": "delivery note",
-        "label": "PR1088531_6100063055_TSW114_Lieferschein.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/PR1088531_6100063055_TSW114_Lieferschein.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     }
-    ]
+    "orders": []
    },
    {
     "id": "MRV2-Rack-9",
@@ -9738,33 +9150,7 @@
     ],
     "ref": "\"5g-combo-mimo-mobile-gnss-wifi-roof-sma-antenna.pdf\"",
     "order": null,
-    "orders": [
-     {
-      "no": "02_1_GC-Sampler",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
-      "no": "PR1190240",
-      "why": "id",
-      "delivered": "2026-07-15",
-      "manufacturer": "rs-components",
-      "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
-      "pdfs": [],
-      "folder": ""
-     }
-    ]
+    "orders": []
    },
    {
     "id": "MRV2-10",
@@ -9947,40 +9333,6 @@
       "folder": "Offers_Orders/00_general"
      },
      {
-      "no": "00_general",
-      "why": "part-no",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "delivery note",
-        "label": "Patchkabel-Flach_CAT6e_Lieferschein.pdf",
-        "rel": "Offers_Orders/00_general/Patchkabel-Flach_CAT6e_Lieferschein.pdf",
-        "ok": true
-       },
-       {
-        "type": "delivery note",
-        "label": "Sicherungsmuttern_M3_Lieferschein.pdf",
-        "rel": "Offers_Orders/00_general/Sicherungsmuttern_M3_Lieferschein.pdf",
-        "ok": true
-       },
-       {
-        "type": "delivery note",
-        "label": "Sicherungsmuttern_M3_M4_M5_Lieferschein.pdf",
-        "rel": "Offers_Orders/00_general/Sicherungsmuttern_M3_M4_M5_Lieferschein.pdf",
-        "ok": true
-       },
-       {
-        "type": "content",
-        "label": "Zusatzluefter_120x120_230VAC.pdf",
-        "rel": "Offers_Orders/00_general/Zusatzluefter_120x120_230VAC.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/00_general"
-     },
-     {
       "no": "PR1115212_6100065898",
       "why": "part-no",
       "delivered": "2026-03-18",
@@ -10087,65 +9439,6 @@
     },
     "orders": [
      {
-      "no": "02_1_GC-Sampler",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
-      "no": "PR1190240",
-      "why": "id",
-      "delivered": "2026-07-15",
-      "manufacturer": "rs-components",
-      "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
-      "pdfs": [],
-      "folder": ""
-     },
-     {
-      "no": "42397210",
-      "why": "part-no",
-      "delivered": "2026-03-11",
-      "manufacturer": "mouser",
-      "description": "mouser Mouser-Nr.: 5912-LZ32-2 Herst.- Nr.: LZ32-2 Herst.: ebm-papst S-Index: 000 Kein Index zutreffend (z.B. Büromaterial, Handwerkzeuge, Kleingeräte) Keine Software enthalten Kein Edelmetall oder seltene Erden enthalte",
-      "pdfs": [
-       {
-        "type": "offer",
-        "label": "42397210_Angebot.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/42397210_Angebot.pdf",
-        "ok": true
-       },
-       {
-        "type": "order copy",
-        "label": "42397210_Bestellkopie.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/42397210_Bestellkopie.pdf",
-        "ok": true
-       },
-       {
-        "type": "content",
-        "label": "42397210_GC-sampler_parts_fan_secure_Peltier.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/42397210_GC-sampler_parts_fan_secure_Peltier.pdf",
-        "ok": true
-       },
-       {
-        "type": "delivery note",
-        "label": "42397210_Lieferschein.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/42397210_Lieferschein.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
       "no": "42396529",
       "why": "part-no",
       "delivered": "2026-03-17",
@@ -10172,6 +9465,56 @@
        }
       ],
       "folder": "Offers_Orders/02_MR_VOCUS_2/MRV2-18"
+     },
+     {
+      "no": "42395789",
+      "why": "part-no",
+      "delivered": "2026-02-03",
+      "manufacturer": "mouser",
+      "description": "mouser Mouser No: 693-0031.3911 Mfr. No: 0031.3911 Mfr.: Schurter E3600803",
+      "pdfs": [
+       {
+        "type": "delivery note",
+        "label": "42395789_Lieferschein.pdf",
+        "rel": "Offers_Orders/02_MR_VOCUS_2/MRV2-3-Einschub/Schurter Sicherungshalter/42395789_Lieferschein.pdf",
+        "ok": true
+       },
+       {
+        "type": "offer",
+        "label": "42395789_Angebot.pdf",
+        "rel": "Offers_Orders/02_MR_VOCUS_2/Schurter Sicherungshalter/42395789_Angebot.pdf",
+        "ok": true
+       },
+       {
+        "type": "order copy",
+        "label": "42395789_Bestellkopie.pdf",
+        "rel": "Offers_Orders/02_MR_VOCUS_2/Schurter Sicherungshalter/42395789_Bestellkopie.pdf",
+        "ok": true
+       },
+       {
+        "type": "content",
+        "label": "42395789_Schurter_0311.3911.pdf",
+        "rel": "Offers_Orders/02_MR_VOCUS_2/Schurter Sicherungshalter/42395789_Schurter_0311.3911.pdf",
+        "ok": true
+       }
+      ],
+      "folder": "Offers_Orders/02_MR_VOCUS_2/MRV2-3-Einschub/Schurter Sicherungshalter"
+     },
+     {
+      "no": "PR697093_6100031858",
+      "why": "product",
+      "delivered": "2024-09-09",
+      "manufacturer": "Conrad Electronics",
+      "description": "Conrad Electronics TRU COMPONENTS TC-R3-11 Sicherungshalter Passend für (Sicherungen) Feinsicherung E3600803",
+      "pdfs": [
+       {
+        "type": "delivery note",
+        "label": "PR697093_6100031858_Lieferschein.pdf",
+        "rel": "Offers_Orders/00_general/TRU COMPONENTS TC-R3-11 Sicherungshalter/PR697093_6100031858_Lieferschein.pdf",
+        "ok": true
+       }
+      ],
+      "folder": "Offers_Orders/00_general/TRU COMPONENTS TC-R3-11 Sicherungshalter"
      }
     ]
    },
@@ -10186,110 +9529,86 @@
     "order": null,
     "orders": [
      {
-      "no": "RS-PRO LED24V",
+      "no": "PR1073213_6100061551",
+      "why": "part-no",
+      "delivered": "2026-01-21",
+      "manufacturer": "diverse Anbieter über ARIBA",
+      "description": "diverse Anbieter über ARIBA Schurter 2.2 nF, 100 nF IEC-Filterstecker Serie 5120, 250 V ac / 50 (IEC) Hz, 60 0000126490 (RS Components GmbH, e.Biss) Menge 1 Stück Preis €5,42 EUR Betrag €5,42 EUR Sachkonto (0000040030 (E",
+      "pdfs": [
+       {
+        "type": "content",
+        "label": "PR1073213_6100061551_LED.pdf",
+        "rel": "Offers_Orders/02_MR_VOCUS_2/MRV2-3-Einschub/LED/PR1073213_6100061551_LED.pdf",
+        "ok": true
+       }
+      ],
+      "folder": "Offers_Orders/02_MR_VOCUS_2/MRV2-3-Einschub/LED"
+     },
+     {
+      "no": "PR1014035_6100055779",
+      "why": "part-no",
+      "delivered": "2025-10-21",
+      "manufacturer": "RS-online",
+      "description": "RS-online TDK-Lambda DRL10-100 DIN-Schienen Netzteil 24V dc / 1.25A 30W 85 → 264V ac WAGO 788 Interface Relais / 12V dc 12V dc, 2-poliger Wechsler DIN-Schienen 250V 788-313 DB002387",
+      "pdfs": [
+       {
+        "type": "delivery note",
+        "label": "PR1014035_6100055779_WAGO_Relais_Lieferschein.pdf",
+        "rel": "Offers_Orders/SIGNAL Caution/PR1014035_6100055779_WAGO_Relais_Lieferschein.pdf",
+        "ok": true
+       }
+      ],
+      "folder": "Offers_Orders/SIGNAL Caution"
+     },
+     {
+      "no": "42355685",
+      "why": "part-no",
+      "delivered": "2024-05-28",
+      "manufacturer": "Welotec GmbH\nZum Hagenbach 7\n48366 Laer",
+      "description": "Welotec GmbH Zum Hagenbach 7 48366 Laer Alderamin-pico-MK4 Lüfterloses Embedded System Intel Core i5-1145G7E, 4C/8T, 1.5 (4.1) GHz 1x 2.5 Gigabit LAN, 1x Gigabit LAN 4x USB 3.2 Gen 2, 2x USB 2.0 1x RS232/422/485, 3x RS23",
+      "pdfs": [
+       {
+        "type": "offer",
+        "label": "42355685 _Angebot_AN2400664.pdf",
+        "rel": "Offers_Orders/WELOTEC PC-system/42355685 _Angebot_AN2400664.pdf",
+        "ok": true
+       },
+       {
+        "type": "order copy",
+        "label": "42355685_Bestellkopie.pdf",
+        "rel": "Offers_Orders/WELOTEC PC-system/42355685_Bestellkopie.pdf",
+        "ok": true
+       },
+       {
+        "type": "delivery note",
+        "label": "42355685_Lieferschein.pdf",
+        "rel": "Offers_Orders/WELOTEC PC-system/42355685_Lieferschein.pdf",
+        "ok": true
+       },
+       {
+        "type": "content",
+        "label": "42355685_aldemarin_Mk4_pico.pdf",
+        "rel": "Offers_Orders/WELOTEC PC-system/42355685_aldemarin_Mk4_pico.pdf",
+        "ok": true
+       }
+      ],
+      "folder": "Offers_Orders/WELOTEC PC-system"
+     },
+     {
+      "no": "WELOTEC PC-system",
       "why": "part-no",
       "delivered": "",
       "manufacturer": "",
       "description": "",
       "pdfs": [
        {
-        "type": "delivery note",
-        "label": "Lieferschein.pdf",
-        "rel": "Offers_Orders/00_general/RS-PRO LED24V/Lieferschein.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/00_general/RS-PRO LED24V"
-     },
-     {
-      "no": "42368923",
-      "why": "part-no",
-      "delivered": "2024-12-03",
-      "manufacturer": "Bronkhorst Deutschland Nord Gm\nSüdfeld 1 B\n59174 Kamen",
-      "description": "Bronkhorst Deutschland Nord Gm Südfeld 1 B 59174 Kamen FLEXI-FLOW Compact FF-C10 Massendurchflussregler Modellnummer : FF-C10 DBA0237900000000",
-      "pdfs": [
-       {
         "type": "offer",
-        "label": "42368923_Angebot.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/42368923_Angebot.pdf",
-        "ok": true
-       },
-       {
-        "type": "order copy",
-        "label": "42368923_Bestellkopie.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/42368923_Bestellkopie.pdf",
-        "ok": true
-       },
-       {
-        "type": "order copy",
-        "label": "42368923_Bestellkopie2.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/42368923_Bestellkopie2.pdf",
-        "ok": true
-       },
-       {
-        "type": "delivery note",
-        "label": "42368923_Lieferschein.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/42368923_Lieferschein.pdf",
-        "ok": true
-       },
-       {
-        "type": "content",
-        "label": "42368923_MFCFlexicompact_GC-sampler.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/42368923_MFCFlexicompact_GC-sampler.pdf",
+        "label": "Angebot AN2400664.pdf",
+        "rel": "Offers_Orders/WELOTEC PC-system/Angebot AN2400664.pdf",
         "ok": true
        }
       ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
-      "no": "42397210",
-      "why": "part-no",
-      "delivered": "2026-03-11",
-      "manufacturer": "mouser",
-      "description": "mouser Mouser-Nr.: 5912-LZ32-2 Herst.- Nr.: LZ32-2 Herst.: ebm-papst S-Index: 000 Kein Index zutreffend (z.B. Büromaterial, Handwerkzeuge, Kleingeräte) Keine Software enthalten Kein Edelmetall oder seltene Erden enthalte",
-      "pdfs": [
-       {
-        "type": "offer",
-        "label": "42397210_Angebot.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/42397210_Angebot.pdf",
-        "ok": true
-       },
-       {
-        "type": "order copy",
-        "label": "42397210_Bestellkopie.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/42397210_Bestellkopie.pdf",
-        "ok": true
-       },
-       {
-        "type": "content",
-        "label": "42397210_GC-sampler_parts_fan_secure_Peltier.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/42397210_GC-sampler_parts_fan_secure_Peltier.pdf",
-        "ok": true
-       },
-       {
-        "type": "delivery note",
-        "label": "42397210_Lieferschein.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/42397210_Lieferschein.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
-      "no": "02_1_GC-Sampler",
-      "why": "part-no",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
+      "folder": "Offers_Orders/WELOTEC PC-system"
      }
     ]
    },
@@ -10656,22 +9975,6 @@
       "folder": "Offers_Orders/02_MR_VOCUS_2/MRV2-18"
      },
      {
-      "no": "02_1_GC-Sampler",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
       "no": "42396529",
       "why": "id",
       "delivered": "2026-03-17",
@@ -10710,6 +10013,22 @@
         "type": "delivery note",
         "label": "PR1091939_6100063434_Lieferschein_FILS_7LK06.pdf",
         "rel": "Offers_Orders/02_MR_VOCUS_2/MRV2-18/PR1091939_6100063434_Lieferschein_FILS_7LK06.pdf",
+        "ok": true
+       }
+      ],
+      "folder": "Offers_Orders/02_MR_VOCUS_2/MRV2-18"
+     },
+     {
+      "no": "PR1091939_6100063435",
+      "why": "id",
+      "delivered": "2026-02-13",
+      "manufacturer": "Ariba diverse Anbieter",
+      "description": "Ariba diverse Anbieter MRV2-18-Heizungssteuerung (1x Set) FI/LS-Schalter kompakt Typ A(G), 30mA, C6 5SV1316-7LK06 0000109112 (Sonepar Deutschland) Menge 1 Stück Preis €81,95 EUR Betrag €81,95 EUR Hager Ausschalter 16A 2S",
+      "pdfs": [
+       {
+        "type": "content",
+        "label": "PR1091939_6100063435 _Binder_Buchsen.pdf",
+        "rel": "Offers_Orders/02_MR_VOCUS_2/MRV2-18/PR1091939_6100063435 _Binder_Buchsen.pdf",
         "ok": true
        }
       ],
@@ -10840,65 +10159,6 @@
     },
     "orders": [
      {
-      "no": "02_1_GC-Sampler",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
-      "no": "PR1190240",
-      "why": "id",
-      "delivered": "2026-07-15",
-      "manufacturer": "rs-components",
-      "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
-      "pdfs": [],
-      "folder": ""
-     },
-     {
-      "no": "42397210",
-      "why": "part-no",
-      "delivered": "2026-03-11",
-      "manufacturer": "mouser",
-      "description": "mouser Mouser-Nr.: 5912-LZ32-2 Herst.- Nr.: LZ32-2 Herst.: ebm-papst S-Index: 000 Kein Index zutreffend (z.B. Büromaterial, Handwerkzeuge, Kleingeräte) Keine Software enthalten Kein Edelmetall oder seltene Erden enthalte",
-      "pdfs": [
-       {
-        "type": "offer",
-        "label": "42397210_Angebot.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/42397210_Angebot.pdf",
-        "ok": true
-       },
-       {
-        "type": "order copy",
-        "label": "42397210_Bestellkopie.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/42397210_Bestellkopie.pdf",
-        "ok": true
-       },
-       {
-        "type": "content",
-        "label": "42397210_GC-sampler_parts_fan_secure_Peltier.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/42397210_GC-sampler_parts_fan_secure_Peltier.pdf",
-        "ok": true
-       },
-       {
-        "type": "delivery note",
-        "label": "42397210_Lieferschein.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/42397210_Lieferschein.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
       "no": "42396529",
       "why": "part-no",
       "delivered": "2026-03-17",
@@ -10925,6 +10185,56 @@
        }
       ],
       "folder": "Offers_Orders/02_MR_VOCUS_2/MRV2-18"
+     },
+     {
+      "no": "PR697093_6100031858",
+      "why": "product",
+      "delivered": "2024-09-09",
+      "manufacturer": "Conrad Electronics",
+      "description": "Conrad Electronics TRU COMPONENTS TC-R3-11 Sicherungshalter Passend für (Sicherungen) Feinsicherung E3600803",
+      "pdfs": [
+       {
+        "type": "delivery note",
+        "label": "PR697093_6100031858_Lieferschein.pdf",
+        "rel": "Offers_Orders/00_general/TRU COMPONENTS TC-R3-11 Sicherungshalter/PR697093_6100031858_Lieferschein.pdf",
+        "ok": true
+       }
+      ],
+      "folder": "Offers_Orders/00_general/TRU COMPONENTS TC-R3-11 Sicherungshalter"
+     },
+     {
+      "no": "42395789",
+      "why": "product",
+      "delivered": "2026-02-03",
+      "manufacturer": "mouser",
+      "description": "mouser Mouser No: 693-0031.3911 Mfr. No: 0031.3911 Mfr.: Schurter E3600803",
+      "pdfs": [
+       {
+        "type": "delivery note",
+        "label": "42395789_Lieferschein.pdf",
+        "rel": "Offers_Orders/02_MR_VOCUS_2/MRV2-3-Einschub/Schurter Sicherungshalter/42395789_Lieferschein.pdf",
+        "ok": true
+       },
+       {
+        "type": "offer",
+        "label": "42395789_Angebot.pdf",
+        "rel": "Offers_Orders/02_MR_VOCUS_2/Schurter Sicherungshalter/42395789_Angebot.pdf",
+        "ok": true
+       },
+       {
+        "type": "order copy",
+        "label": "42395789_Bestellkopie.pdf",
+        "rel": "Offers_Orders/02_MR_VOCUS_2/Schurter Sicherungshalter/42395789_Bestellkopie.pdf",
+        "ok": true
+       },
+       {
+        "type": "content",
+        "label": "42395789_Schurter_0311.3911.pdf",
+        "rel": "Offers_Orders/02_MR_VOCUS_2/Schurter Sicherungshalter/42395789_Schurter_0311.3911.pdf",
+        "ok": true
+       }
+      ],
+      "folder": "Offers_Orders/02_MR_VOCUS_2/MRV2-3-Einschub/Schurter Sicherungshalter"
      }
     ]
    },
@@ -11006,22 +10316,6 @@
       "folder": "Offers_Orders/02_MR_VOCUS_2/MRV2-18"
      },
      {
-      "no": "02_1_GC-Sampler",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
       "no": "42396529",
       "why": "id",
       "delivered": "2026-03-17",
@@ -11044,6 +10338,22 @@
         "type": "content",
         "label": "42396529_Schurter_Sicherungshalter 0031.3903.pdf",
         "rel": "Offers_Orders/02_MR_VOCUS_2/MRV2-18/42396529_Schurter_Sicherungshalter 0031.3903.pdf",
+        "ok": true
+       }
+      ],
+      "folder": "Offers_Orders/02_MR_VOCUS_2/MRV2-18"
+     },
+     {
+      "no": "PR1091939_6100063433",
+      "why": "id",
+      "delivered": "2026-02-13",
+      "manufacturer": "Ariba diverse Anbieter",
+      "description": "Ariba diverse Anbieter MRV2-18-Heizungssteuerung (1x Set) FI/LS-Schalter kompakt Typ A(G), 30mA, C6 5SV1316-7LK06 0000109112 (Sonepar Deutschland) Menge 1 Stück Preis €81,95 EUR Betrag €81,95 EUR Hager Ausschalter 16A 2S",
+      "pdfs": [
+       {
+        "type": "content",
+        "label": "PR1091939_6100063433 _Wachendorff_UR3274A.pdf",
+        "rel": "Offers_Orders/02_MR_VOCUS_2/MRV2-18/PR1091939_6100063433 _Wachendorff_UR3274A.pdf",
         "ok": true
        }
       ],
@@ -11697,17 +11007,7 @@
     ],
     "ref": "\"datenblatt-2491473-bulgin-wippschalter-1-st.pdf\"",
     "order": null,
-    "orders": [
-     {
-      "no": "PR1190240",
-      "why": "product",
-      "delivered": "2026-07-15",
-      "manufacturer": "rs-components",
-      "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
-      "pdfs": [],
-      "folder": ""
-     }
-    ]
+    "orders": []
    },
    {
     "id": "S-router S-ethSwitch S-PC S-resetPC",
@@ -11769,15 +11069,6 @@
      "desc": "mouser Mouser No: 693-0031.3911 Mfr. No: 0031.3911 Mfr.: Schurter E3600803"
     },
     "orders": [
-     {
-      "no": "PR1190240",
-      "why": "id",
-      "delivered": "2026-07-15",
-      "manufacturer": "rs-components",
-      "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
-      "pdfs": [],
-      "folder": ""
-     },
      {
       "no": "42395789",
       "why": "part-no",
@@ -11943,110 +11234,86 @@
     },
     "orders": [
      {
-      "no": "RS-PRO LED24V",
+      "no": "PR1073213_6100061551",
+      "why": "part-no",
+      "delivered": "2026-01-21",
+      "manufacturer": "diverse Anbieter über ARIBA",
+      "description": "diverse Anbieter über ARIBA Schurter 2.2 nF, 100 nF IEC-Filterstecker Serie 5120, 250 V ac / 50 (IEC) Hz, 60 0000126490 (RS Components GmbH, e.Biss) Menge 1 Stück Preis €5,42 EUR Betrag €5,42 EUR Sachkonto (0000040030 (E",
+      "pdfs": [
+       {
+        "type": "content",
+        "label": "PR1073213_6100061551_LED.pdf",
+        "rel": "Offers_Orders/02_MR_VOCUS_2/MRV2-3-Einschub/LED/PR1073213_6100061551_LED.pdf",
+        "ok": true
+       }
+      ],
+      "folder": "Offers_Orders/02_MR_VOCUS_2/MRV2-3-Einschub/LED"
+     },
+     {
+      "no": "PR1014035_6100055779",
+      "why": "part-no",
+      "delivered": "2025-10-21",
+      "manufacturer": "RS-online",
+      "description": "RS-online TDK-Lambda DRL10-100 DIN-Schienen Netzteil 24V dc / 1.25A 30W 85 → 264V ac WAGO 788 Interface Relais / 12V dc 12V dc, 2-poliger Wechsler DIN-Schienen 250V 788-313 DB002387",
+      "pdfs": [
+       {
+        "type": "delivery note",
+        "label": "PR1014035_6100055779_WAGO_Relais_Lieferschein.pdf",
+        "rel": "Offers_Orders/SIGNAL Caution/PR1014035_6100055779_WAGO_Relais_Lieferschein.pdf",
+        "ok": true
+       }
+      ],
+      "folder": "Offers_Orders/SIGNAL Caution"
+     },
+     {
+      "no": "42355685",
+      "why": "part-no",
+      "delivered": "2024-05-28",
+      "manufacturer": "Welotec GmbH\nZum Hagenbach 7\n48366 Laer",
+      "description": "Welotec GmbH Zum Hagenbach 7 48366 Laer Alderamin-pico-MK4 Lüfterloses Embedded System Intel Core i5-1145G7E, 4C/8T, 1.5 (4.1) GHz 1x 2.5 Gigabit LAN, 1x Gigabit LAN 4x USB 3.2 Gen 2, 2x USB 2.0 1x RS232/422/485, 3x RS23",
+      "pdfs": [
+       {
+        "type": "offer",
+        "label": "42355685 _Angebot_AN2400664.pdf",
+        "rel": "Offers_Orders/WELOTEC PC-system/42355685 _Angebot_AN2400664.pdf",
+        "ok": true
+       },
+       {
+        "type": "order copy",
+        "label": "42355685_Bestellkopie.pdf",
+        "rel": "Offers_Orders/WELOTEC PC-system/42355685_Bestellkopie.pdf",
+        "ok": true
+       },
+       {
+        "type": "delivery note",
+        "label": "42355685_Lieferschein.pdf",
+        "rel": "Offers_Orders/WELOTEC PC-system/42355685_Lieferschein.pdf",
+        "ok": true
+       },
+       {
+        "type": "content",
+        "label": "42355685_aldemarin_Mk4_pico.pdf",
+        "rel": "Offers_Orders/WELOTEC PC-system/42355685_aldemarin_Mk4_pico.pdf",
+        "ok": true
+       }
+      ],
+      "folder": "Offers_Orders/WELOTEC PC-system"
+     },
+     {
+      "no": "WELOTEC PC-system",
       "why": "part-no",
       "delivered": "",
       "manufacturer": "",
       "description": "",
       "pdfs": [
        {
-        "type": "delivery note",
-        "label": "Lieferschein.pdf",
-        "rel": "Offers_Orders/00_general/RS-PRO LED24V/Lieferschein.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/00_general/RS-PRO LED24V"
-     },
-     {
-      "no": "42368923",
-      "why": "part-no",
-      "delivered": "2024-12-03",
-      "manufacturer": "Bronkhorst Deutschland Nord Gm\nSüdfeld 1 B\n59174 Kamen",
-      "description": "Bronkhorst Deutschland Nord Gm Südfeld 1 B 59174 Kamen FLEXI-FLOW Compact FF-C10 Massendurchflussregler Modellnummer : FF-C10 DBA0237900000000",
-      "pdfs": [
-       {
         "type": "offer",
-        "label": "42368923_Angebot.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/42368923_Angebot.pdf",
-        "ok": true
-       },
-       {
-        "type": "order copy",
-        "label": "42368923_Bestellkopie.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/42368923_Bestellkopie.pdf",
-        "ok": true
-       },
-       {
-        "type": "order copy",
-        "label": "42368923_Bestellkopie2.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/42368923_Bestellkopie2.pdf",
-        "ok": true
-       },
-       {
-        "type": "delivery note",
-        "label": "42368923_Lieferschein.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/42368923_Lieferschein.pdf",
-        "ok": true
-       },
-       {
-        "type": "content",
-        "label": "42368923_MFCFlexicompact_GC-sampler.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/42368923_MFCFlexicompact_GC-sampler.pdf",
+        "label": "Angebot AN2400664.pdf",
+        "rel": "Offers_Orders/WELOTEC PC-system/Angebot AN2400664.pdf",
         "ok": true
        }
       ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
-      "no": "42397210",
-      "why": "part-no",
-      "delivered": "2026-03-11",
-      "manufacturer": "mouser",
-      "description": "mouser Mouser-Nr.: 5912-LZ32-2 Herst.- Nr.: LZ32-2 Herst.: ebm-papst S-Index: 000 Kein Index zutreffend (z.B. Büromaterial, Handwerkzeuge, Kleingeräte) Keine Software enthalten Kein Edelmetall oder seltene Erden enthalte",
-      "pdfs": [
-       {
-        "type": "offer",
-        "label": "42397210_Angebot.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/42397210_Angebot.pdf",
-        "ok": true
-       },
-       {
-        "type": "order copy",
-        "label": "42397210_Bestellkopie.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/42397210_Bestellkopie.pdf",
-        "ok": true
-       },
-       {
-        "type": "content",
-        "label": "42397210_GC-sampler_parts_fan_secure_Peltier.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/42397210_GC-sampler_parts_fan_secure_Peltier.pdf",
-        "ok": true
-       },
-       {
-        "type": "delivery note",
-        "label": "42397210_Lieferschein.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/42397210_Lieferschein.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
-      "no": "02_1_GC-Sampler",
-      "why": "part-no",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
+      "folder": "Offers_Orders/WELOTEC PC-system"
      }
     ]
    },
@@ -12219,31 +11486,6 @@
     },
     "orders": [
      {
-      "no": "02_1_GC-Sampler",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
-      "no": "PR1190240",
-      "why": "id",
-      "delivered": "2026-07-15",
-      "manufacturer": "rs-components",
-      "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
-      "pdfs": [],
-      "folder": ""
-     },
-     {
       "no": "PR1064308_6000081476",
       "why": "part-no",
       "delivered": "2026-01-08",
@@ -12289,31 +11531,6 @@
     },
     "orders": [
      {
-      "no": "02_1_GC-Sampler",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
-      "no": "PR1190240",
-      "why": "id",
-      "delivered": "2026-07-15",
-      "manufacturer": "rs-components",
-      "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
-      "pdfs": [],
-      "folder": ""
-     },
-     {
       "no": "PR1064954_6000081478",
       "why": "part-no",
       "delivered": "2026-01-08",
@@ -12340,33 +11557,7 @@
     "ds_files": [],
     "ref": "Stecker sind in 0_connectors zu finden  \"nahdmi.pdf\"",
     "order": null,
-    "orders": [
-     {
-      "no": "02_1_GC-Sampler",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
-      "no": "PR1190240",
-      "why": "id",
-      "delivered": "2026-07-15",
-      "manufacturer": "rs-components",
-      "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
-      "pdfs": [],
-      "folder": ""
-     }
-    ]
+    "orders": []
    },
    {
     "id": "MRV2-Rack-J7 MRV2-Rack-J9 MRV2-Rack-J35",
@@ -12389,31 +11580,6 @@
      "desc": "Ariba diverse Anbieter nVent RAYCHEM Kantenschutz, , Polyolefin, Schwarz, B. 0.9mm, L. 1.2m 0000126490 (RS Components Gm"
     },
     "orders": [
-     {
-      "no": "02_1_GC-Sampler",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
-      "no": "PR1190240",
-      "why": "id",
-      "delivered": "2026-07-15",
-      "manufacturer": "rs-components",
-      "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
-      "pdfs": [],
-      "folder": ""
-     },
      {
       "no": "42397851",
       "why": "part-no",
@@ -12460,33 +11626,7 @@
     ],
     "ref": "Stecker sind in 0_connectors zu finden  \"1661000.pdf\"",
     "order": null,
-    "orders": [
-     {
-      "no": "02_1_GC-Sampler",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
-      "no": "PR1190240",
-      "why": "id",
-      "delivered": "2026-07-15",
-      "manufacturer": "rs-components",
-      "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
-      "pdfs": [],
-      "folder": ""
-     }
-    ]
+    "orders": []
    },
    {
     "id": "MRV2-Rack-J52",
@@ -12497,33 +11637,7 @@
     "ds_files": [],
     "ref": "datenblatt-2132759-eaton-m22-pv-k01-bvp-not-aus-schalter-1-oeffner-ip66-1-st.pdf",
     "order": null,
-    "orders": [
-     {
-      "no": "02_1_GC-Sampler",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
-      "no": "PR1190240",
-      "why": "id",
-      "delivered": "2026-07-15",
-      "manufacturer": "rs-components",
-      "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
-      "pdfs": [],
-      "folder": ""
-     }
-    ]
+    "orders": []
    },
    {
     "id": "MRV2-Rack-J53 MRV2-Rack-J54 MRV2-Rack-J55",
@@ -12545,33 +11659,7 @@
      "delivered": "2026-02-13",
      "desc": "Ariba diverse Anbieter nVent RAYCHEM Kantenschutz, , Polyolefin, Schwarz, B. 0.9mm, L. 1.2m 0000126490 (RS Components Gm"
     },
-    "orders": [
-     {
-      "no": "02_1_GC-Sampler",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
-      "no": "PR1190240",
-      "why": "id",
-      "delivered": "2026-07-15",
-      "manufacturer": "rs-components",
-      "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
-      "pdfs": [],
-      "folder": ""
-     }
-    ]
+    "orders": []
    },
    {
     "id": "MRV2-Rack-19",
@@ -12594,31 +11682,6 @@
      "desc": "Rexel über ariba 240.130.50 MC55 RGB Blink DB002387"
     },
     "orders": [
-     {
-      "no": "02_1_GC-Sampler",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
-      "no": "PR1190240",
-      "why": "id",
-      "delivered": "2026-07-15",
-      "manufacturer": "rs-components",
-      "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
-      "pdfs": [],
-      "folder": ""
-     },
      {
       "no": "6100053839",
       "why": "part-no",
@@ -12659,33 +11722,7 @@
     ],
     "ref": "\"2pol. Einbaubuchse FFA.0S.302.CLAC37.pdf",
     "order": null,
-    "orders": [
-     {
-      "no": "02_1_GC-Sampler",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
-      "no": "PR1190240",
-      "why": "id",
-      "delivered": "2026-07-15",
-      "manufacturer": "rs-components",
-      "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
-      "pdfs": [],
-      "folder": ""
-     }
-    ]
+    "orders": []
    },
    {
     "id": "MRV2-F-USV-IN",
@@ -12697,31 +11734,6 @@
     "ref": "",
     "order": null,
     "orders": [
-     {
-      "no": "02_1_GC-Sampler",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
-      "no": "PR1190240",
-      "why": "id",
-      "delivered": "2026-07-15",
-      "manufacturer": "rs-components",
-      "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
-      "pdfs": [],
-      "folder": ""
-     },
      {
       "no": "PR1091939_6100063436",
       "why": "product",
@@ -12749,33 +11761,7 @@
     "ds_files": [],
     "ref": "MRV2-JFan_SCHURTER_typ_6600-3",
     "order": null,
-    "orders": [
-     {
-      "no": "02_1_GC-Sampler",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
-      "no": "PR1190240",
-      "why": "id",
-      "delivered": "2026-07-15",
-      "manufacturer": "rs-components",
-      "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
-      "pdfs": [],
-      "folder": ""
-     }
-    ]
+    "orders": []
    },
    {
     "id": "MRV2-F-Fan",
@@ -12791,31 +11777,6 @@
      "desc": "günstiger Anbieter durch M-E Schurter Sicherungshalter 0031.3903 E3600803"
     },
     "orders": [
-     {
-      "no": "02_1_GC-Sampler",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
-      "no": "PR1190240",
-      "why": "id",
-      "delivered": "2026-07-15",
-      "manufacturer": "rs-components",
-      "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
-      "pdfs": [],
-      "folder": ""
-     },
      {
       "no": "42396529",
       "why": "part-no",
@@ -12859,6 +11820,40 @@
        }
       ],
       "folder": "Offers_Orders/00_general/TRU COMPONENTS TC-R3-11 Sicherungshalter"
+     },
+     {
+      "no": "42395789",
+      "why": "product",
+      "delivered": "2026-02-03",
+      "manufacturer": "mouser",
+      "description": "mouser Mouser No: 693-0031.3911 Mfr. No: 0031.3911 Mfr.: Schurter E3600803",
+      "pdfs": [
+       {
+        "type": "delivery note",
+        "label": "42395789_Lieferschein.pdf",
+        "rel": "Offers_Orders/02_MR_VOCUS_2/MRV2-3-Einschub/Schurter Sicherungshalter/42395789_Lieferschein.pdf",
+        "ok": true
+       },
+       {
+        "type": "offer",
+        "label": "42395789_Angebot.pdf",
+        "rel": "Offers_Orders/02_MR_VOCUS_2/Schurter Sicherungshalter/42395789_Angebot.pdf",
+        "ok": true
+       },
+       {
+        "type": "order copy",
+        "label": "42395789_Bestellkopie.pdf",
+        "rel": "Offers_Orders/02_MR_VOCUS_2/Schurter Sicherungshalter/42395789_Bestellkopie.pdf",
+        "ok": true
+       },
+       {
+        "type": "content",
+        "label": "42395789_Schurter_0311.3911.pdf",
+        "rel": "Offers_Orders/02_MR_VOCUS_2/Schurter Sicherungshalter/42395789_Schurter_0311.3911.pdf",
+        "ok": true
+       }
+      ],
+      "folder": "Offers_Orders/02_MR_VOCUS_2/MRV2-3-Einschub/Schurter Sicherungshalter"
      }
     ]
    },
@@ -12879,31 +11874,6 @@
     "ref": "\"AC-Axialventilator-4650N-GER.pdf",
     "order": null,
     "orders": [
-     {
-      "no": "02_1_GC-Sampler",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
-      "no": "PR1190240",
-      "why": "id",
-      "delivered": "2026-07-15",
-      "manufacturer": "rs-components",
-      "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
-      "pdfs": [],
-      "folder": ""
-     },
      {
       "no": "6100072119",
       "why": "part-no",
@@ -12927,38 +11897,20 @@
       "folder": "Offers_Orders/00_general"
      },
      {
-      "no": "00_general",
+      "no": "PR1115212_6100065898",
       "why": "part-no",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
+      "delivered": "2026-03-18",
+      "manufacturer": "rs-components",
+      "description": "rs-components Lüfterkit, 230 V ac, 119 x 119 x 38mm, 160m³/h, 46 dB(A)dB(A), 4650N Axiallüfter E3600803",
       "pdfs": [
        {
-        "type": "delivery note",
-        "label": "Patchkabel-Flach_CAT6e_Lieferschein.pdf",
-        "rel": "Offers_Orders/00_general/Patchkabel-Flach_CAT6e_Lieferschein.pdf",
-        "ok": true
-       },
-       {
-        "type": "delivery note",
-        "label": "Sicherungsmuttern_M3_Lieferschein.pdf",
-        "rel": "Offers_Orders/00_general/Sicherungsmuttern_M3_Lieferschein.pdf",
-        "ok": true
-       },
-       {
-        "type": "delivery note",
-        "label": "Sicherungsmuttern_M3_M4_M5_Lieferschein.pdf",
-        "rel": "Offers_Orders/00_general/Sicherungsmuttern_M3_M4_M5_Lieferschein.pdf",
-        "ok": true
-       },
-       {
         "type": "content",
-        "label": "Zusatzluefter_120x120_230VAC.pdf",
-        "rel": "Offers_Orders/00_general/Zusatzluefter_120x120_230VAC.pdf",
+        "label": "PR1115212_6100065898_Luefter.pdf",
+        "rel": "Offers_Orders/02_MR_VOCUS_2/PR1115212_6100065898_Luefter.pdf",
         "ok": true
        }
       ],
-      "folder": "Offers_Orders/00_general"
+      "folder": "Offers_Orders/02_MR_VOCUS_2"
      }
     ]
    },
@@ -12971,33 +11923,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
-    "orders": [
-     {
-      "no": "02_1_GC-Sampler",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
-      "no": "PR1190240",
-      "why": "id",
-      "delivered": "2026-07-15",
-      "manufacturer": "rs-components",
-      "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
-      "pdfs": [],
-      "folder": ""
-     }
-    ]
+    "orders": []
    },
    {
     "id": "MRV2-Rack-MD1 MRV2-Rack-MD4",
@@ -13008,33 +11934,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
-    "orders": [
-     {
-      "no": "02_1_GC-Sampler",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
-      "no": "PR1190240",
-      "why": "id",
-      "delivered": "2026-07-15",
-      "manufacturer": "rs-components",
-      "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
-      "pdfs": [],
-      "folder": ""
-     }
-    ]
+    "orders": []
    },
    {
     "id": "Gasflascheneinheit",
@@ -13068,31 +11968,6 @@
      "desc": "EMS GmbH Emergency Medical Systems Im Gewerbegebiet 5 91093 Heßdorf Germany Tel +49(0)9135-91 388 0 Fax +49(0)9135-91 38"
     },
     "orders": [
-     {
-      "no": "02_1_GC-Sampler",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
-      "no": "PR1190240",
-      "why": "id",
-      "delivered": "2026-07-15",
-      "manufacturer": "rs-components",
-      "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
-      "pdfs": [],
-      "folder": ""
-     },
      {
       "no": "42387697",
       "why": "part-no",
@@ -13138,31 +12013,6 @@
     },
     "orders": [
      {
-      "no": "02_1_GC-Sampler",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
-      "no": "PR1190240",
-      "why": "id",
-      "delivered": "2026-07-15",
-      "manufacturer": "rs-components",
-      "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
-      "pdfs": [],
-      "folder": ""
-     },
-     {
       "no": "42387697",
       "why": "part-no",
       "delivered": "2025-09-29",
@@ -13189,28 +12039,6 @@
        }
       ],
       "folder": "Offers_Orders/02_MR_VOCUS_2/EMS"
-     },
-     {
-      "no": "option 1",
-      "why": "part-no",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "SCI-Cylinder4.7l-ALT947C.pdf",
-        "rel": "Offers_Orders/gas bottles/option 1/SCI-Cylinder4.7l-ALT947C.pdf",
-        "ok": true
-       },
-       {
-        "type": "content",
-        "label": "Worthington-Best.pdf",
-        "rel": "Offers_Orders/gas bottles/option 1/Worthington-Best.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/gas bottles/option 1"
      }
     ]
    },
@@ -13223,33 +12051,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
-    "orders": [
-     {
-      "no": "02_1_GC-Sampler",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
-      "no": "PR1190240",
-      "why": "id",
-      "delivered": "2026-07-15",
-      "manufacturer": "rs-components",
-      "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
-      "pdfs": [],
-      "folder": ""
-     }
-    ]
+    "orders": []
    },
    {
     "id": "MRV2-Gas-3",
@@ -13260,33 +12062,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
-    "orders": [
-     {
-      "no": "02_1_GC-Sampler",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
-      "no": "PR1190240",
-      "why": "id",
-      "delivered": "2026-07-15",
-      "manufacturer": "rs-components",
-      "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
-      "pdfs": [],
-      "folder": ""
-     }
-    ]
+    "orders": []
    },
    {
     "id": "MRV2-Gas-4",
@@ -13297,33 +12073,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
-    "orders": [
-     {
-      "no": "02_1_GC-Sampler",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
-      "no": "PR1190240",
-      "why": "id",
-      "delivered": "2026-07-15",
-      "manufacturer": "rs-components",
-      "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
-      "pdfs": [],
-      "folder": ""
-     }
-    ]
+    "orders": []
    },
    {
     "id": "MRV2-Gas-5",
@@ -13334,33 +12084,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
-    "orders": [
-     {
-      "no": "02_1_GC-Sampler",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
-      "no": "PR1190240",
-      "why": "id",
-      "delivered": "2026-07-15",
-      "manufacturer": "rs-components",
-      "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
-      "pdfs": [],
-      "folder": ""
-     }
-    ]
+    "orders": []
    },
    {
     "id": "MRV2-Gas-5A",
@@ -13371,33 +12095,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
-    "orders": [
-     {
-      "no": "02_1_GC-Sampler",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
-      "no": "PR1190240",
-      "why": "id",
-      "delivered": "2026-07-15",
-      "manufacturer": "rs-components",
-      "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
-      "pdfs": [],
-      "folder": ""
-     }
-    ]
+    "orders": []
    },
    {
     "id": "MRV2-Gas-5B",
@@ -13408,33 +12106,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
-    "orders": [
-     {
-      "no": "02_1_GC-Sampler",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
-      "no": "PR1190240",
-      "why": "id",
-      "delivered": "2026-07-15",
-      "manufacturer": "rs-components",
-      "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
-      "pdfs": [],
-      "folder": ""
-     }
-    ]
+    "orders": []
    },
    {
     "id": "MRV2-Gas-6",
@@ -13445,33 +12117,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
-    "orders": [
-     {
-      "no": "02_1_GC-Sampler",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
-      "no": "PR1190240",
-      "why": "id",
-      "delivered": "2026-07-15",
-      "manufacturer": "rs-components",
-      "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
-      "pdfs": [],
-      "folder": ""
-     }
-    ]
+    "orders": []
    },
    {
     "id": "MRV2-Gas-7",
@@ -13482,33 +12128,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
-    "orders": [
-     {
-      "no": "02_1_GC-Sampler",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
-      "no": "PR1190240",
-      "why": "id",
-      "delivered": "2026-07-15",
-      "manufacturer": "rs-components",
-      "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
-      "pdfs": [],
-      "folder": ""
-     }
-    ]
+    "orders": []
    },
    {
     "id": "MRV2-Vak-1",
@@ -13519,65 +12139,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
-    "orders": [
-     {
-      "no": "02_1_GC-Sampler",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
-      "no": "PR1190240",
-      "why": "id",
-      "delivered": "2026-07-15",
-      "manufacturer": "rs-components",
-      "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
-      "pdfs": [],
-      "folder": ""
-     },
-     {
-      "no": "PR1111958_6100065521",
-      "why": "product",
-      "delivered": "2026-03-13",
-      "manufacturer": "conrad & Reichelt",
-      "description": "conrad & Reichelt Value 14993447 HDMI EDID Emulator Schwarz Adapter USB C > DP+HDMI+DVI+VGA, 4K 60 Hz E3600803",
-      "pdfs": [
-       {
-        "type": "delivery note",
-        "label": "PR1111958_6100065521_Lieferschein_Monitor Adapter.pdf",
-        "rel": "Offers_Orders/00_general/PR1111958_6100065521_Lieferschein_Monitor Adapter.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/00_general"
-     },
-     {
-      "no": "PR1111958_6100065522",
-      "why": "product",
-      "delivered": "2026-03-13",
-      "manufacturer": "conrad & Reichelt",
-      "description": "conrad & Reichelt Value 14993447 HDMI EDID Emulator Schwarz Adapter USB C > DP+HDMI+DVI+VGA, 4K 60 Hz E3600803",
-      "pdfs": [
-       {
-        "type": "delivery note",
-        "label": "PR1111958_6100065522_Lieferschein_USBC Adapter.pdf",
-        "rel": "Offers_Orders/00_general/PR1111958_6100065522_Lieferschein_USBC Adapter.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/00_general"
-     }
-    ]
+    "orders": []
    },
    {
     "id": "MRV2-Vak-2",
@@ -13588,65 +12150,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
-    "orders": [
-     {
-      "no": "02_1_GC-Sampler",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
-      "no": "PR1190240",
-      "why": "id",
-      "delivered": "2026-07-15",
-      "manufacturer": "rs-components",
-      "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
-      "pdfs": [],
-      "folder": ""
-     },
-     {
-      "no": "PR1111958_6100065521",
-      "why": "product",
-      "delivered": "2026-03-13",
-      "manufacturer": "conrad & Reichelt",
-      "description": "conrad & Reichelt Value 14993447 HDMI EDID Emulator Schwarz Adapter USB C > DP+HDMI+DVI+VGA, 4K 60 Hz E3600803",
-      "pdfs": [
-       {
-        "type": "delivery note",
-        "label": "PR1111958_6100065521_Lieferschein_Monitor Adapter.pdf",
-        "rel": "Offers_Orders/00_general/PR1111958_6100065521_Lieferschein_Monitor Adapter.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/00_general"
-     },
-     {
-      "no": "PR1111958_6100065522",
-      "why": "product",
-      "delivered": "2026-03-13",
-      "manufacturer": "conrad & Reichelt",
-      "description": "conrad & Reichelt Value 14993447 HDMI EDID Emulator Schwarz Adapter USB C > DP+HDMI+DVI+VGA, 4K 60 Hz E3600803",
-      "pdfs": [
-       {
-        "type": "delivery note",
-        "label": "PR1111958_6100065522_Lieferschein_USBC Adapter.pdf",
-        "rel": "Offers_Orders/00_general/PR1111958_6100065522_Lieferschein_USBC Adapter.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/00_general"
-     }
-    ]
+    "orders": []
    },
    {
     "id": "MRV2-Vak-3",
@@ -13657,33 +12161,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
-    "orders": [
-     {
-      "no": "02_1_GC-Sampler",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
-      "no": "PR1190240",
-      "why": "id",
-      "delivered": "2026-07-15",
-      "manufacturer": "rs-components",
-      "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
-      "pdfs": [],
-      "folder": ""
-     }
-    ]
+    "orders": []
    },
    {
     "id": "MRV2-Vak-4",
@@ -13694,33 +12172,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
-    "orders": [
-     {
-      "no": "02_1_GC-Sampler",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
-      "no": "PR1190240",
-      "why": "id",
-      "delivered": "2026-07-15",
-      "manufacturer": "rs-components",
-      "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
-      "pdfs": [],
-      "folder": ""
-     }
-    ]
+    "orders": []
    },
    {
     "id": "MRV2-Vak-5",
@@ -13731,33 +12183,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
-    "orders": [
-     {
-      "no": "02_1_GC-Sampler",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
-      "no": "PR1190240",
-      "why": "id",
-      "delivered": "2026-07-15",
-      "manufacturer": "rs-components",
-      "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
-      "pdfs": [],
-      "folder": ""
-     }
-    ]
+    "orders": []
    },
    {
     "id": "MRV2-Vak-6",
@@ -13768,33 +12194,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
-    "orders": [
-     {
-      "no": "02_1_GC-Sampler",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
-      "no": "PR1190240",
-      "why": "id",
-      "delivered": "2026-07-15",
-      "manufacturer": "rs-components",
-      "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
-      "pdfs": [],
-      "folder": ""
-     }
-    ]
+    "orders": []
    },
    {
     "id": "MRV2-Vak-7",
@@ -13805,33 +12205,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
-    "orders": [
-     {
-      "no": "02_1_GC-Sampler",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
-      "no": "PR1190240",
-      "why": "id",
-      "delivered": "2026-07-15",
-      "manufacturer": "rs-components",
-      "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
-      "pdfs": [],
-      "folder": ""
-     }
-    ]
+    "orders": []
    },
    {
     "id": "MRV2-Rack-Vak",
@@ -13842,61 +12216,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
-    "orders": [
-     {
-      "no": "02_1_GC-Sampler",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
-      "no": "PR1190240",
-      "why": "id",
-      "delivered": "2026-07-15",
-      "manufacturer": "rs-components",
-      "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
-      "pdfs": [],
-      "folder": ""
-     },
-     {
-      "no": "42395601",
-      "why": "product",
-      "delivered": "2026-01-23",
-      "manufacturer": "Fluortechnik-Deutschland e.K.\nRohrackerweg 9\n73734 Esslingen-Berkheim",
-      "description": "Fluortechnik-Deutschland e.K. Rohrackerweg 9 73734 Esslingen-Berkheim SQ 250-047-PFA-Fluortech 41-3,96x6,35-1/4\"-50m-Ro PFA Schlauch 4,00x6,00 - 50m-Rolle E3600803",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "42395601_AG5245.pdf",
-        "rel": "Offers_Orders/00_general/PFA Schlauch/42395601_AG5245.pdf",
-        "ok": true
-       },
-       {
-        "type": "order copy",
-        "label": "42395601_Bestellkopie.pdf",
-        "rel": "Offers_Orders/00_general/PFA Schlauch/42395601_Bestellkopie.pdf",
-        "ok": true
-       },
-       {
-        "type": "delivery note",
-        "label": "42395601_Lieferschein.pdf",
-        "rel": "Offers_Orders/00_general/PFA Schlauch/42395601_Lieferschein.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/00_general/PFA Schlauch"
-     }
-    ]
+    "orders": []
    },
    {
     "id": "MRV2-MD1-1 MRV2-MD1-2",
@@ -13907,33 +12227,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
-    "orders": [
-     {
-      "no": "02_1_GC-Sampler",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
-      "no": "PR1190240",
-      "why": "id",
-      "delivered": "2026-07-15",
-      "manufacturer": "rs-components",
-      "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
-      "pdfs": [],
-      "folder": ""
-     }
-    ]
+    "orders": []
    },
    {
     "id": "MRV2-MD4-1",
@@ -13944,33 +12238,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
-    "orders": [
-     {
-      "no": "02_1_GC-Sampler",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "rel": "Offers_Orders/02_1_GC-Sampler/MRV2-GC-sampler Bauteile_SAP Ariba Buying.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Offers_Orders/02_1_GC-Sampler"
-     },
-     {
-      "no": "PR1190240",
-      "why": "id",
-      "delivered": "2026-07-15",
-      "manufacturer": "rs-components",
-      "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
-      "pdfs": [],
-      "folder": ""
-     }
-    ]
+    "orders": []
    }
   ],
   "deviations": {
@@ -14081,8 +12349,8 @@
    "ds_refd": 48,
    "ds_missing": 4,
    "n_comp": 83,
-   "ordered": 74,
-   "n_orders": 82
+   "ordered": 45,
+   "n_orders": 78
   },
   "notes": [],
   "subsections": [
@@ -14099,7 +12367,7 @@
     ]
    }
   ],
-  "ds_pool_size": 537,
+  "ds_pool_size": 541,
   "orders": [
    {
     "no": "6100072119",
@@ -14132,51 +12400,6 @@
      "MRV2:MRV2-Fanext-1  MRV2-Fanext-2 MRV2-Fanext-3"
     ],
     "text": "00_general Farnell Lüfter 230VAC + Fingerschutz E3600803 Lieferschein Farnell waHiViiasaasssRn FORSCHUNGSZENTRUM JUELICH GMBH EVA PFANNERSTILL LEO-BRANDT-STRASSE 52428 JUELICH / 270. FORSCHUNGSZENTRUM JUELICH GMBH F-BK 52425 JUELICH Farnell GmbH Im Technologiepark 2-8, 85586 Poing Deutschland Lleferadresse Rechnungsadresse Tel: +49 (0)89 61 39 39 39 Ihre Auftragsnummer 1111111111111111111111111 6100072119 Bestellungerteiltvon FRAU EVA PFANNERSTILL Lieferhinweise PRIORITY OBU Kundennr. 750608 Unsere Auftragsnr. 1986-3948/01 Lieferscheinnummer 111111111111111111111 5323104- INTERNAL USE ONLY; Des patch My mber iiiiiMffliiiii DUK15323104 Email: verkauf@farnell.com www.farnell.com 19300BUINSP Da"
-   },
-   {
-    "no": "00_general",
-    "instrument": "general",
-    "folder_name": "00_general",
-    "manufacturer": "",
-    "description": "",
-    "delivered": "",
-    "price": "",
-    "pdfs": [
-     {
-      "type": "delivery note",
-      "label": "Patchkabel-Flach_CAT6e_Lieferschein.pdf",
-      "rel": "Offers_Orders/00_general/Patchkabel-Flach_CAT6e_Lieferschein.pdf",
-      "ok": true
-     },
-     {
-      "type": "delivery note",
-      "label": "Sicherungsmuttern_M3_Lieferschein.pdf",
-      "rel": "Offers_Orders/00_general/Sicherungsmuttern_M3_Lieferschein.pdf",
-      "ok": true
-     },
-     {
-      "type": "delivery note",
-      "label": "Sicherungsmuttern_M3_M4_M5_Lieferschein.pdf",
-      "rel": "Offers_Orders/00_general/Sicherungsmuttern_M3_M4_M5_Lieferschein.pdf",
-      "ok": true
-     },
-     {
-      "type": "content",
-      "label": "Zusatzluefter_120x120_230VAC.pdf",
-      "rel": "Offers_Orders/00_general/Zusatzluefter_120x120_230VAC.pdf",
-      "ok": true
-     }
-    ],
-    "comp_ids": [],
-    "linked": [
-     "MIRO:MIRO-V1, MIRO-V2, MIRO-V3,MIRO-V4",
-     "MIRO:MIRO-V5,MIRO-V6",
-     "MRV1:MRV1-17-C03-A",
-     "MRV1:MRV1-61-FanExt-1 MRV1-61-FanExt-2 MRV1-61-FanExt-3",
-     "MRV2:MRV2-14 MRV2-15 MRV2-16 MRV2-17",
-     "MRV2:MRV2-Fanext-1  MRV2-Fanext-2 MRV2-Fanext-3"
-    ],
-    "text": "00_general v^' reichelt \"Telektronik BEI SCHRIFTWECHSEL BITTE ANGEBEN reichen elektronik GmbH • Elektronikring 1 •26452 Sande FORSCHUNGSZENTRUM JÜLICH GMBH F-BK 52425 JÜLICH DEUTSCHLAND Versandanschrift Bestellnummer Service zu: 1774795 Rechnung: Kunde: Datum: 1944039 151682R 15.12.2025 118 FORSCHUNGSZENTRUM JÜLICH GMBH WARENANNAHME (M-ME) GEB. 20.05 WESOLEK, CHRISTIAN LEO-BRANDT-STR. 52428 JÜLICH DEUTSCHLAND Lieferschein Lieferdatum: 15.12.2025 Bestellhotline Tel. +49 (0)4422 955-333 Fax +49 (0)4422 955-11 1 www.reichelt.de Buchhaltung Tel.+49 (0)4422 955-105 Fax+49 (0)4422 955-210 verwaltung@reichelt.de Retouren Tel. +49 (0)4422 955-421 Fax+49 (0)4422 955-211 service@reichelt.de Service (E"
    },
    {
     "no": "PR1111924",
@@ -14459,33 +12682,6 @@
     "text": "PFA Schlauch Fluortechnik-Deutschland e.K. Rohrackerweg 9 73734 Esslingen-Berkheim SQ 250-047-PFA-Fluortech 41-3,96x6,35-1/4\"-50m-Ro PFA Schlauch 4,00x6,00 - 50m-Rolle E3600803 Fluortechnik-Deutschland e.K., Rohrackerweg 9, 73734 Esslingen-Berkheim Fluortechnik-Deutschland e.K., Rohrackerweg 9, 73734 Esslingen-Berkheim Forschungszentrum Jülich GmbH 52425 Jülich Deutschland Kunden Nr.: 11269 Lieferdatum: 19.01.2026 Datum: 19.01.2026 Angebot Nr. 5245 Pos Menge Text Einzelpreis EUR Gesamtpreis EUR 1 1,00 Stück Zusatz: Ihre Anfrage 19.01.2026 Sergej Wedel 2 1,00 Wir danken für Ihre Anfrage und bieten wie folgt freibleibend an: 3 50,00 m SQ 250-047-PFA-Fluortech 41-3,96x6,35-1/4\"-50m-Ro 5,30 265,"
    },
    {
-    "no": "RS-PRO LED24V",
-    "instrument": "general",
-    "folder_name": "RS-PRO LED24V",
-    "manufacturer": "",
-    "description": "",
-    "delivered": "",
-    "price": "",
-    "pdfs": [
-     {
-      "type": "delivery note",
-      "label": "Lieferschein.pdf",
-      "rel": "Offers_Orders/00_general/RS-PRO LED24V/Lieferschein.pdf",
-      "ok": true
-     }
-    ],
-    "comp_ids": [],
-    "linked": [
-     "MIRO:zu MIRO-6",
-     "MIRO:zu MIRO-6",
-     "MIRO:MIRO-16",
-     "MRV1:MRV1-53",
-     "MRV2:MRV2-24",
-     "MRV2:D1"
-    ],
-    "text": "RS-PRO LED24V RS RS Components GmbH Mainzer Landstrae 180, 60327 Frankfurt am Main LIEFERSCHEIN Telefon:069 580014-234 Fax:069 580014-100 Warenempfanger-Nr. E-Mail:kunden.service@rs-components.com 1242032615 Lieferschein-Nr. 11310409 Intermet: de.rs-online.com Bestelldatum 1242032615 Ust.-Id.-Nr.: DE 115 302 343 Lieferdatum 23.10.2024 Steuer-Nr.: 047 242 86741 181. Seite WEEE -Registrierungs-Nr.: DE 41403304 23.10.2024 Paket 1 von 1 RS Components GmbH / Postfach 12 02 52 / 60115 Frankfurt am Main 1von1 Forschungszentrum Julich GmbH Ihre Auftrags-Nr. Wesolek, Christian RS Auftrags-Nr. 6100034306 Leo-Brandt-StraBe 52428Julich 194214335 Pos. Bestell-Nr. Bezeichnung Liefermenge 10 210967 VPE LED"
-   },
-   {
     "no": "6100053839",
     "instrument": "MRV2",
     "folder_name": "SIgnallampe",
@@ -14590,11 +12786,7 @@
      }
     ],
     "comp_ids": [],
-    "linked": [
-     "MRV2:MRV2-8",
-     "MRV2:MRV2-24",
-     "MRV2:D1"
-    ],
+    "linked": [],
     "text": "02_1_GC-Sampler Bronkhorst Deutschland Nord Gm Südfeld 1 B 59174 Kamen FLEXI-FLOW Compact FF-C10 Massendurchflussregler Modellnummer : FF-C10 DBA0237900000000 ANGEBOT An : Forschungszentrum Jülich GmbH Angebot Nr. : D2411925-B z.Hd. : Herrn Wesolek Datum : 4 November, 2024 Tel.-Nr. : 02461/61-85146 Seiten : 3 Fax-Nr. : Haupt-Nr: 02461/618100 E-mail : c.wesolek@fz-juelich.de Referenz : Ihre Anfrage vom 17.10.2024 Forschungszentrum Jülich GmbH Wilhelm-Johnen-Straße 52428 Jülich Germany Sehr geehrter Herr Wesolek, wir danken für Ihre Anfrage und bieten zu unseren Geschäftsbedingungen freibleibend an: 001/000 1 Stk 7.11.731 FLEXI-FLOW Compact FF-C10 Massendurchflussregler Modellnummer : FF-C10 P"
    },
    {
@@ -14632,13 +12824,7 @@
      }
     ],
     "comp_ids": [],
-    "linked": [
-     "MRV2:MRV2-8",
-     "MRV2:MRV2-F-Signal",
-     "MRV2:MRV2-24",
-     "MRV2:F-Heating-Noseboom (3AT) F-heating-MIRO&PICARRO (500mAT) F-heating-MRV1 (1AT) F-heating-MRV2-GC (2AT) F-heating-koh (3AT) F-PID-Noseboom (1AT) F-PID-MIRO&PICARRO (1AT) F-PID-MRV1 (1AT) F-PID-MRV2-GC (1AT) F-PID-koh (1AT)",
-     "MRV2:D1"
-    ],
+    "linked": [],
     "text": "02_1_GC-Sampler mouser Mouser-Nr.: 5912-LZ32-2 Herst.- Nr.: LZ32-2 Herst.: ebm-papst S-Index: 000 Kein Index zutreffend (z.B. Büromaterial, Handwerkzeuge, Kleingeräte) Keine Software enthalten Kein Edelmetall oder seltene Erden enthalte Mouser-Nr.: 5912-LZ32-2 Herst.- Nr.: LZ32-2 Herst.: ebm-papst Kunden-Teilenr: Zubehör für Lüfter Guard Grille for 80mm Size Fans or 8000, Plastic, Screw Connection, 4.5mm Hole RoHS-konform 2 2 Versand sofort 3,61 € 7,22 € Mouser-Nr.: 5912-8414NL Herst.- Nr.: 8414NL Herst.: ebm-papst Kunden-Teilenr: DC-Lüfter DC Tubeaxial Fan, 80x80x25mm, 24VDC, 19.4CFM, 0.7W, 17dBA, 1500RPM, Ball Bearing RoHS-konform 2 2 Versand sofort 31,49 € 62,98 € Mouser-Nr.: 739-38700670"
    },
    {
@@ -14660,51 +12846,7 @@
     "comp_ids": [
      "MRV1-2"
     ],
-    "linked": [
-     "MRV2:MRV2-8",
-     "MRV2:MRV2-Rack-9",
-     "MRV2:MRV2-F-Signal",
-     "MRV2:MRV2-24",
-     "MRV2:MRV2-18-Noseboom MRV2-18-MIRO/PICARRO MRV2-18-MRV1 MRV2-18-MRV2-GC MRV2-18-koh",
-     "MRV2:F-Heating-Noseboom (3AT) F-heating-MIRO&PICARRO (500mAT) F-heating-MRV1 (1AT) F-heating-MRV2-GC (2AT) F-heating-koh (3AT) F-PID-Noseboom (1AT) F-PID-MIRO&PICARRO (1AT) F-PID-MRV1 (1AT) F-PID-MRV2-GC (1AT) F-PID-koh (1AT)",
-     "MRV2:MRV2-18-Rack-J-Noseboom MRV2-18-Rack-J-MIRO/PICARRO MRV2-18-Rack-J-MRV1 MRV2-18-Rack-J-MRV2-GC MRV2-18-Rack-J-koh",
-     "MRV2:D1",
-     "MRV2:koh-power-AC-MRV2-Rack-J39 koh-power-AC-MRV2-Rack-J40 MRV1-power-AC-MRV2-Rack-J43 Fusion-power-AC-MRV2-Rack-J47 AMS-power-AC-MRV2-Rack-J48",
-     "MRV2:MRV2-Rack-koh-C25 MRV2-Rack-MRV1-C26 MRV2-Rack-MIRO-C30 MRV2-Rack-Router-C31 MRV2-Rack-Noseboom-C32 MRV2-Rack-hatchbox-C33 MRV2-Rack-Fusion-C34 MRV2-Rack-AMS-C35",
-     "MRV2:MRV2-Rack-J11 MRV2-Rack-J37",
-     "MRV2:MRV2-Rack-J7 MRV2-Rack-J9 MRV2-Rack-J35",
-     "MRV2:MRV2-Rack-J45",
-     "MRV2:MRV2-Rack-J52",
-     "MRV2:MRV2-Rack-J53 MRV2-Rack-J54 MRV2-Rack-J55",
-     "MRV2:MRV2-Rack-19",
-     "MRV2:MRV2-Rack-23",
-     "MRV2:MRV2-F-USV-IN",
-     "MRV2:MRV2-JFan",
-     "MRV2:MRV2-F-Fan",
-     "MRV2:MRV2-Fanext-1  MRV2-Fanext-2 MRV2-Fanext-3",
-     "MRV2:MRV2-Rack-GCS MRV2-Rack-CALGAS",
-     "MRV2:MRV2-Rack-MD1 MRV2-Rack-MD4",
-     "MRV2:MRV2-Gas",
-     "MRV2:MRV2-Gas-1",
-     "MRV2:MRV2-Gas-2",
-     "MRV2:MRV2-Gas-3",
-     "MRV2:MRV2-Gas-4",
-     "MRV2:MRV2-Gas-5",
-     "MRV2:MRV2-Gas-5A",
-     "MRV2:MRV2-Gas-5B",
-     "MRV2:MRV2-Gas-6",
-     "MRV2:MRV2-Gas-7",
-     "MRV2:MRV2-Vak-1",
-     "MRV2:MRV2-Vak-2",
-     "MRV2:MRV2-Vak-3",
-     "MRV2:MRV2-Vak-4",
-     "MRV2:MRV2-Vak-5",
-     "MRV2:MRV2-Vak-6",
-     "MRV2:MRV2-Vak-7",
-     "MRV2:MRV2-Rack-Vak",
-     "MRV2:MRV2-MD1-1 MRV2-MD1-2",
-     "MRV2:MRV2-MD4-1"
-    ],
+    "linked": [],
     "text": "02_1_GC-Sampler Klicken Sie auf die Position, um Genehmiger hinzuzufügen. Eingereicht Genehmigungsablauf Anmerkungen Anlagen  Verschieben Sie die Datei per Drag-and-Drop hierher oder durchsuchen Sie für den Upload, und klicken Sie dann auf die Schaltfläche „Hinzufügen“. Lieferanschrift Leo-Brandt-Straße 52428 Jülich Deutschland Kontierung: Sachkonto (0000040040 (EDV- Hardware, Datenträger uä.))- 2 Artikel Sachkonto (0000040021 (Werkstoffe, Klein- und Normteile))- 1 Artikel Sachkonto (0000040065 (Geräte nicht aktivierungspflichtig))- 1 Artikel Mehr... €550,76 EUR Gesamtkosten Erweiterte Optionen anzeigen Artikel (8) Anforderung Kreutzer... Genehmigt Schreiben Sie Ihre Anmerkung... Mit dem L"
    },
    {
@@ -14724,9 +12866,7 @@
      }
     ],
     "comp_ids": [],
-    "linked": [
-     "MRV2:MRV2-8"
-    ],
+    "linked": [],
     "text": "02_1_GC-Sampler Ariba diverse Anbieter siehe Liste E3600803 fS7reichelt elektronik BEI SCHRIFTWECHSEL BITTE ANGEBEN reichelt elektronik GmbH • Elektronikring 1 •26452 Sande FORSCHUNGSZENTRUM JÜLICH GMBH F-BK 52425 JÜLICH DEUTSCHLAND Bestellnummer 6100063055 392;. Versandanschrift Rechnung: 2211220 Kunde: USt-ID: Datum: FORSCHUNGSZENTRUM JÜLICH GMBH WAR-ENANNAHME (M-ME) GEB. 20.05 WESOLEK, CHRISTIAN LEO-BRANDT-STR. 52428 JÜLICH DEUTSCHLAND 151682R DE122624631 10.02.2026 177 Lieferschein Lieferdatum: 10.02.2026 Bestellholline Tel. +49 (0)4422 955-333 Fax+49 (0)4422 955-111 www.reichelt.de Buchhaltung Tel.+49 (0)4422 955-105 Fax+49 (0)4422 955-210 verwaltung@reichelt.de Retouren Tel. +49 (0)442"
    },
    {
@@ -14752,9 +12892,7 @@
      }
     ],
     "comp_ids": [],
-    "linked": [
-     "MRV2:MRV2-8"
-    ],
+    "linked": [],
     "text": "02_1_GC-Sampler Ariba diverse Anbieter siehe Liste E3600803 RS Components GmbH Mainzer Landstraße 180, 60327 Frankfurt am Main Telefon: 069 580014-234 E-Mail: kiuiden.seivice@rs.rsgroup.com Internet: de.rs-onliiie.com Ust.-Id.-Nr.: DE 115 302 343 WEEE -Registrierungs-Nr.: DE 41403304 1262113433 RS Components GmbH / Maiiuer Landstraße 180 / 60327 Frankfurt am Main Forschungszentrum Jülich OmbH Wesolek, Christian Leo-Brandt-Straße 52428 Jülich Ihre Auftrags-Nr. RS Auftrags-Nr. LIEFERSCHEIN Warenempfänger-Nr. Lieferschein-Nr. Bestelldatum Lieferdatum Seite Paket 11310409 1262113433 09.02.2026 09.02.2026 l von l l von l 6100063056 3016188449 723 Pos. BesteU-Nr. Bezeichnung Liefennenge VPE 10 740"
    },
    {
@@ -14774,9 +12912,7 @@
      }
     ],
     "comp_ids": [],
-    "linked": [
-     "MRV2:MRV2-8"
-    ],
+    "linked": [],
     "text": "02_1_GC-Sampler Farnell HARTING 09670090435 D-SUB-ENDGEHÄUSE, 75/180ø, GRÖSSE D E3600803 Lieferschein Farnell ui»A^i:t«..mimi FORSCHUNGSZENTRUM JUELICH GMBH WESOLEK, CHRISTIAN LEO-BRANDT-STRASSE 52428 JUELICH Lleferadresse 3-73- FORSCHUNGSZENTRUM JUELICH GMBH F-BK 52425 JUELICH Rechnungsadresse Farnell GmbH Im Technologiepark 2-8, 85586 Poing Deutschland Tel: +49 (0)89 61 39 39 39 Ihre Auftragsnummer 1111111111111111111111111 6100063099 Bestellung erteilt von HERRN CHRISTIAN WESOLEK Lieferhinweise PRIORITYOBU Kundennr. 750608 Unsere Auftragsnr, 1805-9290/01 Lieferscheinnummer lifffflinmn 4351095 INTERNAL USE ONLY: Despatch Nymber iuunflmBBm DUK14351095 Email: verkauf@farnell.com www.farnell."
    },
    {
@@ -15153,6 +13289,26 @@
      "MRV2:\"MRV2-3\""
     ],
     "text": "02_MR_VOCUS_2 RS Components GmbH Mainzer Landstraße 180, 60327 Frankfurt am Main Telefon: 069 580014-234 E-Mail: kunden.service@rs.rsgroup.com Internet: de.rs-online.com Ust.-U.-Nr.: DE 115 302 343 WEBE -Registrierungs-Nr.; DE 41403304 RS Components GmbH / Mainzer LandslraBe 180 / 60327 Frankfurl ^ Main Forschungszcntrum Jülich GmbH Wesolek, Christian Leo-Brandt-Straße 52428 JÜLICH GKRMANY <&'.o\" 1265202884 Ihre Auftrags-Nr. RS Bestell-Rel'. LIEFERSCHEIN Empfänger-Nr. Lieferschein-Nr. Bestelldatum Lieferdatum Seite Paket 11310409 1265202884 20.04.2026 20.04.2026 l Von 2 l Von l 6100067910 3017558407 Pos. BesteU-Nr. Bezeichnung Liefermenge VPE 1803063 End and intermediate plate; l mm thick HS"
+   },
+   {
+    "no": "PR1190240_6100073542",
+    "instrument": "MRV2",
+    "folder_name": "02_MR_VOCUS_2",
+    "manufacturer": "rs-components",
+    "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
+    "delivered": "2026-07-15",
+    "price": "69.24",
+    "pdfs": [
+     {
+      "type": "content",
+      "label": "PR1190240_6100073542_Antennenkabel.pdf",
+      "rel": "Offers_Orders/02_MR_VOCUS_2/PR1190240_6100073542_Antennenkabel.pdf",
+      "ok": true
+     }
+    ],
+    "comp_ids": [],
+    "linked": [],
+    "text": "02_MR_VOCUS_2 rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803 PR1190240_6100073542_Antennenkabel.pdf"
    },
    {
     "no": "16 Port switch",
@@ -16072,54 +14228,6 @@
     "text": "VACUUBRAND MD4CNT VWR International GmbH Hilperstrasse 20 a 64295 Darmstadt Chemie-Membranpumpe MD 4C NT, dreistufig, Zertifizierung (NRTL): C/US, 230 V / 50-60 Hz, CEE Netzkabel Stat. Warennr.: 84141089 Ursprungsland: DE Artikel: 2073640 Lieferbedingungen: DDP Jülich \"Incoterms 2020\" Zahlungsbedingungen: innerhalb von 30 Tagen ohne Abzug Erfolgen Lieferungen aus Nicht-EU-Ländern senden Sie bitte eine Auftragsbestätigung an import@fz-juelich.de . Ihre Angebotsnummer: 4906943833 vom 20.06.2024 Bitte geben Sie im Schriftverkehr neben der Bestellnummer immer auch den/die Einkäufer:in an. Bitte senden Sie uns eine Auftragsbestätigung ausschließlich bei einer Abweichung zu. ______________________"
    },
    {
-    "no": "water bottle",
-    "instrument": "MRV2",
-    "folder_name": "water bottle",
-    "manufacturer": "",
-    "description": "",
-    "delivered": "",
-    "price": "",
-    "pdfs": [
-     {
-      "type": "invoice",
-      "label": "Commercial invoice LN25.0024-1 (002).pdf",
-      "rel": "Offers_Orders/02_MR_VOCUS_2/water bottle/Commercial invoice LN25.0024-1 (002).pdf",
-      "ok": true
-     }
-    ],
-    "comp_ids": [],
-    "linked": [],
-    "text": "water bottle Invoice address Forschungszentrum Jülich GmbH Institut für Klima and Energiesysteme: Troposphäre (ICE-3) Wilhelm-Johnen-Straße DE - 52428 Jülich Commercial Invoice Nr: LN25.0024 Thun, 12. May 2025 Customer-No. : 834 Our VAT No. : CHE-109.807.630 MWST Your E-mail : Our E-mail : salesadmin@tofwerk.com Your Reference : Our Reference : Nadine Moore Your phone No : +49 2461 61 6755 Our Phone No. : Your Fax No : Our Fax No. : Your order from : INTP-4954 / 12.05.2025 Payment terms : free of charge Delivery date : 12.05.2025 Delivery : DDP Pos. Article number Country of Unit Quantity Unit Value Amount Description origin CHF CHF 1 333.08.1000 CH Pcs 1 100.00 100.00 Source Water Vapor, V2"
-   },
-   {
-    "no": "option 1",
-    "instrument": "general",
-    "folder_name": "option 1",
-    "manufacturer": "",
-    "description": "",
-    "delivered": "",
-    "price": "",
-    "pdfs": [
-     {
-      "type": "content",
-      "label": "SCI-Cylinder4.7l-ALT947C.pdf",
-      "rel": "Offers_Orders/gas bottles/option 1/SCI-Cylinder4.7l-ALT947C.pdf",
-      "ok": true
-     },
-     {
-      "type": "content",
-      "label": "Worthington-Best.pdf",
-      "rel": "Offers_Orders/gas bottles/option 1/Worthington-Best.pdf",
-      "ok": true
-     }
-    ],
-    "comp_ids": [],
-    "linked": [
-     "MRV2:MRV2-Gas-1"
-    ],
-    "text": "option 1 REVIBIONB (CAD CONTROLLED DO NOT MANUALLY PEVISE) ALT IM7OO DO Drt AG LTR DCN DATE DESCRIPTION APPROVED PH 11-29-05 5299 MULTPLE CHANGES UHN, 1022 GENERIC I.D. LABEL (OPTIONAL) 0.13 Notes: 1. BETRIEBSDRUCK: 300 BAR 2. FRUEFDRUCK: 450 BAR 3. MNDEBTBERBTCRWUCK: GOO BAR 4.MAXGEWCHT:3.4KG 6. VLUME: 4.7 UTEr 8. LEBENBDALERJAHRE: 3O YRS 7.PRUEFUNG:EN12245 23.3+2 CARBONGLASS/EPOXY RESN COMPOGMEOVERRAP 20.13 -PORT PER DETAIL 'A' 20.13 M1B X 1.5-BH 13 THREADS MIN. 81,48 [37.可] 6.28 [134.1] MAX DETAIL \"A\" SERAL NO. I.D. LABEL SCALE: NONE 0.B0[20.3JMIN (DIMENSION IN MILLIMETERS) 20.70 [526.7] MAX BHELL DWG.: 1272275 SPUNPORTED LINER DWG.: 1271836 THIS DWG.DESCRIBES SCIMODEL:ALT-047C QUALJTEST "
-   },
-   {
     "no": "32601024",
     "instrument": "general",
     "folder_name": "Heating_lines",
@@ -16486,65 +14594,6 @@
     "text": "Lager 930647106 STAKEI 2 E3600803"
    },
    {
-    "no": "PR1190240",
-    "instrument": "MRV2",
-    "folder_name": "",
-    "manufacturer": "rs-components",
-    "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
-    "delivered": "2026-07-15",
-    "price": "69.24",
-    "pdfs": [],
-    "comp_ids": [
-     "MRV1-1",
-     "MRV1-2"
-    ],
-    "linked": [
-     "MRV2:MRV2-Rack-9",
-     "MRV2:MRV2-F-Signal",
-     "MRV2:MRV2-18-Noseboom MRV2-18-MIRO/PICARRO MRV2-18-MRV1 MRV2-18-MRV2-GC MRV2-18-koh",
-     "MRV2:F-Heating-Noseboom (3AT) F-heating-MIRO&PICARRO (500mAT) F-heating-MRV1 (1AT) F-heating-MRV2-GC (2AT) F-heating-koh (3AT) F-PID-Noseboom (1AT) F-PID-MIRO&PICARRO (1AT) F-PID-MRV1 (1AT) F-PID-MRV2-GC (1AT) F-PID-koh (1AT)",
-     "MRV2:MRV2-18-Rack-J-Noseboom MRV2-18-Rack-J-MIRO/PICARRO MRV2-18-Rack-J-MRV1 MRV2-18-Rack-J-MRV2-GC MRV2-18-Rack-J-koh",
-     "MRV2:S-Fusion S-AMS S-koh-Rack S-kohpump S-fans S-EBARA-pump S-PumpTempc S-MD4CNT S-MD1",
-     "MRV2:F-router F-switch F-MD1 F-MD4CNT F-PC F-PumpTempc F-EBARA-pump F-Fans F-kohpump F-koh-Rack F-MRV1 F-socket F-AMS  F-Fusion",
-     "MRV2:koh-power-AC-MRV2-Rack-J39 koh-power-AC-MRV2-Rack-J40 MRV1-power-AC-MRV2-Rack-J43 Fusion-power-AC-MRV2-Rack-J47 AMS-power-AC-MRV2-Rack-J48",
-     "MRV2:MRV2-Rack-koh-C25 MRV2-Rack-MRV1-C26 MRV2-Rack-MIRO-C30 MRV2-Rack-Router-C31 MRV2-Rack-Noseboom-C32 MRV2-Rack-hatchbox-C33 MRV2-Rack-Fusion-C34 MRV2-Rack-AMS-C35",
-     "MRV2:MRV2-Rack-J11 MRV2-Rack-J37",
-     "MRV2:MRV2-Rack-J7 MRV2-Rack-J9 MRV2-Rack-J35",
-     "MRV2:MRV2-Rack-J45",
-     "MRV2:MRV2-Rack-J52",
-     "MRV2:MRV2-Rack-J53 MRV2-Rack-J54 MRV2-Rack-J55",
-     "MRV2:MRV2-Rack-19",
-     "MRV2:MRV2-Rack-23",
-     "MRV2:MRV2-F-USV-IN",
-     "MRV2:MRV2-JFan",
-     "MRV2:MRV2-F-Fan",
-     "MRV2:MRV2-Fanext-1  MRV2-Fanext-2 MRV2-Fanext-3",
-     "MRV2:MRV2-Rack-GCS MRV2-Rack-CALGAS",
-     "MRV2:MRV2-Rack-MD1 MRV2-Rack-MD4",
-     "MRV2:MRV2-Gas",
-     "MRV2:MRV2-Gas-1",
-     "MRV2:MRV2-Gas-2",
-     "MRV2:MRV2-Gas-3",
-     "MRV2:MRV2-Gas-4",
-     "MRV2:MRV2-Gas-5",
-     "MRV2:MRV2-Gas-5A",
-     "MRV2:MRV2-Gas-5B",
-     "MRV2:MRV2-Gas-6",
-     "MRV2:MRV2-Gas-7",
-     "MRV2:MRV2-Vak-1",
-     "MRV2:MRV2-Vak-2",
-     "MRV2:MRV2-Vak-3",
-     "MRV2:MRV2-Vak-4",
-     "MRV2:MRV2-Vak-5",
-     "MRV2:MRV2-Vak-6",
-     "MRV2:MRV2-Vak-7",
-     "MRV2:MRV2-Rack-Vak",
-     "MRV2:MRV2-MD1-1 MRV2-MD1-2",
-     "MRV2:MRV2-MD4-1"
-    ],
-    "text": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803"
-   },
-   {
     "no": "PR642230",
     "instrument": "MRV2",
     "folder_name": "",
@@ -16620,6 +14669,12 @@
   ],
   "drawings": [
    {
+    "label": "07 931 0161-000-01-001.pdf",
+    "rel": "Instruments/07_koh/Freigabeunterlagen/Freigegeben durch ZLT/07 931 0161-000-01-001.pdf",
+    "ext": "pdf",
+    "ok": true
+   },
+   {
     "label": "07 931 3800-000-01-004.pdf",
     "rel": "Instruments/07_koh/Freigabeunterlagen/Freigegeben durch ZLT/07 931 3800-000-01-004.pdf",
     "ext": "pdf",
@@ -16640,6 +14695,12 @@
    {
     "label": "D07 931 3800-000--E.pdf",
     "rel": "Instruments/07_koh/Freigabeunterlagen/Freigegeben durch ZLT/D07 931 3800-000--E.pdf",
+    "ext": "pdf",
+    "ok": true
+   },
+   {
+    "label": "Feuerloescher_Kit_LH-+-N07 931 0161-000_01 (002).pdf",
+    "rel": "Instruments/07_koh/Freigabeunterlagen/Freigegeben durch ZLT/Feuerloescher_Kit_LH-+-N07 931 0161-000_01 (002).pdf",
     "ext": "pdf",
     "ok": true
    }
@@ -18560,6 +16621,12 @@
      "rel": "Instruments/07_koh/documents/Abweichungen/FB Anlage Formular kOH-Rack_FB7160 Stoppwinkel.docx",
      "ext": "docx",
      "ok": true
+    },
+    {
+     "label": "SKM_C451i26072011560.pdf",
+     "rel": "Instruments/07_koh/documents/Abweichungen/SKM_C451i26072011560.pdf",
+     "ext": "pdf",
+     "ok": true
     }
    ]
   },
@@ -18673,7 +16740,7 @@
     ]
    }
   ],
-  "ds_pool_size": 295,
+  "ds_pool_size": 298,
   "orders": [
    {
     "no": "42395123",
@@ -22167,11 +20234,17 @@
       "label": "42406801_Kugelsperrbolzen.pdf",
       "rel": "Offers_Orders/13_hatchbox/2026/42406801_Kugelsperrbolzen.pdf",
       "ok": true
+     },
+     {
+      "type": "delivery note",
+      "label": "42406801_Lieferschein.pdf",
+      "rel": "Offers_Orders/13_hatchbox/2026/42406801_Lieferschein.pdf",
+      "ok": true
      }
     ],
     "comp_ids": [],
     "linked": [],
-    "text": "2026 Otto Ganter GmbH & Co. KG Normteilfabrik Triberger Str. 3 78120 Furtwangen GN 113.7 Kugelsperrbolzen Artikelnummer: 113.7-5-10 E3600804 42406801_Bestellkopie.pdf 42406801_Kugelsperrbolzen.pdf"
+    "text": "2026 Otto Ganter GmbH & Co. KG Normteilfabrik Triberger Str. 3 78120 Furtwangen GN 113.7 Kugelsperrbolzen Artikelnummer: 113.7-5-10 E3600804 42406801_Bestellkopie.pdf 42406801_Kugelsperrbolzen.pdf 42406801_Lieferschein.pdf"
    },
    {
     "no": "452770610006970",
@@ -23204,7 +21277,7 @@
   "rack": "All orders",
   "title": "All orders (searchable)",
   "drawing": "",
-  "status": "251 orders",
+  "status": "252 orders",
   "is_index": true,
   "newer": null,
   "docs": [],
@@ -23309,14 +21382,7 @@
      }
     ],
     "comp_ids": [],
-    "linked": [
-     "MIRO:MIRO-V1, MIRO-V2, MIRO-V3,MIRO-V4",
-     "MIRO:MIRO-V5,MIRO-V6",
-     "MRV1:MRV1-17-C03-A",
-     "MRV1:MRV1-61-FanExt-1 MRV1-61-FanExt-2 MRV1-61-FanExt-3",
-     "MRV2:MRV2-14 MRV2-15 MRV2-16 MRV2-17",
-     "MRV2:MRV2-Fanext-1  MRV2-Fanext-2 MRV2-Fanext-3"
-    ],
+    "linked": [],
     "text": "00_general v^' reichelt \"Telektronik BEI SCHRIFTWECHSEL BITTE ANGEBEN reichen elektronik GmbH • Elektronikring 1 •26452 Sande FORSCHUNGSZENTRUM JÜLICH GMBH F-BK 52425 JÜLICH DEUTSCHLAND Versandanschrift Bestellnummer Service zu: 1774795 Rechnung: Kunde: Datum: 1944039 151682R 15.12.2025 118 FORSCHUNGSZENTRUM JÜLICH GMBH WARENANNAHME (M-ME) GEB. 20.05 WESOLEK, CHRISTIAN LEO-BRANDT-STR. 52428 JÜLICH DEUTSCHLAND Lieferschein Lieferdatum: 15.12.2025 Bestellhotline Tel. +49 (0)4422 955-333 Fax +49 (0)4422 955-11 1 www.reichelt.de Buchhaltung Tel.+49 (0)4422 955-105 Fax+49 (0)4422 955-210 verwaltung@reichelt.de Retouren Tel. +49 (0)4422 955-421 Fax+49 (0)4422 955-211 service@reichelt.de Service (E"
    },
    {
@@ -23713,12 +21779,6 @@
       "ok": true
      },
      {
-      "type": "content",
-      "label": "42363681_Kalibrierung_FLUKE_179.pdf",
-      "rel": "Offers_Orders/00_general/Calibration/42363681_Kalibrierung_FLUKE_179.pdf",
-      "ok": true
-     },
-     {
       "type": "offer",
       "label": "42363681_Angebot_Kalibrierung_FLUKE_179.pdf",
       "rel": "Offers_Orders/QM/Kalibration/42363681_Angebot_Kalibrierung_FLUKE_179.pdf",
@@ -23762,12 +21822,6 @@
       "type": "content",
       "label": "42387478_Kalibrierter_Drehmomentschlüssel.pdf",
       "rel": "Offers_Orders/00_general/Calibration/42387478_Kalibrierter_Drehmomentschlüssel.pdf",
-      "ok": true
-     },
-     {
-      "type": "order copy",
-      "label": "42387478_Bestellkopie.pdf",
-      "rel": "Offers_Orders/QM/Werkzeug/42387478_Bestellkopie.pdf",
       "ok": true
      },
      {
@@ -24550,14 +22604,7 @@
      }
     ],
     "comp_ids": [],
-    "linked": [
-     "MIRO:zu MIRO-6",
-     "MIRO:zu MIRO-6",
-     "MIRO:MIRO-16",
-     "MRV1:MRV1-53",
-     "MRV2:MRV2-24",
-     "MRV2:D1"
-    ],
+    "linked": [],
     "text": "RS-PRO LED24V RS RS Components GmbH Mainzer Landstrae 180, 60327 Frankfurt am Main LIEFERSCHEIN Telefon:069 580014-234 Fax:069 580014-100 Warenempfanger-Nr. E-Mail:kunden.service@rs-components.com 1242032615 Lieferschein-Nr. 11310409 Intermet: de.rs-online.com Bestelldatum 1242032615 Ust.-Id.-Nr.: DE 115 302 343 Lieferdatum 23.10.2024 Steuer-Nr.: 047 242 86741 181. Seite WEEE -Registrierungs-Nr.: DE 41403304 23.10.2024 Paket 1 von 1 RS Components GmbH / Postfach 12 02 52 / 60115 Frankfurt am Main 1von1 Forschungszentrum Julich GmbH Ihre Auftrags-Nr. Wesolek, Christian RS Auftrags-Nr. 6100034306 Leo-Brandt-StraBe 52428Julich 194214335 Pos. Bestell-Nr. Bezeichnung Liefermenge 10 210967 VPE LED"
    },
    {
@@ -24925,9 +22972,7 @@
      }
     ],
     "comp_ids": [],
-    "linked": [
-     "MIRO:MIRO-5"
-    ],
+    "linked": [],
     "text": "COTEK converter Allgemeine Geschäftsbedingungen 1. Geltungsbereich 1.1 Nachfolgende Lieferungs- und Zahlungsbedingungen sind für dieses, sowie alle zukünftig zwischen Ihnen (nachfolgend Kunde) und der Trustec Energy GmbH (nachfolgend Lieferant), Technologiepark 20, 91522 Ansbach, vertreten durch den Geschäftsführer, Herrn Manfred Herrmann, geschlossenen Geschäfte, maßgeblich. 1.2 Entgegenstehende oder abweichende Bedingungen des Kunden werden vom Lieferant nicht anerkannt, sofern diesen nicht ausdrücklich zugestimmt wurde. 1.3 Individualvereinbarungen i.S.d. § 305 b BGB zwischen Lieferant und Kunde haben in jedem Fall Vorrang vor diesen Geschäftsbedingungen. Zur Geltung bedürfen solche Verei"
    },
    {
@@ -25515,11 +23560,7 @@
      }
     ],
     "comp_ids": [],
-    "linked": [
-     "MRV2:MRV2-8",
-     "MRV2:MRV2-24",
-     "MRV2:D1"
-    ],
+    "linked": [],
     "text": "02_1_GC-Sampler Bronkhorst Deutschland Nord Gm Südfeld 1 B 59174 Kamen FLEXI-FLOW Compact FF-C10 Massendurchflussregler Modellnummer : FF-C10 DBA0237900000000 ANGEBOT An : Forschungszentrum Jülich GmbH Angebot Nr. : D2411925-B z.Hd. : Herrn Wesolek Datum : 4 November, 2024 Tel.-Nr. : 02461/61-85146 Seiten : 3 Fax-Nr. : Haupt-Nr: 02461/618100 E-mail : c.wesolek@fz-juelich.de Referenz : Ihre Anfrage vom 17.10.2024 Forschungszentrum Jülich GmbH Wilhelm-Johnen-Straße 52428 Jülich Germany Sehr geehrter Herr Wesolek, wir danken für Ihre Anfrage und bieten zu unseren Geschäftsbedingungen freibleibend an: 001/000 1 Stk 7.11.731 FLEXI-FLOW Compact FF-C10 Massendurchflussregler Modellnummer : FF-C10 P"
    },
    {
@@ -25557,13 +23598,7 @@
      }
     ],
     "comp_ids": [],
-    "linked": [
-     "MRV2:MRV2-8",
-     "MRV2:MRV2-F-Signal",
-     "MRV2:MRV2-24",
-     "MRV2:F-Heating-Noseboom (3AT) F-heating-MIRO&PICARRO (500mAT) F-heating-MRV1 (1AT) F-heating-MRV2-GC (2AT) F-heating-koh (3AT) F-PID-Noseboom (1AT) F-PID-MIRO&PICARRO (1AT) F-PID-MRV1 (1AT) F-PID-MRV2-GC (1AT) F-PID-koh (1AT)",
-     "MRV2:D1"
-    ],
+    "linked": [],
     "text": "02_1_GC-Sampler mouser Mouser-Nr.: 5912-LZ32-2 Herst.- Nr.: LZ32-2 Herst.: ebm-papst S-Index: 000 Kein Index zutreffend (z.B. Büromaterial, Handwerkzeuge, Kleingeräte) Keine Software enthalten Kein Edelmetall oder seltene Erden enthalte Mouser-Nr.: 5912-LZ32-2 Herst.- Nr.: LZ32-2 Herst.: ebm-papst Kunden-Teilenr: Zubehör für Lüfter Guard Grille for 80mm Size Fans or 8000, Plastic, Screw Connection, 4.5mm Hole RoHS-konform 2 2 Versand sofort 3,61 € 7,22 € Mouser-Nr.: 5912-8414NL Herst.- Nr.: 8414NL Herst.: ebm-papst Kunden-Teilenr: DC-Lüfter DC Tubeaxial Fan, 80x80x25mm, 24VDC, 19.4CFM, 0.7W, 17dBA, 1500RPM, Ball Bearing RoHS-konform 2 2 Versand sofort 31,49 € 62,98 € Mouser-Nr.: 739-38700670"
    },
    {
@@ -25585,51 +23620,7 @@
     "comp_ids": [
      "MRV1-2"
     ],
-    "linked": [
-     "MRV2:MRV2-8",
-     "MRV2:MRV2-Rack-9",
-     "MRV2:MRV2-F-Signal",
-     "MRV2:MRV2-24",
-     "MRV2:MRV2-18-Noseboom MRV2-18-MIRO/PICARRO MRV2-18-MRV1 MRV2-18-MRV2-GC MRV2-18-koh",
-     "MRV2:F-Heating-Noseboom (3AT) F-heating-MIRO&PICARRO (500mAT) F-heating-MRV1 (1AT) F-heating-MRV2-GC (2AT) F-heating-koh (3AT) F-PID-Noseboom (1AT) F-PID-MIRO&PICARRO (1AT) F-PID-MRV1 (1AT) F-PID-MRV2-GC (1AT) F-PID-koh (1AT)",
-     "MRV2:MRV2-18-Rack-J-Noseboom MRV2-18-Rack-J-MIRO/PICARRO MRV2-18-Rack-J-MRV1 MRV2-18-Rack-J-MRV2-GC MRV2-18-Rack-J-koh",
-     "MRV2:D1",
-     "MRV2:koh-power-AC-MRV2-Rack-J39 koh-power-AC-MRV2-Rack-J40 MRV1-power-AC-MRV2-Rack-J43 Fusion-power-AC-MRV2-Rack-J47 AMS-power-AC-MRV2-Rack-J48",
-     "MRV2:MRV2-Rack-koh-C25 MRV2-Rack-MRV1-C26 MRV2-Rack-MIRO-C30 MRV2-Rack-Router-C31 MRV2-Rack-Noseboom-C32 MRV2-Rack-hatchbox-C33 MRV2-Rack-Fusion-C34 MRV2-Rack-AMS-C35",
-     "MRV2:MRV2-Rack-J11 MRV2-Rack-J37",
-     "MRV2:MRV2-Rack-J7 MRV2-Rack-J9 MRV2-Rack-J35",
-     "MRV2:MRV2-Rack-J45",
-     "MRV2:MRV2-Rack-J52",
-     "MRV2:MRV2-Rack-J53 MRV2-Rack-J54 MRV2-Rack-J55",
-     "MRV2:MRV2-Rack-19",
-     "MRV2:MRV2-Rack-23",
-     "MRV2:MRV2-F-USV-IN",
-     "MRV2:MRV2-JFan",
-     "MRV2:MRV2-F-Fan",
-     "MRV2:MRV2-Fanext-1  MRV2-Fanext-2 MRV2-Fanext-3",
-     "MRV2:MRV2-Rack-GCS MRV2-Rack-CALGAS",
-     "MRV2:MRV2-Rack-MD1 MRV2-Rack-MD4",
-     "MRV2:MRV2-Gas",
-     "MRV2:MRV2-Gas-1",
-     "MRV2:MRV2-Gas-2",
-     "MRV2:MRV2-Gas-3",
-     "MRV2:MRV2-Gas-4",
-     "MRV2:MRV2-Gas-5",
-     "MRV2:MRV2-Gas-5A",
-     "MRV2:MRV2-Gas-5B",
-     "MRV2:MRV2-Gas-6",
-     "MRV2:MRV2-Gas-7",
-     "MRV2:MRV2-Vak-1",
-     "MRV2:MRV2-Vak-2",
-     "MRV2:MRV2-Vak-3",
-     "MRV2:MRV2-Vak-4",
-     "MRV2:MRV2-Vak-5",
-     "MRV2:MRV2-Vak-6",
-     "MRV2:MRV2-Vak-7",
-     "MRV2:MRV2-Rack-Vak",
-     "MRV2:MRV2-MD1-1 MRV2-MD1-2",
-     "MRV2:MRV2-MD4-1"
-    ],
+    "linked": [],
     "text": "02_1_GC-Sampler Klicken Sie auf die Position, um Genehmiger hinzuzufügen. Eingereicht Genehmigungsablauf Anmerkungen Anlagen  Verschieben Sie die Datei per Drag-and-Drop hierher oder durchsuchen Sie für den Upload, und klicken Sie dann auf die Schaltfläche „Hinzufügen“. Lieferanschrift Leo-Brandt-Straße 52428 Jülich Deutschland Kontierung: Sachkonto (0000040040 (EDV- Hardware, Datenträger uä.))- 2 Artikel Sachkonto (0000040021 (Werkstoffe, Klein- und Normteile))- 1 Artikel Sachkonto (0000040065 (Geräte nicht aktivierungspflichtig))- 1 Artikel Mehr... €550,76 EUR Gesamtkosten Erweiterte Optionen anzeigen Artikel (8) Anforderung Kreutzer... Genehmigt Schreiben Sie Ihre Anmerkung... Mit dem L"
    },
    {
@@ -25649,9 +23640,7 @@
      }
     ],
     "comp_ids": [],
-    "linked": [
-     "MRV2:MRV2-8"
-    ],
+    "linked": [],
     "text": "02_1_GC-Sampler Ariba diverse Anbieter siehe Liste E3600803 fS7reichelt elektronik BEI SCHRIFTWECHSEL BITTE ANGEBEN reichelt elektronik GmbH • Elektronikring 1 •26452 Sande FORSCHUNGSZENTRUM JÜLICH GMBH F-BK 52425 JÜLICH DEUTSCHLAND Bestellnummer 6100063055 392;. Versandanschrift Rechnung: 2211220 Kunde: USt-ID: Datum: FORSCHUNGSZENTRUM JÜLICH GMBH WAR-ENANNAHME (M-ME) GEB. 20.05 WESOLEK, CHRISTIAN LEO-BRANDT-STR. 52428 JÜLICH DEUTSCHLAND 151682R DE122624631 10.02.2026 177 Lieferschein Lieferdatum: 10.02.2026 Bestellholline Tel. +49 (0)4422 955-333 Fax+49 (0)4422 955-111 www.reichelt.de Buchhaltung Tel.+49 (0)4422 955-105 Fax+49 (0)4422 955-210 verwaltung@reichelt.de Retouren Tel. +49 (0)442"
    },
    {
@@ -25677,9 +23666,7 @@
      }
     ],
     "comp_ids": [],
-    "linked": [
-     "MRV2:MRV2-8"
-    ],
+    "linked": [],
     "text": "02_1_GC-Sampler Ariba diverse Anbieter siehe Liste E3600803 RS Components GmbH Mainzer Landstraße 180, 60327 Frankfurt am Main Telefon: 069 580014-234 E-Mail: kiuiden.seivice@rs.rsgroup.com Internet: de.rs-onliiie.com Ust.-Id.-Nr.: DE 115 302 343 WEEE -Registrierungs-Nr.: DE 41403304 1262113433 RS Components GmbH / Maiiuer Landstraße 180 / 60327 Frankfurt am Main Forschungszentrum Jülich OmbH Wesolek, Christian Leo-Brandt-Straße 52428 Jülich Ihre Auftrags-Nr. RS Auftrags-Nr. LIEFERSCHEIN Warenempfänger-Nr. Lieferschein-Nr. Bestelldatum Lieferdatum Seite Paket 11310409 1262113433 09.02.2026 09.02.2026 l von l l von l 6100063056 3016188449 723 Pos. BesteU-Nr. Bezeichnung Liefennenge VPE 10 740"
    },
    {
@@ -25699,9 +23686,7 @@
      }
     ],
     "comp_ids": [],
-    "linked": [
-     "MRV2:MRV2-8"
-    ],
+    "linked": [],
     "text": "02_1_GC-Sampler Farnell HARTING 09670090435 D-SUB-ENDGEHÄUSE, 75/180ø, GRÖSSE D E3600803 Lieferschein Farnell ui»A^i:t«..mimi FORSCHUNGSZENTRUM JUELICH GMBH WESOLEK, CHRISTIAN LEO-BRANDT-STRASSE 52428 JUELICH Lleferadresse 3-73- FORSCHUNGSZENTRUM JUELICH GMBH F-BK 52425 JUELICH Rechnungsadresse Farnell GmbH Im Technologiepark 2-8, 85586 Poing Deutschland Tel: +49 (0)89 61 39 39 39 Ihre Auftragsnummer 1111111111111111111111111 6100063099 Bestellung erteilt von HERRN CHRISTIAN WESOLEK Lieferhinweise PRIORITYOBU Kundennr. 750608 Unsere Auftragsnr, 1805-9290/01 Lieferscheinnummer lifffflinmn 4351095 INTERNAL USE ONLY: Despatch Nymber iuunflmBBm DUK14351095 Email: verkauf@farnell.com www.farnell."
    },
    {
@@ -26456,6 +24441,26 @@
      "MRV2:\"MRV2-3\""
     ],
     "text": "02_MR_VOCUS_2 RS Components GmbH Mainzer Landstraße 180, 60327 Frankfurt am Main Telefon: 069 580014-234 E-Mail: kunden.service@rs.rsgroup.com Internet: de.rs-online.com Ust.-U.-Nr.: DE 115 302 343 WEBE -Registrierungs-Nr.; DE 41403304 RS Components GmbH / Mainzer LandslraBe 180 / 60327 Frankfurl ^ Main Forschungszcntrum Jülich GmbH Wesolek, Christian Leo-Brandt-Straße 52428 JÜLICH GKRMANY <&'.o\" 1265202884 Ihre Auftrags-Nr. RS Bestell-Rel'. LIEFERSCHEIN Empfänger-Nr. Lieferschein-Nr. Bestelldatum Lieferdatum Seite Paket 11310409 1265202884 20.04.2026 20.04.2026 l Von 2 l Von l 6100067910 3017558407 Pos. BesteU-Nr. Bezeichnung Liefermenge VPE 1803063 End and intermediate plate; l mm thick HS"
+   },
+   {
+    "no": "PR1190240_6100073542",
+    "instrument": "MRV2",
+    "folder_name": "02_MR_VOCUS_2",
+    "manufacturer": "rs-components",
+    "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
+    "delivered": "2026-07-15",
+    "price": "69.24",
+    "pdfs": [
+     {
+      "type": "content",
+      "label": "PR1190240_6100073542_Antennenkabel.pdf",
+      "rel": "Offers_Orders/02_MR_VOCUS_2/PR1190240_6100073542_Antennenkabel.pdf",
+      "ok": true
+     }
+    ],
+    "comp_ids": [],
+    "linked": [],
+    "text": "02_MR_VOCUS_2 rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803 PR1190240_6100073542_Antennenkabel.pdf"
    },
    {
     "no": "16 Port switch",
@@ -27376,7 +25381,7 @@
    },
    {
     "no": "water bottle",
-    "instrument": "MRV2",
+    "instrument": "general",
     "folder_name": "water bottle",
     "manufacturer": "",
     "description": "",
@@ -28051,11 +26056,17 @@
       "label": "42406801_Kugelsperrbolzen.pdf",
       "rel": "Offers_Orders/13_hatchbox/2026/42406801_Kugelsperrbolzen.pdf",
       "ok": true
+     },
+     {
+      "type": "delivery note",
+      "label": "42406801_Lieferschein.pdf",
+      "rel": "Offers_Orders/13_hatchbox/2026/42406801_Lieferschein.pdf",
+      "ok": true
      }
     ],
     "comp_ids": [],
     "linked": [],
-    "text": "2026 Otto Ganter GmbH & Co. KG Normteilfabrik Triberger Str. 3 78120 Furtwangen GN 113.7 Kugelsperrbolzen Artikelnummer: 113.7-5-10 E3600804 42406801_Bestellkopie.pdf 42406801_Kugelsperrbolzen.pdf"
+    "text": "2026 Otto Ganter GmbH & Co. KG Normteilfabrik Triberger Str. 3 78120 Furtwangen GN 113.7 Kugelsperrbolzen Artikelnummer: 113.7-5-10 E3600804 42406801_Bestellkopie.pdf 42406801_Kugelsperrbolzen.pdf 42406801_Lieferschein.pdf"
    },
    {
     "no": "452770610006970",
@@ -28245,9 +26256,7 @@
      }
     ],
     "comp_ids": [],
-    "linked": [
-     "MRV2:MRV2-Gas-1"
-    ],
+    "linked": [],
     "text": "option 1 REVIBIONB (CAD CONTROLLED DO NOT MANUALLY PEVISE) ALT IM7OO DO Drt AG LTR DCN DATE DESCRIPTION APPROVED PH 11-29-05 5299 MULTPLE CHANGES UHN, 1022 GENERIC I.D. LABEL (OPTIONAL) 0.13 Notes: 1. BETRIEBSDRUCK: 300 BAR 2. FRUEFDRUCK: 450 BAR 3. MNDEBTBERBTCRWUCK: GOO BAR 4.MAXGEWCHT:3.4KG 6. VLUME: 4.7 UTEr 8. LEBENBDALERJAHRE: 3O YRS 7.PRUEFUNG:EN12245 23.3+2 CARBONGLASS/EPOXY RESN COMPOGMEOVERRAP 20.13 -PORT PER DETAIL 'A' 20.13 M1B X 1.5-BH 13 THREADS MIN. 81,48 [37.可] 6.28 [134.1] MAX DETAIL \"A\" SERAL NO. I.D. LABEL SCALE: NONE 0.B0[20.3JMIN (DIMENSION IN MILLIMETERS) 20.70 [526.7] MAX BHELL DWG.: 1272275 SPUNPORTED LINER DWG.: 1271836 THIS DWG.DESCRIBES SCIMODEL:ALT-047C QUALJTEST "
    },
    {
@@ -28415,6 +26424,38 @@
      "hatchbox:HBX-3"
     ],
     "text": "Leihgabe 936 ParteQ GmbH, Brunnenstrasse 12, D-76316 Malsch Goethe-Universität Frankfurt Fachbereich/Abteilung: FB11JAU, AG Vogel Altenhöferallee 1 60438 Frankfurt am Main Par+eQ ParteQ GmbH Brunnenstrasse 12 D-76316 Malsch Germany Tel.:+49-7204-9474747 www.parteq.net Dr. Martin Seipenbusch seipenbusch@parteq.net Ihre Referenz: Unsere Referenz: IhrAnsprechpartner: IAU_3011080004_Partector AN260204-1 Dr. Martin Seipenbusch Malsch, 05.05.2026 seipenbusch@parteq.net 07222- 9679930 Lieferschein Nr. LS260505-2 Empfänger Adresse Kontakt: Tel.: Mobil: Fax: Email: UStld-Nr. Forschungszentrum Jülich Gmbh z. Hd. Christian Wesolek and/or Sergej Wedel Wilhelm-Johnen-Straße Building: 05.2 52428 Jülich Ch"
+   },
+   {
+    "no": "mobilfunk",
+    "instrument": "general",
+    "folder_name": "mobilfunk",
+    "manufacturer": "",
+    "description": "",
+    "delivered": "",
+    "price": "",
+    "pdfs": [
+     {
+      "type": "content",
+      "label": "Vertragsverlängerung 01709050740.pdf",
+      "rel": "Offers_Orders/mobilfunk/Vertragsverlängerung 01709050740.pdf",
+      "ok": true
+     },
+     {
+      "type": "content",
+      "label": "Vertragsverlängerung 01709050740_signed_CW.pdf",
+      "rel": "Offers_Orders/mobilfunk/Vertragsverlängerung 01709050740_signed_CW.pdf",
+      "ok": true
+     },
+     {
+      "type": "content",
+      "label": "Vertragsverlängerung 01709050740_signed_CW_ep.pdf",
+      "rel": "Offers_Orders/mobilfunk/Vertragsverlängerung 01709050740_signed_CW_ep.pdf",
+      "ok": true
+     }
+    ],
+    "comp_ids": [],
+    "linked": [],
+    "text": "mobilfunk Vertragsverlängerung 01709050740.pdf Vertragsverlängerung 01709050740_signed_CW.pdf Vertragsverlängerung 01709050740_signed_CW_ep.pdf"
    },
    {
     "no": "42327554",
@@ -30153,65 +28194,6 @@
     "comp_ids": [],
     "linked": [],
     "text": "Automation Optoengineering - Köpenicker Straße 325 - 12555 Berlin LWL IR400 PVC1600 2xSMA Schutzschlauch PVC-schwarz beidseitig SMA mit 6-kant E3600803"
-   },
-   {
-    "no": "PR1190240",
-    "instrument": "MRV2",
-    "folder_name": "",
-    "manufacturer": "rs-components",
-    "description": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803",
-    "delivered": "2026-07-15",
-    "price": "69.24",
-    "pdfs": [],
-    "comp_ids": [
-     "MRV1-1",
-     "MRV1-2"
-    ],
-    "linked": [
-     "MRV2:MRV2-Rack-9",
-     "MRV2:MRV2-F-Signal",
-     "MRV2:MRV2-18-Noseboom MRV2-18-MIRO/PICARRO MRV2-18-MRV1 MRV2-18-MRV2-GC MRV2-18-koh",
-     "MRV2:F-Heating-Noseboom (3AT) F-heating-MIRO&PICARRO (500mAT) F-heating-MRV1 (1AT) F-heating-MRV2-GC (2AT) F-heating-koh (3AT) F-PID-Noseboom (1AT) F-PID-MIRO&PICARRO (1AT) F-PID-MRV1 (1AT) F-PID-MRV2-GC (1AT) F-PID-koh (1AT)",
-     "MRV2:MRV2-18-Rack-J-Noseboom MRV2-18-Rack-J-MIRO/PICARRO MRV2-18-Rack-J-MRV1 MRV2-18-Rack-J-MRV2-GC MRV2-18-Rack-J-koh",
-     "MRV2:S-Fusion S-AMS S-koh-Rack S-kohpump S-fans S-EBARA-pump S-PumpTempc S-MD4CNT S-MD1",
-     "MRV2:F-router F-switch F-MD1 F-MD4CNT F-PC F-PumpTempc F-EBARA-pump F-Fans F-kohpump F-koh-Rack F-MRV1 F-socket F-AMS  F-Fusion",
-     "MRV2:koh-power-AC-MRV2-Rack-J39 koh-power-AC-MRV2-Rack-J40 MRV1-power-AC-MRV2-Rack-J43 Fusion-power-AC-MRV2-Rack-J47 AMS-power-AC-MRV2-Rack-J48",
-     "MRV2:MRV2-Rack-koh-C25 MRV2-Rack-MRV1-C26 MRV2-Rack-MIRO-C30 MRV2-Rack-Router-C31 MRV2-Rack-Noseboom-C32 MRV2-Rack-hatchbox-C33 MRV2-Rack-Fusion-C34 MRV2-Rack-AMS-C35",
-     "MRV2:MRV2-Rack-J11 MRV2-Rack-J37",
-     "MRV2:MRV2-Rack-J7 MRV2-Rack-J9 MRV2-Rack-J35",
-     "MRV2:MRV2-Rack-J45",
-     "MRV2:MRV2-Rack-J52",
-     "MRV2:MRV2-Rack-J53 MRV2-Rack-J54 MRV2-Rack-J55",
-     "MRV2:MRV2-Rack-19",
-     "MRV2:MRV2-Rack-23",
-     "MRV2:MRV2-F-USV-IN",
-     "MRV2:MRV2-JFan",
-     "MRV2:MRV2-F-Fan",
-     "MRV2:MRV2-Fanext-1  MRV2-Fanext-2 MRV2-Fanext-3",
-     "MRV2:MRV2-Rack-GCS MRV2-Rack-CALGAS",
-     "MRV2:MRV2-Rack-MD1 MRV2-Rack-MD4",
-     "MRV2:MRV2-Gas",
-     "MRV2:MRV2-Gas-1",
-     "MRV2:MRV2-Gas-2",
-     "MRV2:MRV2-Gas-3",
-     "MRV2:MRV2-Gas-4",
-     "MRV2:MRV2-Gas-5",
-     "MRV2:MRV2-Gas-5A",
-     "MRV2:MRV2-Gas-5B",
-     "MRV2:MRV2-Gas-6",
-     "MRV2:MRV2-Gas-7",
-     "MRV2:MRV2-Vak-1",
-     "MRV2:MRV2-Vak-2",
-     "MRV2:MRV2-Vak-3",
-     "MRV2:MRV2-Vak-4",
-     "MRV2:MRV2-Vak-5",
-     "MRV2:MRV2-Vak-6",
-     "MRV2:MRV2-Vak-7",
-     "MRV2:MRV2-Rack-Vak",
-     "MRV2:MRV2-MD1-1 MRV2-MD1-2",
-     "MRV2:MRV2-MD4-1"
-    ],
-    "text": "rs-components Bulgin PX0686 IEC-Steckverbinder Bulgin PX0686 IEC-Steckverbinder Nedis CSGP Koaxialkabel, konfektioniert Stecker, 50 Ω Buchse, 1 m, Gerade / SMA, E3600803"
    },
    {
     "no": "PR642230",

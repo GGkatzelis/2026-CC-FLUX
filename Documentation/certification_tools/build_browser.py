@@ -21,6 +21,9 @@ sys.stdout.reconfigure(encoding="utf-8")
 HERE = os.path.dirname(os.path.abspath(__file__))
 CFG = json.load(open(os.path.join(HERE, "config.json"), encoding="utf-8"))
 BASE = CFG["onedrive_base"]
+_crp = os.path.join(HERE, "corrections.json")
+CORR = json.load(open(_crp, encoding="utf-8")) if os.path.exists(_crp) else {}
+DS_OVERRIDE = {k: v for k, v in CORR.get("datasheet_override", {}).items() if not k.startswith("_")}
 OUT_HTML = os.path.abspath(os.path.join(HERE, "..", "CC-FLUX_Certification_Browser.html"))
 OUT_JSON = os.path.join(HERE, "browser_data.json")
 OUT_LINKS = os.path.join(HERE, "link_report.txt")
@@ -366,6 +369,10 @@ for cfg in INSTR:
         d["components"]=parse_components_koh(pool); d["partlist_ver"]="KOH-003 (PDF)"
     elif cfg.get("partlist"):
         comps,ver=parse_components(cfg,pool,orders_idx); d["components"]=comps; d["partlist_ver"]=ver
+    for c in d["components"]:                 # QA-corrections: force the correct datasheet
+        if c["id"] in DS_OVERRIDE:
+            c["ds_files"]=[fentry(ap(DS_OVERRIDE[c["id"]]), "datasheet")]
+            c["ds_status"]="ok" if c["ds_files"][0]["ok"] else "missing"
     excl = {os.path.basename(ap(cfg[k])) for k in ("partlist","cablelist") if cfg.get(k)}
     excl |= {os.path.basename(ap(x)) for x in cfg.get("extra_drawings", [])}
     for label, key in (("Released","deviations_released"), ("Not released","deviations_unreleased")):

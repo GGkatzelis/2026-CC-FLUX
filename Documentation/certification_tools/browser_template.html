@@ -113,7 +113,9 @@ function paintLauncher(){document.getElementById('ls').innerHTML='launcher: <b s
 function openFile(relp){
   if(LIVE){ fetch('http://127.0.0.1:'+LPORT+'/open?rel='+encodeURIComponent(relp)).catch(()=>{}); return; }
   const abs=(effectiveBase()+'\\'+relp.replace(/\//g,'\\'));
-  window.open('file:///'+abs.replace(/\\/g,'/'),'_blank');
+  // encodeURI keeps '/' and ':' but escapes spaces, #, &, umlauts etc. so paths
+  // with special characters (e.g. datasheet folders with spaces) open correctly.
+  window.open(encodeURI('file:///'+abs.replace(/\\/g,'/')),'_blank');
 }
 window.openFile=openFile;
 function esc(s){return (s||'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));}
