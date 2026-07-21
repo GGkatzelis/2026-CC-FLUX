@@ -988,12 +988,6 @@
     "ok": true
    },
    {
-    "type": "order copy",
-    "label": "42395123_Bestellkopie_2.pdf",
-    "rel": "Offers_Orders/00_general/Spannungsstecker/42395123_Bestellkopie_2.pdf",
-    "ok": true
-   },
-   {
     "type": "delivery note",
     "label": "42395123_Lieferschein.pdf",
     "rel": "Offers_Orders/00_general/Spannungsstecker/42395123_Lieferschein.pdf",
@@ -1133,12 +1127,6 @@
     "type": "delivery note",
     "label": "PR1064308_6000081476_Lieferschein.pdf",
     "rel": "Offers_Orders/00_general/Kleinteile_Stecker_etc/PR1064308_6000081476_Lieferschein.pdf",
-    "ok": true
-   },
-   {
-    "type": "delivery note",
-    "label": "PR1064308_6000081476_Lieferschein_2.pdf",
-    "rel": "Offers_Orders/00_general/Kleinteile_Stecker_etc/PR1064308_6000081476_Lieferschein_2.pdf",
     "ok": true
    }
   ],
@@ -1302,12 +1290,6 @@
     "type": "order copy",
     "label": "42363395_Bestellkopie.pdf",
     "rel": "Offers_Orders/00_general/MERZ Hauptschalter/42363395_Bestellkopie.pdf",
-    "ok": true
-   },
-   {
-    "type": "order copy",
-    "label": "42363395_Bestellkopie_2.pdf",
-    "rel": "Offers_Orders/00_general/MERZ Hauptschalter/42363395_Bestellkopie_2.pdf",
     "ok": true
    },
    {
@@ -2457,12 +2439,6 @@
     "label": "PR916014_6100047894 (RS) 2.pdf",
     "rel": "Offers_Orders/01_MIRO/2025/PR916014_6100047894 (RS) 2.pdf",
     "ok": true
-   },
-   {
-    "type": "content",
-    "label": "PR916014_6100047894 (RS).pdf",
-    "rel": "Offers_Orders/01_MIRO/2025/PR916014_6100047894 (RS).pdf",
-    "ok": true
    }
   ],
   "comp_ids": [],
@@ -2491,12 +2467,6 @@
     "type": "order copy",
     "label": "42368923_Bestellkopie.pdf",
     "rel": "Offers_Orders/02_1_GC-Sampler/42368923_Bestellkopie.pdf",
-    "ok": true
-   },
-   {
-    "type": "order copy",
-    "label": "42368923_Bestellkopie2.pdf",
-    "rel": "Offers_Orders/02_1_GC-Sampler/42368923_Bestellkopie2.pdf",
     "ok": true
    },
    {
@@ -2825,12 +2795,6 @@
     "type": "order copy",
     "label": "42397201_Bestellkopie.pdf",
     "rel": "Offers_Orders/02_1_GC-Sampler/USB extension/42397201_Bestellkopie.pdf",
-    "ok": true
-   },
-   {
-    "type": "order copy",
-    "label": "42397201_Bestellkopie_2.pdf",
-    "rel": "Offers_Orders/02_1_GC-Sampler/USB extension/42397201_Bestellkopie_2.pdf",
     "ok": true
    },
    {
@@ -3200,12 +3164,6 @@
     "type": "order copy",
     "label": "42385970_Bestellkopie.pdf",
     "rel": "Offers_Orders/02_MR_VOCUS_1/winkler Heizung/42385970_Bestellkopie.pdf",
-    "ok": true
-   },
-   {
-    "type": "order copy",
-    "label": "42385970_Bestellkopie_2.pdf",
-    "rel": "Offers_Orders/02_MR_VOCUS_1/winkler Heizung/42385970_Bestellkopie_2.pdf",
     "ok": true
    },
    {
@@ -4341,12 +4299,6 @@
     "label": "PR1073213_6100061533_Lieferschein_FILS_Schalter.pdf",
     "rel": "Offers_Orders/02_MR_VOCUS_2/MRV2-3-Einschub/Siemens FILS/PR1073213_6100061533_Lieferschein_FILS_Schalter.pdf",
     "ok": true
-   },
-   {
-    "type": "delivery note",
-    "label": "PR1073213_6100061533_Lieferschein_FILS_Schalter_2.pdf",
-    "rel": "Offers_Orders/02_MR_VOCUS_2/MRV2-3-Einschub/Siemens FILS/PR1073213_6100061533_Lieferschein_FILS_Schalter_2.pdf",
-    "ok": true
    }
   ],
   "comp_ids": [],
@@ -4493,12 +4445,6 @@
     "type": "order copy",
     "label": "42355544_Bestellkopie.pdf",
     "rel": "Offers_Orders/02_MR_VOCUS_2/VACUUBRAND MD4CNT/42355544_Bestellkopie.pdf",
-    "ok": true
-   },
-   {
-    "type": "order copy",
-    "label": "42355544_Bestellkopie_2.pdf",
-    "rel": "Offers_Orders/02_MR_VOCUS_2/VACUUBRAND MD4CNT/42355544_Bestellkopie_2.pdf",
     "ok": true
    },
    {
@@ -6092,12 +6038,6 @@
     "ok": true
    },
    {
-    "type": "offer",
-    "label": "42358403_Angebot_2.pdf",
-    "rel": "Offers_Orders/USV/42358403_Angebot_2.pdf",
-    "ok": true
-   },
-   {
     "type": "order copy",
     "label": "42358403_Bestellkopie.pdf",
     "rel": "Offers_Orders/USV/42358403_Bestellkopie.pdf",
@@ -6250,6 +6190,12 @@
     "type": "content",
     "label": "20983_118203_Klemmschelle.pdf",
     "rel": "Offers_Orders/Zeppelin shipments/2026/20983_118203_Klemmschelle.pdf",
+    "ok": true
+   },
+   {
+    "type": "content",
+    "label": "20983_118291_Seitenwand.pdf",
+    "rel": "Offers_Orders/Zeppelin shipments/2026/20983_118291_Seitenwand.pdf",
     "ok": true
    },
    {
@@ -6624,12 +6570,7 @@
   "linked": [
    "koH:KOH-8",
    "koH:KOH-4",
-   "koH:KOH-8",
-   "koH:KOH-8 · Photonendetektor",
-   "koH:KOH-8 · RH-Sensor",
-   "koH:KOH-8 · Drucksensor Flussrohr",
-   "koH:KOH-8 · Drucksensor Messzelle",
-   "koH:KOH-8 · Leistungsmesskopf"
+   "koH:KOH-8"
   ]
  },
  {
@@ -6735,9 +6676,7 @@
   ],
   "text": "KOH-100_Leybold_Pumpe KOH-100 Leybold Pumpe 42359935 KOH-100_Leybold_Pumpe_Lieferschein_42359935.pdf",
   "linked": [
-   "koH:KOH-100",
-   "koH:KOH-100 · Rack-Ventilatoren",
-   "koH:KOH-Rack (Rückseite) · KOH-100 Pumpensteuerung"
+   "koH:KOH-100"
   ]
  },
  {
@@ -6764,9 +6703,7 @@
   ],
   "text": "KOH-100_Leybold_Pumpe KOH-100 Materialise NV 3D Druck Pumpenabdeckung CoC KOH-100_Materialise_NV_3D_Druck_Pumpenabdeckung_CoC.pdf",
   "linked": [
-   "koH:KOH-100",
-   "koH:KOH-100 · Rack-Ventilatoren",
-   "koH:KOH-Rack (Rückseite) · KOH-100 Pumpensteuerung"
+   "koH:KOH-100"
   ]
  },
  {
@@ -6876,8 +6813,7 @@
   "text": "KOH-3_FZJ_Farbstoffpumpsystem KOH-3 Axflow Farbstoffpumpe 42358564 KOH-3_Axflow_Farbstoffpumpe_Lieferschein_42358564.pdf",
   "linked": [
    "koH:KOH-3",
-   "koH:KOH-3",
-   "koH:KOH-3 · Drucksensor Farbstoff"
+   "koH:KOH-3"
   ]
  },
  {
@@ -6897,16 +6833,25 @@
     "label": "KOH-3_Setra_Drucksensor_Farbstoff_Lieferschein_42358562.pdf",
     "rel": "Instruments/07_koh/Lieferscheine/KOH-3_FZJ_Farbstoffpumpsystem/KOH-3_Setra_Drucksensor_Farbstoff_Lieferschein_42358562.pdf",
     "ok": true
+   },
+   {
+    "type": "delivery note",
+    "label": "KOH-8_Setra_Drucksensor_Flussrohr_Messzelle_Lieferschein_42358562.pdf",
+    "rel": "Instruments/07_koh/Lieferscheine/KOH-8_FZJ_Laserplatte/KOH-8_Setra_Drucksensor_Flussrohr_Messzelle_Lieferschein_42358562.pdf",
+    "ok": true
    }
   ],
   "comp_ids": [
-   "KOH-3"
+   "KOH-3",
+   "KOH-8"
   ],
-  "text": "KOH-3_FZJ_Farbstoffpumpsystem KOH-3 Setra Drucksensor Farbstoff 42358562 KOH-3_Setra_Drucksensor_Farbstoff_Lieferschein_42358562.pdf",
+  "text": "KOH-3_FZJ_Farbstoffpumpsystem KOH-3 Setra Drucksensor Farbstoff 42358562 KOH-3_Setra_Drucksensor_Farbstoff_Lieferschein_42358562.pdf KOH-8_Setra_Drucksensor_Flussrohr_Messzelle_Lieferschein_42358562.pdf",
   "linked": [
    "koH:KOH-3",
+   "koH:KOH-8",
    "koH:KOH-3",
    "koH:KOH-3 · Drucksensor Farbstoff",
+   "koH:KOH-8",
    "koH:KOH-8 · Drucksensor Flussrohr",
    "koH:KOH-8 · Drucksensor Messzelle"
   ]
@@ -6937,7 +6882,6 @@
   "linked": [
    "koH:KOH-3",
    "koH:KOH-3",
-   "koH:KOH-3 · Drucksensor Farbstoff",
    "koH:KOH-Rack (Rückseite) · Swagelok- Schottverschraubung"
   ]
  },
@@ -6967,7 +6911,6 @@
   "linked": [
    "koH:KOH-3",
    "koH:KOH-3",
-   "koH:KOH-3 · Drucksensor Farbstoff",
    "koH:KOH-Rack (Rückseite) · Swagelok- Schottverschraubung"
   ]
  },
@@ -7006,13 +6949,7 @@
    "koH:KOH-8",
    "koH:KOH-4",
    "koH:KOH-4 · Spiegelmotor",
-   "koH:KOH-4 · Temperaturregler",
-   "koH:KOH-8",
-   "koH:KOH-8 · Photonendetektor",
-   "koH:KOH-8 · RH-Sensor",
-   "koH:KOH-8 · Drucksensor Flussrohr",
-   "koH:KOH-8 · Drucksensor Messzelle",
-   "koH:KOH-8 · Leistungsmesskopf"
+   "koH:KOH-8"
   ]
  },
  {
@@ -7040,9 +6977,7 @@
   "text": "KOH-4_FZJ_Elektronik KOH-4 OceanOptics Monochromator 42355121 KOH-4_OceanOptics_Monochromator_Lieferschein_42355121.pdf",
   "linked": [
    "koH:KOH-4",
-   "koH:KOH-4",
-   "koH:KOH-4 · Spiegelmotor",
-   "koH:KOH-4 · Temperaturregler"
+   "koH:KOH-4"
   ]
  },
  {
@@ -7071,7 +7006,6 @@
   "linked": [
    "koH:KOH-4",
    "koH:KOH-4",
-   "koH:KOH-4 · Spiegelmotor",
    "koH:KOH-4 · Temperaturregler"
   ]
  },
@@ -7183,11 +7117,6 @@
   "linked": [
    "koH:KOH-8",
    "koH:KOH-8",
-   "koH:KOH-8 · Photonendetektor",
-   "koH:KOH-8 · RH-Sensor",
-   "koH:KOH-8 · Drucksensor Flussrohr",
-   "koH:KOH-8 · Drucksensor Messzelle",
-   "koH:KOH-8 · Leistungsmesskopf",
    "koH:KOH-Rack (Rückseite) · Edelstahlwellschlauch"
   ]
  },
@@ -7216,12 +7145,7 @@
   "text": "KOH-8_FZJ_Laserplatte KOH-8 BEST SchlauchBlower KOH-8_BEST_SchlauchBlower_Lieferschein.pdf",
   "linked": [
    "koH:KOH-8",
-   "koH:KOH-8",
-   "koH:KOH-8 · Photonendetektor",
-   "koH:KOH-8 · RH-Sensor",
-   "koH:KOH-8 · Drucksensor Flussrohr",
-   "koH:KOH-8 · Drucksensor Messzelle",
-   "koH:KOH-8 · Leistungsmesskopf"
+   "koH:KOH-8"
   ]
  },
  {
@@ -7250,11 +7174,7 @@
   "linked": [
    "koH:KOH-8",
    "koH:KOH-8",
-   "koH:KOH-8 · Photonendetektor",
-   "koH:KOH-8 · RH-Sensor",
-   "koH:KOH-8 · Drucksensor Flussrohr",
-   "koH:KOH-8 · Drucksensor Messzelle",
-   "koH:KOH-8 · Leistungsmesskopf"
+   "koH:KOH-8 · Photonendetektor"
   ]
  },
  {
@@ -7283,11 +7203,7 @@
   "linked": [
    "koH:KOH-8",
    "koH:KOH-8",
-   "koH:KOH-8 · Photonendetektor",
-   "koH:KOH-8 · RH-Sensor",
-   "koH:KOH-8 · Drucksensor Flussrohr",
-   "koH:KOH-8 · Drucksensor Messzelle",
-   "koH:KOH-8 · Leistungsmesskopf"
+   "koH:KOH-8 · Photonendetektor"
   ]
  },
  {
@@ -7316,10 +7232,6 @@
   "linked": [
    "koH:KOH-8",
    "koH:KOH-8",
-   "koH:KOH-8 · Photonendetektor",
-   "koH:KOH-8 · RH-Sensor",
-   "koH:KOH-8 · Drucksensor Flussrohr",
-   "koH:KOH-8 · Drucksensor Messzelle",
    "koH:KOH-8 · Leistungsmesskopf"
   ]
  },
@@ -7349,10 +7261,6 @@
   "linked": [
    "koH:KOH-8",
    "koH:KOH-8",
-   "koH:KOH-8 · Photonendetektor",
-   "koH:KOH-8 · RH-Sensor",
-   "koH:KOH-8 · Drucksensor Flussrohr",
-   "koH:KOH-8 · Drucksensor Messzelle",
    "koH:KOH-8 · Leistungsmesskopf"
   ]
  },
@@ -7383,12 +7291,7 @@
    "koH:KOH-2",
    "koH:KOH-5",
    "koH:KOH-8",
-   "koH:KOH-8",
-   "koH:KOH-8 · Photonendetektor",
-   "koH:KOH-8 · RH-Sensor",
-   "koH:KOH-8 · Drucksensor Flussrohr",
-   "koH:KOH-8 · Drucksensor Messzelle",
-   "koH:KOH-8 · Leistungsmesskopf"
+   "koH:KOH-8"
   ]
  },
  {
@@ -7417,11 +7320,7 @@
   "linked": [
    "koH:KOH-8",
    "koH:KOH-8",
-   "koH:KOH-8 · Photonendetektor",
-   "koH:KOH-8 · RH-Sensor",
-   "koH:KOH-8 · Drucksensor Flussrohr",
-   "koH:KOH-8 · Drucksensor Messzelle",
-   "koH:KOH-8 · Leistungsmesskopf"
+   "koH:KOH-8 · RH-Sensor"
   ]
  },
  {

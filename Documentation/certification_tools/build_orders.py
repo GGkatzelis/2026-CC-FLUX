@@ -34,17 +34,30 @@ def file_hash(absp):
     except OSError: return None
     _HASH[k] = h.hexdigest(); return _HASH[k]
 
+# a trailing "_2" / " (2)" / "kopie2" marks a second copy of the same document,
+# but a filename simply ending in digits (…_SP4000224) must not be touched.
+_COPY_SUFFIX = re.compile(r"(?:[_\-\s]+\(?\d{1,2}\)?|(?<=[A-Za-z])\d)$")
+def norm_name(path):
+    stem, ext = os.path.splitext(os.path.basename(path).lower())
+    return _COPY_SUFFIX.sub("", stem) + ext
+
+def tag_key(path):
+    """Component IDs carried by the filename. The SAME delivery note is often
+    filed once per component (KOH-3_… and KOH-8_… of one Setra shipment); those
+    copies must both survive so each component can show its own."""
+    return frozenset(comp_ids(os.path.basename(path)))
+
 def dedup_paths(paths):
     """Drop duplicate copies of a document within ONE order, keeping the first
-    (sorted) copy. A duplicate = byte-identical content, OR the same filename
-    (a re-saved copy under another folder that differs only by PDF metadata)."""
+    (sorted) copy. A duplicate = same content, or same (copy-suffix-normalised)
+    filename - but only when both copies carry the SAME component tag."""
     out, seen_hash, seen_name = [], set(), set()
     for p in paths:
-        hh = file_hash(p)
-        bn = os.path.basename(p).lower()
-        if (hh is not None and hh in seen_hash) or bn in seen_name: continue
-        if hh is not None: seen_hash.add(hh)
-        seen_name.add(bn)
+        hh, tag = file_hash(p), tag_key(p)
+        hk, nk = (hh, tag), (norm_name(p), tag)
+        if (hh is not None and hk in seen_hash) or nk in seen_name: continue
+        if hh is not None: seen_hash.add(hk)
+        seen_name.add(nk)
         out.append(p)
     return out
 
@@ -308,6 +321,16 @@ def scan_orders(xlsx_idx, xlsx_rows):
     return orders
 
 # ---- link ----
+def files_for(o, cid_set):
+    """One order often covers parts for several components (a Setra shipment for
+    KOH-3 and KOH-8, a Newport order for KOH-4 and KOH-8). Show a component only
+    the files that name IT; files carrying no component ID (a shared Bestellkopie
+    / Lieferschein) are always kept."""
+    tagged = [(p, comp_ids(p["label"])) for p in o["pdfs"]]
+    if not any(ids for _, ids in tagged): return o["pdfs"]
+    out = [p for p, ids in tagged if not ids or (ids & cid_set)]
+    return out or o["pdfs"]
+
 def link(components_by_rack, orders):
     # component token sets
     for rk, comps in components_by_rack.items():
@@ -322,6 +345,9 @@ def link(components_by_rack, orders):
             # distinctive PNs to seek verbatim inside order text/filenames (incl.
             # split part-number prefixes + datasheet numbers)
             c["_sub"] = seek_tokens(c["type"], c.get("manufacturer", ""), c["ref"], *ds)
+            # "KOH-8 · RH-Sensor" is a NAMED sub-part of an assembly: a bare
+            # group-ID hit (any KOH-8 note) is not evidence for it.
+            c["_subpart"] = "·" in c["id"]
             c["orders"] = []
     for o in orders:
         o["linked"] = []
@@ -333,13 +359,12 @@ def link(components_by_rack, orders):
             for c in comps:
                 score = 0; why = ""
                 if o["comp_ids"] and (set(o["comp_ids"]) & c["_id"]):
-                    score = 3; why = "id"
-                    # a delivery note whose filename ALSO names this component's
-                    # product/part is THE specific one -> rank above sibling
-                    # group-id hits so it survives the per-component cap.
-                    if (o["_pn"] & c["_pn"]) or (o["_nm"] & c["_nmfull"]) \
-                       or (c["_sub"] and any(t in o["_hay"] for t in c["_sub"])):
-                        score = 4
+                    # does the order ALSO name this component's product/part?
+                    specific = bool((o["_pn"] & c["_pn"]) or (o["_nm"] & c["_nmfull"])
+                                    or (c["_sub"] and any(t in o["_hay"] for t in c["_sub"])))
+                    # named sub-part: the group ID alone is not enough evidence
+                    if c["_subpart"] and not specific: continue
+                    score = 4 if specific else 3; why = "id"
                 elif o["_pn"] & c["_pn"]:
                     score = 2; why = "part-no"
                 elif c["_sub"] and any(t in o["_hay"] for t in c["_sub"]):
@@ -350,7 +375,7 @@ def link(components_by_rack, orders):
                 if score:
                     entry = {"no": o["no"], "why": why, "delivered": o["delivered"],
                              "manufacturer": o["manufacturer"], "description": o["description"],
-                             "pdfs": o["pdfs"], "folder": o["folder"]}
+                             "pdfs": files_for(o, c["_id"]), "folder": o["folder"]}
                     # keep best few per component
                     c["orders"].append((score, entry))
                     o["linked"].append(f"{rk}:{c['id']}")
@@ -364,7 +389,7 @@ def link(components_by_rack, orders):
                 o = order_by_no[man]
                 seen[man] = {"no": o["no"], "why": "manual", "delivered": o["delivered"],
                              "manufacturer": o["manufacturer"], "description": o["description"],
-                             "pdfs": o["pdfs"], "folder": o["folder"]}
+                             "pdfs": files_for(o, c["_id"]), "folder": o["folder"]}
             for score, e in sorted(c["orders"], key=lambda x: -x[0]):
                 if e["no"] not in seen: seen[e["no"]] = e
             drop = set(SUPPRESS.get(c["id"], []))               # QA-corrections: wrong orders
@@ -382,12 +407,12 @@ def dedup_across_orders(orders):
     for o in sorted(orders, key=pri):
         o["_had"] = len(o["pdfs"]); keep = []
         for p in o["pdfs"]:
-            absp = ap(p["rel"]); hh = file_hash(absp)
+            absp = ap(p["rel"]); hh = file_hash(absp); tag = tag_key(absp)
             try: sz = os.path.getsize(absp)
             except OSError: sz = -1
-            ns = (os.path.basename(p["rel"]).lower(), sz)
-            if (hh and hh in claimed_h) or ns in claimed_ns: continue
-            if hh: claimed_h.add(hh)
+            hk = (hh, tag); ns = (os.path.basename(p["rel"]).lower(), sz, tag)
+            if (hh and hk in claimed_h) or ns in claimed_ns: continue
+            if hh: claimed_h.add(hk)
             claimed_ns.add(ns); keep.append(p)
         o["pdfs"] = keep
     kept = [o for o in orders if not (o.get("_had") and not o["pdfs"])]

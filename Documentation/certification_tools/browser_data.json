@@ -238,6 +238,7 @@
     ],
     "ref": "\"MIRO User Manual V1.2.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -256,6 +257,7 @@
     ],
     "ref": "\"tcube edge manual rev m2 .pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "WELOTEC PC-system",
@@ -291,6 +293,7 @@
     ],
     "ref": "\"Datenblatt_N_920_G_D218.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -309,6 +312,7 @@
     ],
     "ref": "\"Pressure_Gauge_Controller_Manual.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -333,6 +337,7 @@
     ],
     "ref": "\"SP_Bedienungsanleitung.pdf\" \"SP2000 SPEC_A9 210520.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "42355619",
@@ -414,6 +419,7 @@
     ],
     "ref": "\"40020 Rev C G2311-f Manual.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "42366053",
@@ -493,6 +499,7 @@
      "delivered": "",
      "desc": "MD4NT pump for Picarro 2340 Institute"
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "42358987",
@@ -568,6 +575,7 @@
     ],
     "ref": "\"tsw030-datasheet-2024-v15.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -586,6 +594,7 @@
     ],
     "ref": "\"NPORT_5410_eng_tds.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR703654_6100032312",
@@ -637,6 +646,7 @@
     ],
     "ref": "\"6_3_multipacPRO_d_.pdf & 60860-011.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -655,6 +665,7 @@
     ],
     "ref": "\"stasei3n.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -673,6 +684,7 @@
     ],
     "ref": "\"stas3n.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -691,6 +703,7 @@
     ],
     "ref": "\"stak3n.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -709,6 +722,7 @@
     ],
     "ref": "\"stakei3n.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1074096_6000082778",
@@ -737,6 +751,7 @@
     ],
     "ref": "\"2drl_e.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR738240_6100034602",
@@ -792,6 +807,7 @@
      "delivered": "2024-09-10",
      "desc": "rs-online RS PRO Druckschalter Grün beleuchtet Rastend Tafelmontage, Wechselschalter, 1-polig 250V ac / 5 A @ 250 V ac R"
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "PR696540_6100031859",
@@ -820,6 +836,7 @@
     "ds_files": [],
     "ref": "\"EDK Sucherungshalter FH-02.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR697093_6100031858",
@@ -855,6 +872,7 @@
     ],
     "ref": "\"952200.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR647743_6100028611",
@@ -890,6 +908,7 @@
     ],
     "ref": "\"5SV13167LK06_datasheet_de.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR647743_6100028611",
@@ -950,6 +969,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1140621",
@@ -978,6 +998,7 @@
     ],
     "ref": "\"product_36232.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -1000,6 +1021,7 @@
      "delivered": "2024-10-17",
      "desc": "reichelt Einbau-Kabel HDMI A Stecker > HDMI A Buchse, 4K, 2 m (85464) Kabel DVI 24+1 Stecker / Buchse, Dual Link,2,0 m ("
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "42383910",
@@ -1058,12 +1080,6 @@
         "type": "order copy",
         "label": "42395123_Bestellkopie.pdf",
         "rel": "Offers_Orders/00_general/Kleinteile_Stecker_etc/42395123_Bestellkopie.pdf",
-        "ok": true
-       },
-       {
-        "type": "order copy",
-        "label": "42395123_Bestellkopie_2.pdf",
-        "rel": "Offers_Orders/00_general/Spannungsstecker/42395123_Bestellkopie_2.pdf",
         "ok": true
        },
        {
@@ -1131,6 +1147,7 @@
     ],
     "ref": "\"datenblatt-1656561.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR697673_6100031893",
@@ -1170,6 +1187,7 @@
      "delivered": "2024-10-15",
      "desc": "Arndt Automatic GmbH Lochhamer Schlag 10 82166 Gräfelfi Merz MZ23019 A 151/1002.1504-U230/N-S HAUPTSCHALTER E3600803"
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "42363395",
@@ -1188,12 +1206,6 @@
         "type": "order copy",
         "label": "42363395_Bestellkopie.pdf",
         "rel": "Offers_Orders/00_general/MERZ Hauptschalter/42363395_Bestellkopie.pdf",
-        "ok": true
-       },
-       {
-        "type": "order copy",
-        "label": "42363395_Bestellkopie_2.pdf",
-        "rel": "Offers_Orders/00_general/MERZ Hauptschalter/42363395_Bestellkopie_2.pdf",
         "ok": true
        },
        {
@@ -1222,6 +1234,7 @@
     "ds_files": [],
     "ref": "\"LED-swzu08728cra.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "WELOTEC PC-system",
@@ -1257,6 +1270,7 @@
     ],
     "ref": "\"45740_QVT-CLICK 50-4.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "42372615",
@@ -1314,6 +1328,7 @@
      "delivered": "2026-03-16",
      "desc": "conrad & Reichelt TSW 304 Weidmüller 24V 5A 120W : 1469480000 HDR-15-5 5V E3600803"
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "PR769131_6100036715",
@@ -1349,6 +1364,7 @@
     ],
     "ref": "\"A700000009104703.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -1367,6 +1383,7 @@
     ],
     "ref": "\"CNMB-DATASHEET-TRANSLATED-TO-GERMAN.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -1385,6 +1402,7 @@
     ],
     "ref": "\"A000005-datasheet.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -1403,6 +1421,7 @@
     ],
     "ref": "\"ARDUINO_ASX00006_ENG_TDS.pdf",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "6100052440",
@@ -1444,6 +1463,7 @@
     ],
     "ref": "\"SS-400-61-SwagelokCompany-2DSalesDrawing-11-28-2024.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -1462,6 +1482,7 @@
     ],
     "ref": "\"SS-6M0-61-SwagelokCompany-2DSalesDrawing-02-05-2020.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -1473,6 +1494,7 @@
     "ds_files": [],
     "ref": "\"0-Luft-Kartuschen\\\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -1484,6 +1506,7 @@
     "ds_files": [],
     "ref": "\"M60_eng_tds.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "42366053",
@@ -1563,6 +1586,7 @@
      "delivered": "2024-08-01",
      "desc": "computacenter APC Easy UPS On-Line SRV, Rackmount, 2000 VA, 230 V, mit Schienen-Kit Artikelnummer: SRV2KRIRK APC Network"
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "42358403",
@@ -1581,12 +1605,6 @@
         "type": "offer",
         "label": "42358403_Angebot_1.pdf",
         "rel": "Offers_Orders/USV/42358403_Angebot_1.pdf",
-        "ok": true
-       },
-       {
-        "type": "offer",
-        "label": "42358403_Angebot_2.pdf",
-        "rel": "Offers_Orders/USV/42358403_Angebot_2.pdf",
         "ok": true
        },
        {
@@ -1657,6 +1675,7 @@
      "delivered": "2025-12-12",
      "desc": "günstiger Anbier durch M-E Accessory, Network Management Cards, USB to Dry Contact Accessory, for Network Management Car"
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "42387859",
@@ -1701,6 +1720,7 @@
      "delivered": "2026-02-12",
      "desc": "WAGO 859-739 Optokopplermodul Eingangsnennspannung DC 12 V Ausgangsspannungsbereich DC 3 30 V Grenzdauerstrom 5 A 2-Leit"
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "42395834",
@@ -1745,6 +1765,7 @@
      "delivered": "2026-02-12",
      "desc": "WAGO 859-739 Optokopplermodul Eingangsnennspannung DC 12 V Ausgangsspannungsbereich DC 3 30 V Grenzdauerstrom 5 A 2-Leit"
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "42395834",
@@ -1792,6 +1813,7 @@
     ],
     "ref": "\"24013050.pdf 3119019.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -1803,6 +1825,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -1814,6 +1837,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -1825,6 +1849,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1041031_6100058244",
@@ -1885,6 +1910,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR697093_6100031858",
@@ -1926,6 +1952,7 @@
     ],
     "ref": "\"SUNON\\0900766b815ddb15.pdf\" \"EBM-Papst\\AC-Axialventilator-4650N-GER.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "6100072119",
@@ -1960,6 +1987,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR697093_6100031858",
@@ -2001,6 +2029,7 @@
     ],
     "ref": "\"SUNON\\0900766b815ddb15.pdf\" \"EBM-Papst\\AC-Axialventilator-4650N-GER.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "6100072119",
@@ -2035,6 +2064,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -2046,6 +2076,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": []
    }
   ],
@@ -2278,12 +2309,6 @@
       "ok": true
      },
      {
-      "type": "order copy",
-      "label": "42395123_Bestellkopie_2.pdf",
-      "rel": "Offers_Orders/00_general/Spannungsstecker/42395123_Bestellkopie_2.pdf",
-      "ok": true
-     },
-     {
       "type": "delivery note",
       "label": "42395123_Lieferschein.pdf",
       "rel": "Offers_Orders/00_general/Spannungsstecker/42395123_Lieferschein.pdf",
@@ -2369,12 +2394,6 @@
       "label": "PR1064308_6000081476_Lieferschein.pdf",
       "rel": "Offers_Orders/00_general/Kleinteile_Stecker_etc/PR1064308_6000081476_Lieferschein.pdf",
       "ok": true
-     },
-     {
-      "type": "delivery note",
-      "label": "PR1064308_6000081476_Lieferschein_2.pdf",
-      "rel": "Offers_Orders/00_general/Kleinteile_Stecker_etc/PR1064308_6000081476_Lieferschein_2.pdf",
-      "ok": true
      }
     ],
     "comp_ids": [],
@@ -2432,12 +2451,6 @@
       "type": "order copy",
       "label": "42363395_Bestellkopie.pdf",
       "rel": "Offers_Orders/00_general/MERZ Hauptschalter/42363395_Bestellkopie.pdf",
-      "ok": true
-     },
-     {
-      "type": "order copy",
-      "label": "42363395_Bestellkopie_2.pdf",
-      "rel": "Offers_Orders/00_general/MERZ Hauptschalter/42363395_Bestellkopie_2.pdf",
       "ok": true
      },
      {
@@ -3317,12 +3330,6 @@
       "label": "PR916014_6100047894 (RS) 2.pdf",
       "rel": "Offers_Orders/01_MIRO/2025/PR916014_6100047894 (RS) 2.pdf",
       "ok": true
-     },
-     {
-      "type": "content",
-      "label": "PR916014_6100047894 (RS).pdf",
-      "rel": "Offers_Orders/01_MIRO/2025/PR916014_6100047894 (RS).pdf",
-      "ok": true
      }
     ],
     "comp_ids": [],
@@ -3443,12 +3450,6 @@
       "type": "offer",
       "label": "42358403_Angebot_1.pdf",
       "rel": "Offers_Orders/USV/42358403_Angebot_1.pdf",
-      "ok": true
-     },
-     {
-      "type": "offer",
-      "label": "42358403_Angebot_2.pdf",
-      "rel": "Offers_Orders/USV/42358403_Angebot_2.pdf",
       "ok": true
      },
      {
@@ -3723,6 +3724,7 @@
     "ds_files": [],
     "ref": "Nur Bild vorhanden",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1120858",
@@ -3753,6 +3755,7 @@
     "ds_files": [],
     "ref": "Nur Bild vorhanden",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "Lueftungsgitter MRV1_2",
@@ -3781,6 +3784,7 @@
     "ds_files": [],
     "ref": "Nur Bild vorhanden",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -3792,6 +3796,7 @@
     "ds_files": [],
     "ref": "Nur Bild vorhanden",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -3803,6 +3808,7 @@
     "ds_files": [],
     "ref": "Nur Bild vorhanden",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -3814,6 +3820,7 @@
     "ds_files": [],
     "ref": "Nur Bild vorhanden",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -3825,6 +3832,7 @@
     "ds_files": [],
     "ref": "Nur Bild vorhanden",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -3843,6 +3851,7 @@
     ],
     "ref": "\"400.22.1400 ADQ14AC.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -3854,6 +3863,7 @@
     "ds_files": [],
     "ref": "Nur Bild vorhanden",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -3865,6 +3875,7 @@
     "ds_files": [],
     "ref": "Nur Bild vorhanden",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -3876,6 +3887,7 @@
     "ds_files": [],
     "ref": "keins vorhanden",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -3887,6 +3899,7 @@
     "ds_files": [],
     "ref": "keins vorhanden",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -3898,6 +3911,7 @@
     "ds_files": [],
     "ref": "\"4901.19.A_divider.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -3909,6 +3923,7 @@
     "ds_files": [],
     "ref": "keins vorhanden",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -3920,6 +3935,7 @@
     "ds_files": [],
     "ref": "keins vorhanden",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -3938,6 +3954,7 @@
     ],
     "ref": "\"HEINZIGER_LNCE_1500- 2 neg.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -3949,6 +3966,7 @@
     "ds_files": [],
     "ref": "keins vorhanden",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "6100052440",
@@ -3990,6 +4008,7 @@
     ],
     "ref": "\"cp30233m3.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1111958_6100065521",
@@ -4050,6 +4069,7 @@
     ],
     "ref": "\"F-201dv-AAD-11-K.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -4061,6 +4081,7 @@
     "ds_files": [],
     "ref": "keins vorhanden -> Bild mit Gewicht",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -4079,6 +4100,7 @@
     ],
     "ref": "\"pbr_360.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -4090,6 +4112,7 @@
     "ds_files": [],
     "ref": "Nur Bild vorhanden",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -4101,6 +4124,7 @@
     "ds_files": [],
     "ref": "\"TPR 280_TPR281_datasheet.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -4112,6 +4136,7 @@
     "ds_files": [],
     "ref": "\"TPR 280_TPR281_datasheet.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -4123,6 +4148,7 @@
     "ds_files": [],
     "ref": "\"TPR 280_TPR281_datasheet.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -4134,6 +4160,7 @@
     "ds_files": [],
     "ref": "Nur Bild vorhanden",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -4152,6 +4179,7 @@
     ],
     "ref": "\"F-201dv-AAD-11-K.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -4170,6 +4198,7 @@
     ],
     "ref": "\"075T3MP24-46-5M.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -4188,6 +4217,7 @@
     ],
     "ref": "075T3MP24-46-5M.pdf",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -4206,6 +4236,7 @@
     ],
     "ref": "\"SF270 PT0363BDE_B.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -4217,6 +4248,7 @@
     "ds_files": [],
     "ref": "keins vorhanden",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -4235,6 +4267,7 @@
     ],
     "ref": "\"439.01.0011_EBM-Papst 4414_2HHP.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1180990 / 6100072439",
@@ -4263,6 +4296,7 @@
     ],
     "ref": "\"439.01.0011_EBM-Papst 4414_2HHP.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1180990 / 6100072439",
@@ -4291,6 +4325,7 @@
     ],
     "ref": "\"439.01.0011_EBM-Papst 4414_2HHP.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1180990 / 6100072439",
@@ -4319,6 +4354,7 @@
     ],
     "ref": "\"Hillesheim-SIM12-04-0065-C1F10I3.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "42387470",
@@ -4424,12 +4460,6 @@
         "ok": true
        },
        {
-        "type": "order copy",
-        "label": "42385970_Bestellkopie_2.pdf",
-        "rel": "Offers_Orders/02_MR_VOCUS_1/winkler Heizung/42385970_Bestellkopie_2.pdf",
-        "ok": true
-       },
-       {
         "type": "content",
         "label": "42385970_Heizungen_VOCUS_Inlet_Glasamull.pdf",
         "rel": "Offers_Orders/02_MR_VOCUS_1/winkler Heizung/42385970_Heizungen_VOCUS_Inlet_Glasamull.pdf",
@@ -4462,6 +4492,7 @@
     ],
     "ref": "\"EVC110M.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -4480,6 +4511,7 @@
     ],
     "ref": "\"F-201CV-2K0-KAD-21-V_datasheet.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -4491,6 +4523,7 @@
     "ds_files": [],
     "ref": "\"F-201CV-020-KAD-11-K_datasheet.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "42363681",
@@ -4565,6 +4598,7 @@
     "ds_files": [],
     "ref": "Bild machen",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -4576,6 +4610,7 @@
     "ds_files": [],
     "ref": "Nur Datenblatt vom Motor vorhanden",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -4594,6 +4629,7 @@
     ],
     "ref": "\"400.50.2306_Giada DE67_Datasheet.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -4616,6 +4652,7 @@
      "delivered": "2024-10-15",
      "desc": "Arndt Automatic GmbH Lochhamer Schlag 10 82166 Gräfelfi Merz MZ23019 A 151/1002.1504-U230/N-S HAUPTSCHALTER E3600803"
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "42363395",
@@ -4634,12 +4671,6 @@
         "type": "order copy",
         "label": "42363395_Bestellkopie.pdf",
         "rel": "Offers_Orders/00_general/MERZ Hauptschalter/42363395_Bestellkopie.pdf",
-        "ok": true
-       },
-       {
-        "type": "order copy",
-        "label": "42363395_Bestellkopie_2.pdf",
-        "rel": "Offers_Orders/00_general/MERZ Hauptschalter/42363395_Bestellkopie_2.pdf",
         "ok": true
        },
        {
@@ -4675,6 +4706,7 @@
     ],
     "ref": "\"tsw304-datasheet-v112.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1112826_6100065630",
@@ -4719,6 +4751,7 @@
     "ds_files": [],
     "ref": "Nur Foto vorhanden",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1120858",
@@ -4747,6 +4780,7 @@
     ],
     "ref": "\"P-702-CV-350A.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -4758,6 +4792,7 @@
     "ds_files": [],
     "ref": "Nur Foto vorhanden",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -4769,6 +4804,7 @@
     "ds_files": [],
     "ref": "keins vorhanden -> Bild mit Gewicht",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -4780,6 +4816,7 @@
     "ds_files": [],
     "ref": "\"HKA06519034-6J.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -4791,6 +4828,7 @@
     "ds_files": [],
     "ref": "noch nicht vorhanden",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -4806,6 +4844,7 @@
      "delivered": "2026-02-12",
      "desc": "mouser Mouser No: 693-0031.3911 Mfr. No: 0031.3911 Mfr.: Schurter E3600803"
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "PR697093_6100031858",
@@ -4841,6 +4880,7 @@
     ],
     "ref": "\"S201C3.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1120311_6100066462",
@@ -4873,6 +4913,7 @@
      "delivered": "2026-02-12",
      "desc": "mouser Mouser No: 693-0031.3911 Mfr. No: 0031.3911 Mfr.: Schurter E3600803"
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "PR697093_6100031858",
@@ -4905,6 +4946,7 @@
      "delivered": "2026-02-12",
      "desc": "mouser Mouser No: 693-0031.3911 Mfr. No: 0031.3911 Mfr.: Schurter E3600803"
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "PR697093_6100031858",
@@ -4937,6 +4979,7 @@
      "delivered": "2026-02-12",
      "desc": "mouser Mouser No: 693-0031.3911 Mfr. No: 0031.3911 Mfr.: Schurter E3600803"
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "PR697093_6100031858",
@@ -4969,6 +5012,7 @@
      "delivered": "2026-02-12",
      "desc": "mouser Mouser No: 693-0031.3911 Mfr. No: 0031.3911 Mfr.: Schurter E3600803"
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "PR697093_6100031858",
@@ -5001,6 +5045,7 @@
      "delivered": "2026-02-12",
      "desc": "mouser Mouser No: 693-0031.3911 Mfr. No: 0031.3911 Mfr.: Schurter E3600803"
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "PR697093_6100031858",
@@ -5033,6 +5078,7 @@
      "delivered": "2026-02-12",
      "desc": "mouser Mouser No: 693-0031.3911 Mfr. No: 0031.3911 Mfr.: Schurter E3600803"
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "PR697093_6100031858",
@@ -5068,6 +5114,7 @@
     ],
     "ref": "\"USB_Buchse.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1120858",
@@ -5096,6 +5143,7 @@
     ],
     "ref": "\"USB_Buchse.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1120858",
@@ -5124,6 +5172,7 @@
     ],
     "ref": "\"USB_Buchse.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1120858",
@@ -5152,6 +5201,7 @@
     ],
     "ref": "\"USB_Buchse.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1120858",
@@ -5184,6 +5234,7 @@
      "delivered": "2026-03-20",
      "desc": "Reichelt Cat.6a Patchkabel, S/FTP, oben gewinkelt / gerade, 1 m E3600803"
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "6100065808",
@@ -5228,6 +5279,7 @@
     ],
     "ref": "\"4304.5025.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1120858",
@@ -5265,6 +5317,7 @@
     ],
     "ref": "\"C13 Panel Mount.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "6100052440",
@@ -5306,6 +5359,7 @@
     ],
     "ref": "\"MRV1-17-CANP1-A-nadb9mf-1.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "6100069396",
@@ -5357,6 +5411,7 @@
     ],
     "ref": "\"DO_DI_pxc_1551697_03_00_SACC-8P-DSI-M12MS-FS-M16_FAM.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -5375,6 +5430,7 @@
     ],
     "ref": "\"DO_DI_pxc_1551697_03_00_SACC-8P-DSI-M12MS-FS-M16_FAM.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -5393,6 +5449,7 @@
     ],
     "ref": "\"datenblatt-2491473-bulgin-wippschalter-1-st.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -5404,6 +5461,7 @@
     "ds_files": [],
     "ref": "keins vorhanden",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1120858",
@@ -5425,6 +5483,7 @@
     "ds_files": [],
     "ref": "keins vorhanden",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1120858",
@@ -5453,6 +5512,7 @@
     ],
     "ref": "\"SS-6M0-61_Schottverschraubung_MD1_MD4.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -5471,6 +5531,7 @@
     ],
     "ref": "\"SS-400-61_1_4_Schottverschraubung.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -5489,6 +5550,7 @@
     ],
     "ref": "\"SS-200-61_1_8_Schottverschraubung.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -5507,6 +5569,7 @@
     ],
     "ref": "\"SS-400-61_1_4_Schottverschraubung.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1120858",
@@ -5548,6 +5611,7 @@
      "delivered": "2026-02-13",
      "desc": "Ariba diverse Anbieter nVent RAYCHEM Kantenschutz, , Polyolefin, Schwarz, B. 0.9mm, L. 1.2m 0000126490 (RS Components Gm"
     },
+    "_subpart": false,
     "orders": []
    },
    {
@@ -5570,6 +5634,7 @@
      "delivered": "2026-02-13",
      "desc": "Ariba diverse Anbieter nVent RAYCHEM Kantenschutz, , Polyolefin, Schwarz, B. 0.9mm, L. 1.2m 0000126490 (RS Components Gm"
     },
+    "_subpart": false,
     "orders": []
    },
    {
@@ -5592,6 +5657,7 @@
      "delivered": "2026-02-13",
      "desc": "Ariba diverse Anbieter nVent RAYCHEM Kantenschutz, , Polyolefin, Schwarz, B. 0.9mm, L. 1.2m 0000126490 (RS Components Gm"
     },
+    "_subpart": false,
     "orders": []
    },
    {
@@ -5614,6 +5680,7 @@
      "delivered": "2026-01-13",
      "desc": "conrad NE8FDPS-TOP E3600803"
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1120858",
@@ -5671,6 +5738,7 @@
      "delivered": "2026-03-16",
      "desc": "conrad & Reichelt TSW 304 Weidmüller 24V 5A 120W : 1469480000 HDR-15-5 5V E3600803"
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1112826_6100065630",
@@ -5754,6 +5822,7 @@
     ],
     "ref": "\"3025570000_de.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "080921",
@@ -5788,12 +5857,6 @@
         "type": "order copy",
         "label": "42385970_Bestellkopie.pdf",
         "rel": "Offers_Orders/02_MR_VOCUS_1/winkler Heizung/42385970_Bestellkopie.pdf",
-        "ok": true
-       },
-       {
-        "type": "order copy",
-        "label": "42385970_Bestellkopie_2.pdf",
-        "rel": "Offers_Orders/02_MR_VOCUS_1/winkler Heizung/42385970_Bestellkopie_2.pdf",
         "ok": true
        },
        {
@@ -5860,6 +5923,7 @@
     "ds_files": [],
     "ref": "Details im Systemschema",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -5878,6 +5942,7 @@
     ],
     "ref": "\"WOTX6954-024XT015-0060TKCT.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "080921",
@@ -5912,12 +5977,6 @@
         "type": "order copy",
         "label": "42385970_Bestellkopie.pdf",
         "rel": "Offers_Orders/02_MR_VOCUS_1/winkler Heizung/42385970_Bestellkopie.pdf",
-        "ok": true
-       },
-       {
-        "type": "order copy",
-        "label": "42385970_Bestellkopie_2.pdf",
-        "rel": "Offers_Orders/02_MR_VOCUS_1/winkler Heizung/42385970_Bestellkopie_2.pdf",
         "ok": true
        },
        {
@@ -6021,6 +6080,7 @@
     ],
     "ref": "\"1-057 HSTD Heizband in dünner Ausführung.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "42387470",
@@ -6126,12 +6186,6 @@
         "ok": true
        },
        {
-        "type": "order copy",
-        "label": "42385970_Bestellkopie_2.pdf",
-        "rel": "Offers_Orders/02_MR_VOCUS_1/winkler Heizung/42385970_Bestellkopie_2.pdf",
-        "ok": true
-       },
-       {
         "type": "content",
         "label": "42385970_Heizungen_VOCUS_Inlet_Glasamull.pdf",
         "rel": "Offers_Orders/02_MR_VOCUS_1/winkler Heizung/42385970_Heizungen_VOCUS_Inlet_Glasamull.pdf",
@@ -6164,6 +6218,7 @@
     ],
     "ref": "\"WOTX6956-024XT057-0071TKCT.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "080921",
@@ -6198,12 +6253,6 @@
         "type": "order copy",
         "label": "42385970_Bestellkopie.pdf",
         "rel": "Offers_Orders/02_MR_VOCUS_1/winkler Heizung/42385970_Bestellkopie.pdf",
-        "ok": true
-       },
-       {
-        "type": "order copy",
-        "label": "42385970_Bestellkopie_2.pdf",
-        "rel": "Offers_Orders/02_MR_VOCUS_1/winkler Heizung/42385970_Bestellkopie_2.pdf",
         "ok": true
        },
        {
@@ -6295,6 +6344,7 @@
     ],
     "ref": "\"Aalborg VM3-TT-OA.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -6313,6 +6363,7 @@
     ],
     "ref": "\"899.00.0010_USM_V03_Vocus ZeroAir.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "42400469",
@@ -6396,6 +6447,7 @@
     ],
     "ref": "\"ms-01-142.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -6407,6 +6459,7 @@
     "ds_files": [],
     "ref": "\"hbs-450c-350c32.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -6425,6 +6478,7 @@
     ],
     "ref": "\"412.30.0000 Steckerleiste 2pol, 2.54mm.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -6443,6 +6497,7 @@
     ],
     "ref": "\"412.30.0000 Steckerleiste 2pol, 2.54mm.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -6465,6 +6520,7 @@
      "delivered": "2026-01-12",
      "desc": "RS-components RS Best.-Nr.: 475-707 Distrelec-Artikelnummer: 304-00-723 Herst. Teile-Nr.: MS3102A-10SL-3S RS Best.-Nr.: "
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1120858",
@@ -6496,12 +6552,6 @@
         "label": "PR1064308_6000081476_Lieferschein.pdf",
         "rel": "Offers_Orders/00_general/Kleinteile_Stecker_etc/PR1064308_6000081476_Lieferschein.pdf",
         "ok": true
-       },
-       {
-        "type": "delivery note",
-        "label": "PR1064308_6000081476_Lieferschein_2.pdf",
-        "rel": "Offers_Orders/00_general/Kleinteile_Stecker_etc/PR1064308_6000081476_Lieferschein_2.pdf",
-        "ok": true
        }
       ],
       "folder": "Offers_Orders/00_general/Kleinteile_Stecker_etc"
@@ -6517,6 +6567,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1120858",
@@ -6547,6 +6598,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1120858",
@@ -6577,6 +6629,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1120858",
@@ -6607,6 +6660,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1120858",
@@ -6637,6 +6691,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1120858",
@@ -6667,6 +6722,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1120858",
@@ -6697,6 +6753,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1120858",
@@ -6727,6 +6784,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1120858",
@@ -6757,6 +6815,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1120858",
@@ -6787,6 +6846,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1120858",
@@ -6817,6 +6877,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1120858",
@@ -6847,6 +6908,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1120858",
@@ -6877,6 +6939,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1120858",
@@ -6907,6 +6970,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1120858",
@@ -6937,6 +7001,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1120858",
@@ -6967,6 +7032,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1120858",
@@ -6997,6 +7063,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1120858",
@@ -7027,6 +7094,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1120858",
@@ -7057,6 +7125,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1120858",
@@ -7119,6 +7188,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1120858",
@@ -7149,6 +7219,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -7160,6 +7231,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1120858",
@@ -7190,6 +7262,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1120858",
@@ -7220,6 +7293,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "42395601",
@@ -7260,6 +7334,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -7271,6 +7346,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1120858",
@@ -7301,6 +7377,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -7312,6 +7389,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1120858",
@@ -7342,6 +7420,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1120858",
@@ -7372,6 +7451,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -7383,6 +7463,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1120858",
@@ -7417,6 +7498,7 @@
      "delivered": "2026-03-23",
      "desc": "rs-components Lüfterkit, 230 V ac, 119 x 119 x 38mm, 160m³/h, 46 dB(A)dB(A), 4650N Axiallüfter E3600803"
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "6100072119",
@@ -7451,6 +7533,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1120858",
@@ -7910,12 +7993,6 @@
       "label": "PR1064308_6000081476_Lieferschein.pdf",
       "rel": "Offers_Orders/00_general/Kleinteile_Stecker_etc/PR1064308_6000081476_Lieferschein.pdf",
       "ok": true
-     },
-     {
-      "type": "delivery note",
-      "label": "PR1064308_6000081476_Lieferschein_2.pdf",
-      "rel": "Offers_Orders/00_general/Kleinteile_Stecker_etc/PR1064308_6000081476_Lieferschein_2.pdf",
-      "ok": true
      }
     ],
     "comp_ids": [],
@@ -7997,12 +8074,6 @@
       "type": "order copy",
       "label": "42363395_Bestellkopie.pdf",
       "rel": "Offers_Orders/00_general/MERZ Hauptschalter/42363395_Bestellkopie.pdf",
-      "ok": true
-     },
-     {
-      "type": "order copy",
-      "label": "42363395_Bestellkopie_2.pdf",
-      "rel": "Offers_Orders/00_general/MERZ Hauptschalter/42363395_Bestellkopie_2.pdf",
       "ok": true
      },
      {
@@ -8462,12 +8533,6 @@
       "ok": true
      },
      {
-      "type": "order copy",
-      "label": "42385970_Bestellkopie_2.pdf",
-      "rel": "Offers_Orders/02_MR_VOCUS_1/winkler Heizung/42385970_Bestellkopie_2.pdf",
-      "ok": true
-     },
-     {
       "type": "content",
       "label": "42385970_Heizungen_VOCUS_Inlet_Glasamull.pdf",
       "rel": "Offers_Orders/02_MR_VOCUS_1/winkler Heizung/42385970_Heizungen_VOCUS_Inlet_Glasamull.pdf",
@@ -8871,6 +8936,7 @@
      "delivered": "2026-02-05",
      "desc": "Trustec COTEK SP-1500-224 E3600803"
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "42395558",
@@ -8980,6 +9046,7 @@
     ],
     "ref": "\"SP4000 SPEC_A7 201029.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -8998,6 +9065,7 @@
     ],
     "ref": "Alderamin-Pico-MK4-Datenblatt-DE-1.pdf",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -9016,6 +9084,7 @@
     ],
     "ref": "SU_UM_990-4608C_DE.pdf",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -9034,6 +9103,7 @@
     ],
     "ref": "NETGEAR_GS116_DB-EN.pdf",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "16 Port switch",
@@ -9082,6 +9152,7 @@
      "delivered": "2024-07-01",
      "desc": "CONRAD ELECTRONICS / REICHELT Teltonika RUTX50 Router Integriertes Modem: LTE, UMTS 2.4 GHz, 5 GHz Dach-Antenne, Mobilfu"
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "42386247",
@@ -9132,6 +9203,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -9150,6 +9222,7 @@
     ],
     "ref": "\"5g-combo-mimo-mobile-gnss-wifi-roof-sma-antenna.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -9168,6 +9241,7 @@
     ],
     "ref": "manual-Pumpen-1.pdf",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "42358787",
@@ -9221,6 +9295,7 @@
     ],
     "ref": "\"2AN_10000075873_000_02.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "42355544",
@@ -9233,12 +9308,6 @@
         "type": "order copy",
         "label": "42355544_Bestellkopie.pdf",
         "rel": "Offers_Orders/02_MR_VOCUS_2/VACUUBRAND MD4CNT/42355544_Bestellkopie.pdf",
-        "ok": true
-       },
-       {
-        "type": "order copy",
-        "label": "42355544_Bestellkopie_2.pdf",
-        "rel": "Offers_Orders/02_MR_VOCUS_2/VACUUBRAND MD4CNT/42355544_Bestellkopie_2.pdf",
         "ok": true
        },
        {
@@ -9280,6 +9349,7 @@
     ],
     "ref": "EV-PA_GB_E_Rev.3 (1).pdf",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -9291,6 +9361,7 @@
     "ds_files": [],
     "ref": "keins vorhanden siehe Details Schaltplan",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -9309,6 +9380,7 @@
     ],
     "ref": "\"AC-Axialventilator-4650N-GER.pdf",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "6100072119",
@@ -9370,6 +9442,7 @@
      "delivered": "2026-02-12",
      "desc": "WAGO 859-739 Optokopplermodul Eingangsnennspannung DC 12 V Ausgangsspannungsbereich DC 3 30 V Grenzdauerstrom 5 A 2-Leit"
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "42395834",
@@ -9437,6 +9510,7 @@
      "delivered": "2026-02-12",
      "desc": "mouser Mouser No: 693-0031.3911 Mfr. No: 0031.3911 Mfr.: Schurter E3600803"
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "42396529",
@@ -9527,6 +9601,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1073213_6100061551",
@@ -9621,6 +9696,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -9643,6 +9719,7 @@
      "delivered": "2025-11-21",
      "desc": "Rexel über ariba APC USV Dry Contact Set für USV-Netzwerkverwaltungskarte AP9810 E3600807"
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "6100056850",
@@ -9687,6 +9764,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "42396529",
@@ -9782,6 +9860,7 @@
     ],
     "ref": "\"5SV13167LK13_datasheet_de.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1091939_6100063433",
@@ -9862,6 +9941,7 @@
      "delivered": "2026-02-13",
      "desc": "Ariba diverse Anbieter MRV2-18-Heizungssteuerung (1x Set) FI/LS-Schalter kompakt Typ A(G), 30mA, C6 5SV1316-7LK06 000010"
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1091939_6100063436",
@@ -9957,6 +10037,7 @@
     ],
     "ref": "\"UR32741A-2A_DE.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1091939_6100063433",
@@ -10052,6 +10133,7 @@
     ],
     "ref": "\"RP1A23D5M1.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1091939_6100063437",
@@ -10157,6 +10239,7 @@
      "delivered": "2026-03-16",
      "desc": "günstiger Anbieter durch M-E Schurter Sicherungshalter 0031.3903 E3600803"
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "42396529",
@@ -10247,6 +10330,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -10258,6 +10342,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -10276,6 +10361,7 @@
     ],
     "ref": "09_4220_00_07.pdf",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1091939_6100063435",
@@ -10370,6 +10456,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1071880_6100061304",
@@ -10421,6 +10508,7 @@
      "delivered": "2026-01-19",
      "desc": "RS-components Farnell nVent SCHROFF Serie MultipacPRO Rackmontagechassis, 3U, / 84TE, Natur NVENT SCHROFF 20860-108 CHAS"
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1071880_6100061304",
@@ -10497,6 +10585,7 @@
     "ds_files": [],
     "ref": "Stecker sind in 0_connectors zu finden STAKEI2",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1074096_6000082778",
@@ -10525,6 +10614,7 @@
     ],
     "ref": "Stecker sind in 0_connectors zu finden  \"typ_5120-1275843_3-100-776.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1073213_6100061550",
@@ -10566,6 +10656,7 @@
     ],
     "ref": "Stecker sind in 0_connectors zu finden  \"typ_5120-1275843_3-100-776.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1073213_6100061550",
@@ -10611,6 +10702,7 @@
      "delivered": "2024-10-15",
      "desc": "Arndt Automatic GmbH Lochhamer Schlag 10 82166 Gräfelfi Merz MZ23019 A 151/1002.1504-U230/N-S HAUPTSCHALTER E3600803"
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "42363395",
@@ -10629,12 +10721,6 @@
         "type": "order copy",
         "label": "42363395_Bestellkopie.pdf",
         "rel": "Offers_Orders/00_general/MERZ Hauptschalter/42363395_Bestellkopie.pdf",
-        "ok": true
-       },
-       {
-        "type": "order copy",
-        "label": "42363395_Bestellkopie_2.pdf",
-        "rel": "Offers_Orders/00_general/MERZ Hauptschalter/42363395_Bestellkopie_2.pdf",
         "ok": true
        },
        {
@@ -10674,6 +10760,7 @@
      "delivered": "2026-02-26",
      "desc": "Arndt Automatic 1 MERZ 0521021398 A105/2.0200.02 1,00 Stück 27,35 € 27,35 € 2 Merz MZ12002 A105/2.0200 1,00 Stück 26,30 "
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "42395980",
@@ -10731,6 +10818,7 @@
      "delivered": "2026-01-21",
      "desc": "diverse Anbieter über ARIBA Schurter 2.2 nF, 100 nF IEC-Filterstecker Serie 5120, 250 V ac / 50 (IEC) Hz, 60 0000126490 "
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1073213_6100061554",
@@ -10786,6 +10874,7 @@
      "delivered": "2026-01-21",
      "desc": "diverse Anbieter über ARIBA Schurter 2.2 nF, 100 nF IEC-Filterstecker Serie 5120, 250 V ac / 50 (IEC) Hz, 60 0000126490 "
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1091939_6100063433",
@@ -10873,6 +10962,7 @@
      "delivered": "2026-01-21",
      "desc": "diverse Anbieter über ARIBA Schurter 2.2 nF, 100 nF IEC-Filterstecker Serie 5120, 250 V ac / 50 (IEC) Hz, 60 0000126490 "
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1091939_6100063433",
@@ -10956,6 +11046,7 @@
     ],
     "ref": "\"skuPage.278554.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1073213_6100061554",
@@ -11007,6 +11098,7 @@
     ],
     "ref": "\"datenblatt-2491473-bulgin-wippschalter-1-st.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -11029,6 +11121,7 @@
      "delivered": "2026-01-21",
      "desc": "diverse Anbieter über ARIBA Schurter 2.2 nF, 100 nF IEC-Filterstecker Serie 5120, 250 V ac / 50 (IEC) Hz, 60 0000126490 "
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "PR10732136100061550",
@@ -11068,6 +11161,7 @@
      "delivered": "2026-02-12",
      "desc": "mouser Mouser No: 693-0031.3911 Mfr. No: 0031.3911 Mfr.: Schurter E3600803"
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "42395789",
@@ -11158,6 +11252,7 @@
     "ds_files": [],
     "ref": "Stecker sind in 0_connectors zu finden  ERA.0S.302.CLL",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1071880_6100061304",
@@ -11193,6 +11288,7 @@
     ],
     "ref": "Stecker sind in 0_connectors zu finden  \"ERA.0S.304.CLL.pdf",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1071880_6100061304",
@@ -11232,6 +11328,7 @@
      "delivered": "2026-01-21",
      "desc": "diverse Anbieter über ARIBA Schurter 2.2 nF, 100 nF IEC-Filterstecker Serie 5120, 250 V ac / 50 (IEC) Hz, 60 0000126490 "
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1073213_6100061551",
@@ -11337,6 +11434,7 @@
      "delivered": "2026-01-21",
      "desc": "diverse Anbieter über ARIBA Schurter 2.2 nF, 100 nF IEC-Filterstecker Serie 5120, 250 V ac / 50 (IEC) Hz, 60 0000126490 "
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1073213_6100061551",
@@ -11388,6 +11486,7 @@
     ],
     "ref": "\"HRP_75_24.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1073213_6100061552",
@@ -11423,6 +11522,7 @@
     ],
     "ref": "\"tpp40-112datasheet.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1073213_6100061550",
@@ -11484,6 +11584,7 @@
      "delivered": "2026-01-12",
      "desc": "RS-components RS Best.-Nr.: 475-707 Distrelec-Artikelnummer: 304-00-723 Herst. Teile-Nr.: MS3102A-10SL-3S RS Best.-Nr.: "
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1064308_6000081476",
@@ -11496,12 +11597,6 @@
         "type": "delivery note",
         "label": "PR1064308_6000081476_Lieferschein.pdf",
         "rel": "Offers_Orders/00_general/Kleinteile_Stecker_etc/PR1064308_6000081476_Lieferschein.pdf",
-        "ok": true
-       },
-       {
-        "type": "delivery note",
-        "label": "PR1064308_6000081476_Lieferschein_2.pdf",
-        "rel": "Offers_Orders/00_general/Kleinteile_Stecker_etc/PR1064308_6000081476_Lieferschein_2.pdf",
         "ok": true
        }
       ],
@@ -11529,6 +11624,7 @@
      "delivered": "2026-01-13",
      "desc": "conrad NE8FDPS-TOP E3600803"
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1064954_6000081478",
@@ -11557,6 +11653,7 @@
     "ds_files": [],
     "ref": "Stecker sind in 0_connectors zu finden  \"nahdmi.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -11579,6 +11676,7 @@
      "delivered": "2026-02-13",
      "desc": "Ariba diverse Anbieter nVent RAYCHEM Kantenschutz, , Polyolefin, Schwarz, B. 0.9mm, L. 1.2m 0000126490 (RS Components Gm"
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "42397851",
@@ -11626,6 +11724,7 @@
     ],
     "ref": "Stecker sind in 0_connectors zu finden  \"1661000.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -11637,6 +11736,7 @@
     "ds_files": [],
     "ref": "datenblatt-2132759-eaton-m22-pv-k01-bvp-not-aus-schalter-1-oeffner-ip66-1-st.pdf",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -11659,6 +11759,7 @@
      "delivered": "2026-02-13",
      "desc": "Ariba diverse Anbieter nVent RAYCHEM Kantenschutz, , Polyolefin, Schwarz, B. 0.9mm, L. 1.2m 0000126490 (RS Components Gm"
     },
+    "_subpart": false,
     "orders": []
    },
    {
@@ -11681,6 +11782,7 @@
      "delivered": "2025-10-02",
      "desc": "Rexel über ariba 240.130.50 MC55 RGB Blink DB002387"
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "6100053839",
@@ -11722,6 +11824,7 @@
     ],
     "ref": "\"2pol. Einbaubuchse FFA.0S.302.CLAC37.pdf",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -11733,6 +11836,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1091939_6100063436",
@@ -11761,6 +11865,7 @@
     "ds_files": [],
     "ref": "MRV2-JFan_SCHURTER_typ_6600-3",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -11776,6 +11881,7 @@
      "delivered": "2026-03-16",
      "desc": "günstiger Anbieter durch M-E Schurter Sicherungshalter 0031.3903 E3600803"
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "42396529",
@@ -11873,6 +11979,7 @@
     ],
     "ref": "\"AC-Axialventilator-4650N-GER.pdf",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "6100072119",
@@ -11923,6 +12030,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -11934,6 +12042,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -11945,6 +12054,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -11967,6 +12077,7 @@
      "delivered": "2025-10-17",
      "desc": "EMS GmbH Emergency Medical Systems Im Gewerbegebiet 5 91093 Heßdorf Germany Tel +49(0)9135-91 388 0 Fax +49(0)9135-91 38"
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "42387697",
@@ -12011,6 +12122,7 @@
      "delivered": "2025-10-17",
      "desc": "EMS GmbH Emergency Medical Systems Im Gewerbegebiet 5 91093 Heßdorf Germany Tel +49(0)9135-91 388 0 Fax +49(0)9135-91 38"
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "42387697",
@@ -12051,6 +12163,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -12062,6 +12175,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -12073,6 +12187,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -12084,6 +12199,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -12095,6 +12211,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -12106,6 +12223,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -12117,6 +12235,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -12128,6 +12247,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -12139,6 +12259,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -12150,6 +12271,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -12161,6 +12283,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -12172,6 +12295,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -12183,6 +12307,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -12194,6 +12319,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -12205,6 +12331,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -12216,6 +12343,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -12227,6 +12355,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -12238,6 +12367,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": []
    }
   ],
@@ -12553,12 +12683,6 @@
       "label": "PR1064308_6000081476_Lieferschein.pdf",
       "rel": "Offers_Orders/00_general/Kleinteile_Stecker_etc/PR1064308_6000081476_Lieferschein.pdf",
       "ok": true
-     },
-     {
-      "type": "delivery note",
-      "label": "PR1064308_6000081476_Lieferschein_2.pdf",
-      "rel": "Offers_Orders/00_general/Kleinteile_Stecker_etc/PR1064308_6000081476_Lieferschein_2.pdf",
-      "ok": true
      }
     ],
     "comp_ids": [],
@@ -12616,12 +12740,6 @@
       "type": "order copy",
       "label": "42363395_Bestellkopie.pdf",
       "rel": "Offers_Orders/00_general/MERZ Hauptschalter/42363395_Bestellkopie.pdf",
-      "ok": true
-     },
-     {
-      "type": "order copy",
-      "label": "42363395_Bestellkopie_2.pdf",
-      "rel": "Offers_Orders/00_general/MERZ Hauptschalter/42363395_Bestellkopie_2.pdf",
       "ok": true
      },
      {
@@ -12764,12 +12882,6 @@
       "type": "order copy",
       "label": "42368923_Bestellkopie.pdf",
       "rel": "Offers_Orders/02_1_GC-Sampler/42368923_Bestellkopie.pdf",
-      "ok": true
-     },
-     {
-      "type": "order copy",
-      "label": "42368923_Bestellkopie2.pdf",
-      "rel": "Offers_Orders/02_1_GC-Sampler/42368923_Bestellkopie2.pdf",
       "ok": true
      },
      {
@@ -13068,12 +13180,6 @@
       "type": "order copy",
       "label": "42397201_Bestellkopie.pdf",
       "rel": "Offers_Orders/02_1_GC-Sampler/USB extension/42397201_Bestellkopie.pdf",
-      "ok": true
-     },
-     {
-      "type": "order copy",
-      "label": "42397201_Bestellkopie_2.pdf",
-      "rel": "Offers_Orders/02_1_GC-Sampler/USB extension/42397201_Bestellkopie_2.pdf",
       "ok": true
      },
      {
@@ -14059,12 +14165,6 @@
       "label": "PR1073213_6100061533_Lieferschein_FILS_Schalter.pdf",
       "rel": "Offers_Orders/02_MR_VOCUS_2/MRV2-3-Einschub/Siemens FILS/PR1073213_6100061533_Lieferschein_FILS_Schalter.pdf",
       "ok": true
-     },
-     {
-      "type": "delivery note",
-      "label": "PR1073213_6100061533_Lieferschein_FILS_Schalter_2.pdf",
-      "rel": "Offers_Orders/02_MR_VOCUS_2/MRV2-3-Einschub/Siemens FILS/PR1073213_6100061533_Lieferschein_FILS_Schalter_2.pdf",
-      "ok": true
      }
     ],
     "comp_ids": [],
@@ -14196,12 +14296,6 @@
       "type": "order copy",
       "label": "42355544_Bestellkopie.pdf",
       "rel": "Offers_Orders/02_MR_VOCUS_2/VACUUBRAND MD4CNT/42355544_Bestellkopie.pdf",
-      "ok": true
-     },
-     {
-      "type": "order copy",
-      "label": "42355544_Bestellkopie_2.pdf",
-      "rel": "Offers_Orders/02_MR_VOCUS_2/VACUUBRAND MD4CNT/42355544_Bestellkopie_2.pdf",
       "ok": true
      },
      {
@@ -14752,6 +14846,7 @@
      }
     ],
     "ref": "Technotrans PE0040",
+    "_subpart": false,
     "orders": [
      {
       "no": "KOH-1_Technotrans_Wasserkuehler_Konformitaetserklaerung",
@@ -14802,6 +14897,7 @@
      }
     ],
     "ref": "Quantel Ultra 100",
+    "_subpart": false,
     "orders": [
      {
       "no": "42006915",
@@ -14877,6 +14973,7 @@
     "ds_status": "none",
     "ds_files": [],
     "ref": "Eigenbau FZJ",
+    "_subpart": false,
     "orders": [
      {
       "no": "42358562",
@@ -14952,6 +15049,7 @@
     "ds_status": "none",
     "ds_files": [],
     "ref": "Eigenbau FZJ",
+    "_subpart": false,
     "orders": [
      {
       "no": "42358556",
@@ -14964,12 +15062,6 @@
         "type": "delivery note",
         "label": "KOH-4_Newport_Spiegelmotor_Lieferschein_42358556.pdf",
         "rel": "Instruments/07_koh/Lieferscheine/KOH-4_FZJ_Elektronik/KOH-4_Newport_Spiegelmotor_Lieferschein_42358556.pdf",
-        "ok": true
-       },
-       {
-        "type": "content",
-        "label": "KOH-8_Newport_PicomountMirrorholder_42358556.pdf",
-        "rel": "Instruments/07_koh/Lieferscheine/KOH-8_FZJ_Laserplatte/KOH-8_Newport_PicomountMirrorholder_42358556.pdf",
         "ok": true
        }
       ],
@@ -15024,6 +15116,7 @@
      }
     ],
     "ref": "Spectra Physics Talon-532-20SH",
+    "_subpart": false,
     "orders": [
      {
       "no": "42354312",
@@ -15090,6 +15183,7 @@
      }
     ],
     "ref": "Plugin PICE3910E2",
+    "_subpart": false,
     "orders": [
      {
       "no": "42358628",
@@ -15124,6 +15218,7 @@
      }
     ],
     "ref": "Ametek SE12RE21S",
+    "_subpart": false,
     "orders": [
      {
       "no": "42104617",
@@ -15151,6 +15246,7 @@
     "ds_status": "none",
     "ds_files": [],
     "ref": "Eigenbau FZJ",
+    "_subpart": false,
     "orders": [
      {
       "no": "42248566",
@@ -15233,6 +15329,7 @@
      }
     ],
     "ref": "Leybold Scrollvac 18 plus",
+    "_subpart": false,
     "orders": [
      {
       "no": "42359935",
@@ -15283,39 +15380,8 @@
      }
     ],
     "ref": "Sunon MEC0382V3- 000U-A99",
+    "_subpart": true,
     "orders": [
-     {
-      "no": "42359935",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "KOH-100 Leybold Pumpe 42359935",
-      "pdfs": [
-       {
-        "type": "delivery note",
-        "label": "KOH-100_Leybold_Pumpe_Lieferschein_42359935.pdf",
-        "rel": "Instruments/07_koh/Lieferscheine/KOH-100_Leybold_Pumpe/KOH-100_Leybold_Pumpe_Lieferschein_42359935.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Instruments/07_koh/Lieferscheine/KOH-100_Leybold_Pumpe"
-     },
-     {
-      "no": "KOH-100_Materialise_NV_3D_Druck_Pumpenabdeckung_CoC",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "KOH-100 Materialise NV 3D Druck Pumpenabdeckung CoC",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "KOH-100_Materialise_NV_3D_Druck_Pumpenabdeckung_CoC.pdf",
-        "rel": "Instruments/07_koh/Lieferscheine/KOH-100_Leybold_Pumpe/KOH-100_Materialise_NV_3D_Druck_Pumpenabdeckung_CoC.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Instruments/07_koh/Lieferscheine/KOH-100_Leybold_Pumpe"
-     },
      {
       "no": "6100060483",
       "why": "product",
@@ -15349,6 +15415,7 @@
      }
     ],
     "ref": "Axflow Micropump GJ-N27",
+    "_subpart": false,
     "orders": [
      {
       "no": "42358564",
@@ -15431,6 +15498,7 @@
      }
     ],
     "ref": "Setra 209",
+    "_subpart": true,
     "orders": [
      {
       "no": "42358562",
@@ -15443,54 +15511,6 @@
         "type": "delivery note",
         "label": "KOH-3_Setra_Drucksensor_Farbstoff_Lieferschein_42358562.pdf",
         "rel": "Instruments/07_koh/Lieferscheine/KOH-3_FZJ_Farbstoffpumpsystem/KOH-3_Setra_Drucksensor_Farbstoff_Lieferschein_42358562.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Instruments/07_koh/Lieferscheine/KOH-3_FZJ_Farbstoffpumpsystem"
-     },
-     {
-      "no": "42358564",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "KOH-3 Axflow Farbstoffpumpe 42358564",
-      "pdfs": [
-       {
-        "type": "delivery note",
-        "label": "KOH-3_Axflow_Farbstoffpumpe_Lieferschein_42358564.pdf",
-        "rel": "Instruments/07_koh/Lieferscheine/KOH-3_FZJ_Farbstoffpumpsystem/KOH-3_Axflow_Farbstoffpumpe_Lieferschein_42358564.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Instruments/07_koh/Lieferscheine/KOH-3_FZJ_Farbstoffpumpsystem"
-     },
-     {
-      "no": "42366996",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "KOH-3 Swagelok Kipphebelventil 42366996",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "KOH-3_Swagelok_Kipphebelventil_42366996.pdf",
-        "rel": "Instruments/07_koh/Lieferscheine/KOH-3_FZJ_Farbstoffpumpsystem/KOH-3_Swagelok_Kipphebelventil_42366996.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Instruments/07_koh/Lieferscheine/KOH-3_FZJ_Farbstoffpumpsystem"
-     },
-     {
-      "no": "42381718",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "KOH-3 Swagelok Schnellkupplungen 42381718",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "KOH-3_Swagelok_Schnellkupplungen_42381718.pdf",
-        "rel": "Instruments/07_koh/Lieferscheine/KOH-3_FZJ_Farbstoffpumpsystem/KOH-3_Swagelok_Schnellkupplungen_42381718.pdf",
         "ok": true
        }
       ],
@@ -15513,6 +15533,7 @@
      }
     ],
     "ref": "Ocean Optics HR4",
+    "_subpart": false,
     "orders": [
      {
       "no": "42355121",
@@ -15541,12 +15562,6 @@
         "type": "delivery note",
         "label": "KOH-4_Newport_Spiegelmotor_Lieferschein_42358556.pdf",
         "rel": "Instruments/07_koh/Lieferscheine/KOH-4_FZJ_Elektronik/KOH-4_Newport_Spiegelmotor_Lieferschein_42358556.pdf",
-        "ok": true
-       },
-       {
-        "type": "content",
-        "label": "KOH-8_Newport_PicomountMirrorholder_42358556.pdf",
-        "rel": "Instruments/07_koh/Lieferscheine/KOH-8_FZJ_Laserplatte/KOH-8_Newport_PicomountMirrorholder_42358556.pdf",
         "ok": true
        }
       ],
@@ -15601,6 +15616,7 @@
      }
     ],
     "ref": "Newport Picomotor Motion Controller",
+    "_subpart": true,
     "orders": [
      {
       "no": "42358556",
@@ -15613,44 +15629,6 @@
         "type": "delivery note",
         "label": "KOH-4_Newport_Spiegelmotor_Lieferschein_42358556.pdf",
         "rel": "Instruments/07_koh/Lieferscheine/KOH-4_FZJ_Elektronik/KOH-4_Newport_Spiegelmotor_Lieferschein_42358556.pdf",
-        "ok": true
-       },
-       {
-        "type": "content",
-        "label": "KOH-8_Newport_PicomountMirrorholder_42358556.pdf",
-        "rel": "Instruments/07_koh/Lieferscheine/KOH-8_FZJ_Laserplatte/KOH-8_Newport_PicomountMirrorholder_42358556.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Instruments/07_koh/Lieferscheine/KOH-4_FZJ_Elektronik"
-     },
-     {
-      "no": "42355121",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "KOH-4 OceanOptics Monochromator 42355121",
-      "pdfs": [
-       {
-        "type": "delivery note",
-        "label": "KOH-4_OceanOptics_Monochromator_Lieferschein_42355121.pdf",
-        "rel": "Instruments/07_koh/Lieferscheine/KOH-4_FZJ_Elektronik/KOH-4_OceanOptics_Monochromator_Lieferschein_42355121.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Instruments/07_koh/Lieferscheine/KOH-4_FZJ_Elektronik"
-     },
-     {
-      "no": "42358560",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "KOH-4 Omega Temperaturregler 42358560",
-      "pdfs": [
-       {
-        "type": "delivery note",
-        "label": "KOH-4_Omega_Temperaturregler_Lieferschein_42358560.pdf",
-        "rel": "Instruments/07_koh/Lieferscheine/KOH-4_FZJ_Elektronik/KOH-4_Omega_Temperaturregler_Lieferschein_42358560.pdf",
         "ok": true
        }
       ],
@@ -15673,6 +15651,7 @@
      }
     ],
     "ref": "Omega CN32PT-145",
+    "_subpart": true,
     "orders": [
      {
       "no": "42358560",
@@ -15685,44 +15664,6 @@
         "type": "delivery note",
         "label": "KOH-4_Omega_Temperaturregler_Lieferschein_42358560.pdf",
         "rel": "Instruments/07_koh/Lieferscheine/KOH-4_FZJ_Elektronik/KOH-4_Omega_Temperaturregler_Lieferschein_42358560.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Instruments/07_koh/Lieferscheine/KOH-4_FZJ_Elektronik"
-     },
-     {
-      "no": "42358556",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "KOH-4 Newport Spiegelmotor 42358556",
-      "pdfs": [
-       {
-        "type": "delivery note",
-        "label": "KOH-4_Newport_Spiegelmotor_Lieferschein_42358556.pdf",
-        "rel": "Instruments/07_koh/Lieferscheine/KOH-4_FZJ_Elektronik/KOH-4_Newport_Spiegelmotor_Lieferschein_42358556.pdf",
-        "ok": true
-       },
-       {
-        "type": "content",
-        "label": "KOH-8_Newport_PicomountMirrorholder_42358556.pdf",
-        "rel": "Instruments/07_koh/Lieferscheine/KOH-8_FZJ_Laserplatte/KOH-8_Newport_PicomountMirrorholder_42358556.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Instruments/07_koh/Lieferscheine/KOH-4_FZJ_Elektronik"
-     },
-     {
-      "no": "42355121",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "KOH-4 OceanOptics Monochromator 42355121",
-      "pdfs": [
-       {
-        "type": "delivery note",
-        "label": "KOH-4_OceanOptics_Monochromator_Lieferschein_42355121.pdf",
-        "rel": "Instruments/07_koh/Lieferscheine/KOH-4_FZJ_Elektronik/KOH-4_OceanOptics_Monochromator_Lieferschein_42355121.pdf",
         "ok": true
        }
       ],
@@ -15745,6 +15686,7 @@
      }
     ],
     "ref": "Photek GM-300-3",
+    "_subpart": false,
     "orders": [
      {
       "no": "42358563",
@@ -15795,26 +15737,20 @@
       "folder": "Instruments/07_koh/Lieferscheine"
      },
      {
-      "no": "42358556",
+      "no": "42358562",
       "why": "id",
       "delivered": "",
       "manufacturer": "",
-      "description": "KOH-4 Newport Spiegelmotor 42358556",
+      "description": "KOH-3 Setra Drucksensor Farbstoff 42358562",
       "pdfs": [
        {
         "type": "delivery note",
-        "label": "KOH-4_Newport_Spiegelmotor_Lieferschein_42358556.pdf",
-        "rel": "Instruments/07_koh/Lieferscheine/KOH-4_FZJ_Elektronik/KOH-4_Newport_Spiegelmotor_Lieferschein_42358556.pdf",
-        "ok": true
-       },
-       {
-        "type": "content",
-        "label": "KOH-8_Newport_PicomountMirrorholder_42358556.pdf",
-        "rel": "Instruments/07_koh/Lieferscheine/KOH-8_FZJ_Laserplatte/KOH-8_Newport_PicomountMirrorholder_42358556.pdf",
+        "label": "KOH-8_Setra_Drucksensor_Flussrohr_Messzelle_Lieferschein_42358562.pdf",
+        "rel": "Instruments/07_koh/Lieferscheine/KOH-8_FZJ_Laserplatte/KOH-8_Setra_Drucksensor_Flussrohr_Messzelle_Lieferschein_42358562.pdf",
         "ok": true
        }
       ],
-      "folder": "Instruments/07_koh/Lieferscheine/KOH-4_FZJ_Elektronik"
+      "folder": "Instruments/07_koh/Lieferscheine/KOH-3_FZJ_Farbstoffpumpsystem"
      }
     ]
    },
@@ -15833,6 +15769,7 @@
      }
     ],
     "ref": "Photek MCP",
+    "_subpart": true,
     "orders": [
      {
       "no": "42358563",
@@ -15865,44 +15802,6 @@
        }
       ],
       "folder": "Instruments/07_koh/Lieferscheine/KOH-8_FZJ_Laserplatte"
-     },
-     {
-      "no": "42358988",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "KOH-8 KOH-4 Ocean optics Faser 42358988",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "KOH-8_KOH-4_Ocean_optics_Faser_42358988.pdf",
-        "rel": "Instruments/07_koh/Lieferscheine/KOH-8_KOH-4_Ocean_optics_Faser_42358988.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Instruments/07_koh/Lieferscheine"
-     },
-     {
-      "no": "42358556",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "KOH-4 Newport Spiegelmotor 42358556",
-      "pdfs": [
-       {
-        "type": "delivery note",
-        "label": "KOH-4_Newport_Spiegelmotor_Lieferschein_42358556.pdf",
-        "rel": "Instruments/07_koh/Lieferscheine/KOH-4_FZJ_Elektronik/KOH-4_Newport_Spiegelmotor_Lieferschein_42358556.pdf",
-        "ok": true
-       },
-       {
-        "type": "content",
-        "label": "KOH-8_Newport_PicomountMirrorholder_42358556.pdf",
-        "rel": "Instruments/07_koh/Lieferscheine/KOH-8_FZJ_Laserplatte/KOH-8_Newport_PicomountMirrorholder_42358556.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Instruments/07_koh/Lieferscheine/KOH-4_FZJ_Elektronik"
      }
     ]
    },
@@ -15921,6 +15820,7 @@
      }
     ],
     "ref": "Vaisala HMP-110",
+    "_subpart": true,
     "orders": [
      {
       "no": "42358225",
@@ -15933,60 +15833,6 @@
         "type": "delivery note",
         "label": "KOH-8_Vaisala_RHSensor_Lieferschein_42358225.pdf",
         "rel": "Instruments/07_koh/Lieferscheine/KOH-8_FZJ_Laserplatte/KOH-8_Vaisala_RHSensor_Lieferschein_42358225.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Instruments/07_koh/Lieferscheine/KOH-8_FZJ_Laserplatte"
-     },
-     {
-      "no": "42358988",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "KOH-8 KOH-4 Ocean optics Faser 42358988",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "KOH-8_KOH-4_Ocean_optics_Faser_42358988.pdf",
-        "rel": "Instruments/07_koh/Lieferscheine/KOH-8_KOH-4_Ocean_optics_Faser_42358988.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Instruments/07_koh/Lieferscheine"
-     },
-     {
-      "no": "42358556",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "KOH-4 Newport Spiegelmotor 42358556",
-      "pdfs": [
-       {
-        "type": "delivery note",
-        "label": "KOH-4_Newport_Spiegelmotor_Lieferschein_42358556.pdf",
-        "rel": "Instruments/07_koh/Lieferscheine/KOH-4_FZJ_Elektronik/KOH-4_Newport_Spiegelmotor_Lieferschein_42358556.pdf",
-        "ok": true
-       },
-       {
-        "type": "content",
-        "label": "KOH-8_Newport_PicomountMirrorholder_42358556.pdf",
-        "rel": "Instruments/07_koh/Lieferscheine/KOH-8_FZJ_Laserplatte/KOH-8_Newport_PicomountMirrorholder_42358556.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Instruments/07_koh/Lieferscheine/KOH-4_FZJ_Elektronik"
-     },
-     {
-      "no": "42248566",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "42248566 Vacom Spannringe 42248566",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "42248566_Vacom_Spannringe_42248566.pdf",
-        "rel": "Instruments/07_koh/Lieferscheine/KOH-8_FZJ_Laserplatte/42248566_Vacom_Spannringe_42248566.pdf",
         "ok": true
        }
       ],
@@ -16009,76 +15855,23 @@
      }
     ],
     "ref": "Setra 276",
+    "_subpart": true,
     "orders": [
      {
-      "no": "42358988",
+      "no": "42358562",
       "why": "id",
       "delivered": "",
       "manufacturer": "",
-      "description": "KOH-8 KOH-4 Ocean optics Faser 42358988",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "KOH-8_KOH-4_Ocean_optics_Faser_42358988.pdf",
-        "rel": "Instruments/07_koh/Lieferscheine/KOH-8_KOH-4_Ocean_optics_Faser_42358988.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Instruments/07_koh/Lieferscheine"
-     },
-     {
-      "no": "42358556",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "KOH-4 Newport Spiegelmotor 42358556",
+      "description": "KOH-3 Setra Drucksensor Farbstoff 42358562",
       "pdfs": [
        {
         "type": "delivery note",
-        "label": "KOH-4_Newport_Spiegelmotor_Lieferschein_42358556.pdf",
-        "rel": "Instruments/07_koh/Lieferscheine/KOH-4_FZJ_Elektronik/KOH-4_Newport_Spiegelmotor_Lieferschein_42358556.pdf",
-        "ok": true
-       },
-       {
-        "type": "content",
-        "label": "KOH-8_Newport_PicomountMirrorholder_42358556.pdf",
-        "rel": "Instruments/07_koh/Lieferscheine/KOH-8_FZJ_Laserplatte/KOH-8_Newport_PicomountMirrorholder_42358556.pdf",
+        "label": "KOH-8_Setra_Drucksensor_Flussrohr_Messzelle_Lieferschein_42358562.pdf",
+        "rel": "Instruments/07_koh/Lieferscheine/KOH-8_FZJ_Laserplatte/KOH-8_Setra_Drucksensor_Flussrohr_Messzelle_Lieferschein_42358562.pdf",
         "ok": true
        }
       ],
-      "folder": "Instruments/07_koh/Lieferscheine/KOH-4_FZJ_Elektronik"
-     },
-     {
-      "no": "42248566",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "42248566 Vacom Spannringe 42248566",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "42248566_Vacom_Spannringe_42248566.pdf",
-        "rel": "Instruments/07_koh/Lieferscheine/KOH-8_FZJ_Laserplatte/42248566_Vacom_Spannringe_42248566.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Instruments/07_koh/Lieferscheine/KOH-8_FZJ_Laserplatte"
-     },
-     {
-      "no": "KOH-8_BEST_SchlauchBlower_Lieferschein",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "KOH-8 BEST SchlauchBlower",
-      "pdfs": [
-       {
-        "type": "delivery note",
-        "label": "KOH-8_BEST_SchlauchBlower_Lieferschein.pdf",
-        "rel": "Instruments/07_koh/Lieferscheine/KOH-8_FZJ_Laserplatte/KOH-8_BEST_SchlauchBlower_Lieferschein.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Instruments/07_koh/Lieferscheine/KOH-8_FZJ_Laserplatte"
+      "folder": "Instruments/07_koh/Lieferscheine/KOH-3_FZJ_Farbstoffpumpsystem"
      }
     ]
    },
@@ -16097,76 +15890,23 @@
      }
     ],
     "ref": "Setra 730",
+    "_subpart": true,
     "orders": [
      {
-      "no": "42358988",
+      "no": "42358562",
       "why": "id",
       "delivered": "",
       "manufacturer": "",
-      "description": "KOH-8 KOH-4 Ocean optics Faser 42358988",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "KOH-8_KOH-4_Ocean_optics_Faser_42358988.pdf",
-        "rel": "Instruments/07_koh/Lieferscheine/KOH-8_KOH-4_Ocean_optics_Faser_42358988.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Instruments/07_koh/Lieferscheine"
-     },
-     {
-      "no": "42358556",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "KOH-4 Newport Spiegelmotor 42358556",
+      "description": "KOH-3 Setra Drucksensor Farbstoff 42358562",
       "pdfs": [
        {
         "type": "delivery note",
-        "label": "KOH-4_Newport_Spiegelmotor_Lieferschein_42358556.pdf",
-        "rel": "Instruments/07_koh/Lieferscheine/KOH-4_FZJ_Elektronik/KOH-4_Newport_Spiegelmotor_Lieferschein_42358556.pdf",
-        "ok": true
-       },
-       {
-        "type": "content",
-        "label": "KOH-8_Newport_PicomountMirrorholder_42358556.pdf",
-        "rel": "Instruments/07_koh/Lieferscheine/KOH-8_FZJ_Laserplatte/KOH-8_Newport_PicomountMirrorholder_42358556.pdf",
+        "label": "KOH-8_Setra_Drucksensor_Flussrohr_Messzelle_Lieferschein_42358562.pdf",
+        "rel": "Instruments/07_koh/Lieferscheine/KOH-8_FZJ_Laserplatte/KOH-8_Setra_Drucksensor_Flussrohr_Messzelle_Lieferschein_42358562.pdf",
         "ok": true
        }
       ],
-      "folder": "Instruments/07_koh/Lieferscheine/KOH-4_FZJ_Elektronik"
-     },
-     {
-      "no": "42248566",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "42248566 Vacom Spannringe 42248566",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "42248566_Vacom_Spannringe_42248566.pdf",
-        "rel": "Instruments/07_koh/Lieferscheine/KOH-8_FZJ_Laserplatte/42248566_Vacom_Spannringe_42248566.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Instruments/07_koh/Lieferscheine/KOH-8_FZJ_Laserplatte"
-     },
-     {
-      "no": "KOH-8_BEST_SchlauchBlower_Lieferschein",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "KOH-8 BEST SchlauchBlower",
-      "pdfs": [
-       {
-        "type": "delivery note",
-        "label": "KOH-8_BEST_SchlauchBlower_Lieferschein.pdf",
-        "rel": "Instruments/07_koh/Lieferscheine/KOH-8_FZJ_Laserplatte/KOH-8_BEST_SchlauchBlower_Lieferschein.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Instruments/07_koh/Lieferscheine/KOH-8_FZJ_Laserplatte"
+      "folder": "Instruments/07_koh/Lieferscheine/KOH-3_FZJ_Farbstoffpumpsystem"
      }
     ]
    },
@@ -16185,6 +15925,7 @@
      }
     ],
     "ref": "Thorlabs S120VC",
+    "_subpart": true,
     "orders": [
      {
       "no": "42358974",
@@ -16217,44 +15958,6 @@
        }
       ],
       "folder": "Instruments/07_koh/Lieferscheine/KOH-8_FZJ_Laserplatte"
-     },
-     {
-      "no": "42358988",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "KOH-8 KOH-4 Ocean optics Faser 42358988",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "KOH-8_KOH-4_Ocean_optics_Faser_42358988.pdf",
-        "rel": "Instruments/07_koh/Lieferscheine/KOH-8_KOH-4_Ocean_optics_Faser_42358988.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Instruments/07_koh/Lieferscheine"
-     },
-     {
-      "no": "42358556",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "KOH-4 Newport Spiegelmotor 42358556",
-      "pdfs": [
-       {
-        "type": "delivery note",
-        "label": "KOH-4_Newport_Spiegelmotor_Lieferschein_42358556.pdf",
-        "rel": "Instruments/07_koh/Lieferscheine/KOH-4_FZJ_Elektronik/KOH-4_Newport_Spiegelmotor_Lieferschein_42358556.pdf",
-        "ok": true
-       },
-       {
-        "type": "content",
-        "label": "KOH-8_Newport_PicomountMirrorholder_42358556.pdf",
-        "rel": "Instruments/07_koh/Lieferscheine/KOH-8_FZJ_Laserplatte/KOH-8_Newport_PicomountMirrorholder_42358556.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Instruments/07_koh/Lieferscheine/KOH-4_FZJ_Elektronik"
      }
     ]
    },
@@ -16273,6 +15976,7 @@
      }
     ],
     "ref": "Vacom FX40K25-304",
+    "_subpart": true,
     "orders": [
      {
       "no": "42248566",
@@ -16300,6 +16004,7 @@
     "ds_status": "none",
     "ds_files": [],
     "ref": "MS3102A-10SL-3P",
+    "_subpart": true,
     "orders": [
      {
       "no": "PR1064308_6000081476",
@@ -16312,12 +16017,6 @@
         "type": "delivery note",
         "label": "PR1064308_6000081476_Lieferschein.pdf",
         "rel": "Offers_Orders/00_general/Kleinteile_Stecker_etc/PR1064308_6000081476_Lieferschein.pdf",
-        "ok": true
-       },
-       {
-        "type": "delivery note",
-        "label": "PR1064308_6000081476_Lieferschein_2.pdf",
-        "rel": "Offers_Orders/00_general/Kleinteile_Stecker_etc/PR1064308_6000081476_Lieferschein_2.pdf",
         "ok": true
        }
       ],
@@ -16346,12 +16045,6 @@
         "type": "order copy",
         "label": "42395123_Bestellkopie.pdf",
         "rel": "Offers_Orders/00_general/Kleinteile_Stecker_etc/42395123_Bestellkopie.pdf",
-        "ok": true
-       },
-       {
-        "type": "order copy",
-        "label": "42395123_Bestellkopie_2.pdf",
-        "rel": "Offers_Orders/00_general/Spannungsstecker/42395123_Bestellkopie_2.pdf",
         "ok": true
        },
        {
@@ -16418,39 +16111,8 @@
      }
     ],
     "ref": "Lemo ERA.0S.304.CLL",
+    "_subpart": true,
     "orders": [
-     {
-      "no": "42359935",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "KOH-100 Leybold Pumpe 42359935",
-      "pdfs": [
-       {
-        "type": "delivery note",
-        "label": "KOH-100_Leybold_Pumpe_Lieferschein_42359935.pdf",
-        "rel": "Instruments/07_koh/Lieferscheine/KOH-100_Leybold_Pumpe/KOH-100_Leybold_Pumpe_Lieferschein_42359935.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Instruments/07_koh/Lieferscheine/KOH-100_Leybold_Pumpe"
-     },
-     {
-      "no": "KOH-100_Materialise_NV_3D_Druck_Pumpenabdeckung_CoC",
-      "why": "id",
-      "delivered": "",
-      "manufacturer": "",
-      "description": "KOH-100 Materialise NV 3D Druck Pumpenabdeckung CoC",
-      "pdfs": [
-       {
-        "type": "content",
-        "label": "KOH-100_Materialise_NV_3D_Druck_Pumpenabdeckung_CoC.pdf",
-        "rel": "Instruments/07_koh/Lieferscheine/KOH-100_Leybold_Pumpe/KOH-100_Materialise_NV_3D_Druck_Pumpenabdeckung_CoC.pdf",
-        "ok": true
-       }
-      ],
-      "folder": "Instruments/07_koh/Lieferscheine/KOH-100_Leybold_Pumpe"
-     },
      {
       "no": "6100052440",
       "why": "product",
@@ -16490,6 +16152,7 @@
      }
     ],
     "ref": "SS-10M0-61",
+    "_subpart": true,
     "orders": [
      {
       "no": "42359004",
@@ -16562,6 +16225,7 @@
      }
     ],
     "ref": "Neutrik etherCON TOP airtight Einbaubuchse NE8FDPS-TOP",
+    "_subpart": true,
     "orders": [
      {
       "no": "PR1064954_6000081478",
@@ -16770,12 +16434,6 @@
       "ok": true
      },
      {
-      "type": "order copy",
-      "label": "42395123_Bestellkopie_2.pdf",
-      "rel": "Offers_Orders/00_general/Spannungsstecker/42395123_Bestellkopie_2.pdf",
-      "ok": true
-     },
-     {
       "type": "delivery note",
       "label": "42395123_Lieferschein.pdf",
       "rel": "Offers_Orders/00_general/Spannungsstecker/42395123_Lieferschein.pdf",
@@ -16860,12 +16518,6 @@
       "type": "delivery note",
       "label": "PR1064308_6000081476_Lieferschein.pdf",
       "rel": "Offers_Orders/00_general/Kleinteile_Stecker_etc/PR1064308_6000081476_Lieferschein.pdf",
-      "ok": true
-     },
-     {
-      "type": "delivery note",
-      "label": "PR1064308_6000081476_Lieferschein_2.pdf",
-      "rel": "Offers_Orders/00_general/Kleinteile_Stecker_etc/PR1064308_6000081476_Lieferschein_2.pdf",
       "ok": true
      }
     ],
@@ -17072,12 +16724,7 @@
     "linked": [
      "koH:KOH-8",
      "koH:KOH-4",
-     "koH:KOH-8",
-     "koH:KOH-8 · Photonendetektor",
-     "koH:KOH-8 · RH-Sensor",
-     "koH:KOH-8 · Drucksensor Flussrohr",
-     "koH:KOH-8 · Drucksensor Messzelle",
-     "koH:KOH-8 · Leistungsmesskopf"
+     "koH:KOH-8"
     ],
     "text": "Lieferscheine KOH-8 KOH-4 Ocean optics Faser 42358988 KOH-8_KOH-4_Ocean_optics_Faser_42358988.pdf"
    },
@@ -17171,9 +16818,7 @@
      "KOH-100"
     ],
     "linked": [
-     "koH:KOH-100",
-     "koH:KOH-100 · Rack-Ventilatoren",
-     "koH:KOH-Rack (Rückseite) · KOH-100 Pumpensteuerung"
+     "koH:KOH-100"
     ],
     "text": "KOH-100_Leybold_Pumpe KOH-100 Leybold Pumpe 42359935 KOH-100_Leybold_Pumpe_Lieferschein_42359935.pdf"
    },
@@ -17197,9 +16842,7 @@
      "KOH-100"
     ],
     "linked": [
-     "koH:KOH-100",
-     "koH:KOH-100 · Rack-Ventilatoren",
-     "koH:KOH-Rack (Rückseite) · KOH-100 Pumpensteuerung"
+     "koH:KOH-100"
     ],
     "text": "KOH-100_Leybold_Pumpe KOH-100 Materialise NV 3D Druck Pumpenabdeckung CoC KOH-100_Materialise_NV_3D_Druck_Pumpenabdeckung_CoC.pdf"
    },
@@ -17297,8 +16940,7 @@
     ],
     "linked": [
      "koH:KOH-3",
-     "koH:KOH-3",
-     "koH:KOH-3 · Drucksensor Farbstoff"
+     "koH:KOH-3"
     ],
     "text": "KOH-3_FZJ_Farbstoffpumpsystem KOH-3 Axflow Farbstoffpumpe 42358564 KOH-3_Axflow_Farbstoffpumpe_Lieferschein_42358564.pdf"
    },
@@ -17316,19 +16958,28 @@
       "label": "KOH-3_Setra_Drucksensor_Farbstoff_Lieferschein_42358562.pdf",
       "rel": "Instruments/07_koh/Lieferscheine/KOH-3_FZJ_Farbstoffpumpsystem/KOH-3_Setra_Drucksensor_Farbstoff_Lieferschein_42358562.pdf",
       "ok": true
+     },
+     {
+      "type": "delivery note",
+      "label": "KOH-8_Setra_Drucksensor_Flussrohr_Messzelle_Lieferschein_42358562.pdf",
+      "rel": "Instruments/07_koh/Lieferscheine/KOH-8_FZJ_Laserplatte/KOH-8_Setra_Drucksensor_Flussrohr_Messzelle_Lieferschein_42358562.pdf",
+      "ok": true
      }
     ],
     "comp_ids": [
-     "KOH-3"
+     "KOH-3",
+     "KOH-8"
     ],
     "linked": [
      "koH:KOH-3",
+     "koH:KOH-8",
      "koH:KOH-3",
      "koH:KOH-3 · Drucksensor Farbstoff",
+     "koH:KOH-8",
      "koH:KOH-8 · Drucksensor Flussrohr",
      "koH:KOH-8 · Drucksensor Messzelle"
     ],
-    "text": "KOH-3_FZJ_Farbstoffpumpsystem KOH-3 Setra Drucksensor Farbstoff 42358562 KOH-3_Setra_Drucksensor_Farbstoff_Lieferschein_42358562.pdf"
+    "text": "KOH-3_FZJ_Farbstoffpumpsystem KOH-3 Setra Drucksensor Farbstoff 42358562 KOH-3_Setra_Drucksensor_Farbstoff_Lieferschein_42358562.pdf KOH-8_Setra_Drucksensor_Flussrohr_Messzelle_Lieferschein_42358562.pdf"
    },
    {
     "no": "42366996",
@@ -17352,7 +17003,6 @@
     "linked": [
      "koH:KOH-3",
      "koH:KOH-3",
-     "koH:KOH-3 · Drucksensor Farbstoff",
      "koH:KOH-Rack (Rückseite) · Swagelok- Schottverschraubung"
     ],
     "text": "KOH-3_FZJ_Farbstoffpumpsystem KOH-3 Swagelok Kipphebelventil 42366996 KOH-3_Swagelok_Kipphebelventil_42366996.pdf"
@@ -17379,7 +17029,6 @@
     "linked": [
      "koH:KOH-3",
      "koH:KOH-3",
-     "koH:KOH-3 · Drucksensor Farbstoff",
      "koH:KOH-Rack (Rückseite) · Swagelok- Schottverschraubung"
     ],
     "text": "KOH-3_FZJ_Farbstoffpumpsystem KOH-3 Swagelok Schnellkupplungen 42381718 KOH-3_Swagelok_Schnellkupplungen_42381718.pdf"
@@ -17415,13 +17064,7 @@
      "koH:KOH-8",
      "koH:KOH-4",
      "koH:KOH-4 · Spiegelmotor",
-     "koH:KOH-4 · Temperaturregler",
-     "koH:KOH-8",
-     "koH:KOH-8 · Photonendetektor",
-     "koH:KOH-8 · RH-Sensor",
-     "koH:KOH-8 · Drucksensor Flussrohr",
-     "koH:KOH-8 · Drucksensor Messzelle",
-     "koH:KOH-8 · Leistungsmesskopf"
+     "koH:KOH-8"
     ],
     "text": "KOH-4_FZJ_Elektronik KOH-4 Newport Spiegelmotor 42358556 KOH-4_Newport_Spiegelmotor_Lieferschein_42358556.pdf KOH-8_Newport_PicomountMirrorholder_42358556.pdf"
    },
@@ -17446,9 +17089,7 @@
     ],
     "linked": [
      "koH:KOH-4",
-     "koH:KOH-4",
-     "koH:KOH-4 · Spiegelmotor",
-     "koH:KOH-4 · Temperaturregler"
+     "koH:KOH-4"
     ],
     "text": "KOH-4_FZJ_Elektronik KOH-4 OceanOptics Monochromator 42355121 KOH-4_OceanOptics_Monochromator_Lieferschein_42355121.pdf"
    },
@@ -17474,7 +17115,6 @@
     "linked": [
      "koH:KOH-4",
      "koH:KOH-4",
-     "koH:KOH-4 · Spiegelmotor",
      "koH:KOH-4 · Temperaturregler"
     ],
     "text": "KOH-4_FZJ_Elektronik KOH-4 Omega Temperaturregler 42358560 KOH-4_Omega_Temperaturregler_Lieferschein_42358560.pdf"
@@ -17574,11 +17214,6 @@
     "linked": [
      "koH:KOH-8",
      "koH:KOH-8",
-     "koH:KOH-8 · Photonendetektor",
-     "koH:KOH-8 · RH-Sensor",
-     "koH:KOH-8 · Drucksensor Flussrohr",
-     "koH:KOH-8 · Drucksensor Messzelle",
-     "koH:KOH-8 · Leistungsmesskopf",
      "koH:KOH-Rack (Rückseite) · Edelstahlwellschlauch"
     ],
     "text": "KOH-8_FZJ_Laserplatte 42248566 Vacom Spannringe 42248566 42248566_Vacom_Spannringe_42248566.pdf"
@@ -17604,12 +17239,7 @@
     ],
     "linked": [
      "koH:KOH-8",
-     "koH:KOH-8",
-     "koH:KOH-8 · Photonendetektor",
-     "koH:KOH-8 · RH-Sensor",
-     "koH:KOH-8 · Drucksensor Flussrohr",
-     "koH:KOH-8 · Drucksensor Messzelle",
-     "koH:KOH-8 · Leistungsmesskopf"
+     "koH:KOH-8"
     ],
     "text": "KOH-8_FZJ_Laserplatte KOH-8 BEST SchlauchBlower KOH-8_BEST_SchlauchBlower_Lieferschein.pdf"
    },
@@ -17635,11 +17265,7 @@
     "linked": [
      "koH:KOH-8",
      "koH:KOH-8",
-     "koH:KOH-8 · Photonendetektor",
-     "koH:KOH-8 · RH-Sensor",
-     "koH:KOH-8 · Drucksensor Flussrohr",
-     "koH:KOH-8 · Drucksensor Messzelle",
-     "koH:KOH-8 · Leistungsmesskopf"
+     "koH:KOH-8 · Photonendetektor"
     ],
     "text": "KOH-8_FZJ_Laserplatte KOH-8 Photek Gatingmodul 42358563 KOH-8_Photek_Gatingmodul_Lieferschein_42358563.pdf"
    },
@@ -17665,11 +17291,7 @@
     "linked": [
      "koH:KOH-8",
      "koH:KOH-8",
-     "koH:KOH-8 · Photonendetektor",
-     "koH:KOH-8 · RH-Sensor",
-     "koH:KOH-8 · Drucksensor Flussrohr",
-     "koH:KOH-8 · Drucksensor Messzelle",
-     "koH:KOH-8 · Leistungsmesskopf"
+     "koH:KOH-8 · Photonendetektor"
     ],
     "text": "KOH-8_FZJ_Laserplatte KOH-8 Photek Photonendetektor 41858699 KOH-8_Photek_Photonendetektor_41858699.pdf"
    },
@@ -17695,10 +17317,6 @@
     "linked": [
      "koH:KOH-8",
      "koH:KOH-8",
-     "koH:KOH-8 · Photonendetektor",
-     "koH:KOH-8 · RH-Sensor",
-     "koH:KOH-8 · Drucksensor Flussrohr",
-     "koH:KOH-8 · Drucksensor Messzelle",
      "koH:KOH-8 · Leistungsmesskopf"
     ],
     "text": "KOH-8_FZJ_Laserplatte KOH-8 Thorlabs Powermeter und Adapter 42358974 KOH-8_Thorlabs_Powermeter_und_Adapter_42358974.pdf"
@@ -17725,10 +17343,6 @@
     "linked": [
      "koH:KOH-8",
      "koH:KOH-8",
-     "koH:KOH-8 · Photonendetektor",
-     "koH:KOH-8 · RH-Sensor",
-     "koH:KOH-8 · Drucksensor Flussrohr",
-     "koH:KOH-8 · Drucksensor Messzelle",
      "koH:KOH-8 · Leistungsmesskopf"
     ],
     "text": "KOH-8_FZJ_Laserplatte KOH-8 Thorlabs tubes and mirror 42389458 6100031595 6100025965 42306308 42205737 42151919 KOH-8_Thorlabs_tubes_and_mirror_42389458_6100031595_6100025965_42306308_42205737_42151919.pdf"
@@ -17756,12 +17370,7 @@
      "koH:KOH-2",
      "koH:KOH-5",
      "koH:KOH-8",
-     "koH:KOH-8",
-     "koH:KOH-8 · Photonendetektor",
-     "koH:KOH-8 · RH-Sensor",
-     "koH:KOH-8 · Drucksensor Flussrohr",
-     "koH:KOH-8 · Drucksensor Messzelle",
-     "koH:KOH-8 · Leistungsmesskopf"
+     "koH:KOH-8"
     ],
     "text": "KOH-8_FZJ_Laserplatte KOH-8 Ultra-100 Laser LaserHead 41861341 KOH-8_Ultra-100_Laser_LaserHead_Lieferschein_41861341.pdf"
    },
@@ -17787,11 +17396,7 @@
     "linked": [
      "koH:KOH-8",
      "koH:KOH-8",
-     "koH:KOH-8 · Photonendetektor",
-     "koH:KOH-8 · RH-Sensor",
-     "koH:KOH-8 · Drucksensor Flussrohr",
-     "koH:KOH-8 · Drucksensor Messzelle",
-     "koH:KOH-8 · Leistungsmesskopf"
+     "koH:KOH-8 · RH-Sensor"
     ],
     "text": "KOH-8_FZJ_Laserplatte KOH-8 Vaisala RHSensor 42358225 KOH-8_Vaisala_RHSensor_Lieferschein_42358225.pdf"
    }
@@ -18009,6 +17614,7 @@
      "delivered": "2026-02-03",
      "desc": "reichelt Sicherungshalter für 5 x 20 mm, 250 V, 10 A, schwarz Schurter 313901 E3600803"
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1083919_6100062589",
@@ -18053,6 +17659,7 @@
     "ds_files": [],
     "ref": "\".../datasheets/HAGER LS-SChalter/MBN106.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -18064,6 +17671,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -18086,6 +17694,7 @@
      "delivered": "2026-05-26",
      "desc": "mouser 654-MS3102A-10SL-4S 5912-LZ32-4 FN2080-16-06 E3600803"
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "42403572",
@@ -18167,6 +17776,7 @@
     ],
     "ref": "\"…/datasheets/KONTRON PiXtend V2 -S/PiXtend_V2-S-Pi_4-Factsheet_DE.pdf",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "42371396",
@@ -18214,6 +17824,7 @@
     ],
     "ref": "\"…/datasheets/JB HYPERSPECTRAL/electrical_setup_draft.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "2024049",
@@ -18249,6 +17860,7 @@
     ],
     "ref": "\"...\\datasheets\\JB HYPERSPECTRAL\\JB cosinusdiffusor\\cosinus-rezeptor.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "42384357",
@@ -18296,6 +17908,7 @@
     ],
     "ref": "\".../datasheets/Powersupplies/WEIDMUELLER/2001800000_PRO_DCDC_120W_24V_5A_de.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -18314,6 +17927,7 @@
     ],
     "ref": "\".../datasheets/Powersupplies/MEANWELL/DDR-60G-12_24.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -18332,6 +17946,7 @@
     ],
     "ref": "\".../datasheets/Powersupplies/MEANWELL/DDR-60G-12_24.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -18350,6 +17965,7 @@
     ],
     "ref": "\".../datasheets/Powersupplies/DPS USB-C/DPS-USB-DC-PD.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "260101",
@@ -18385,6 +18001,7 @@
     ],
     "ref": "\".../datasheets/_Cameras/GOPRO MAX/GoPro_Max_Info.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -18403,6 +18020,7 @@
     ],
     "ref": "\"...\\datasheets\\NANEOS partector_2_pro\\partector2_flyer.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "Leihgabe",
@@ -18438,6 +18056,7 @@
     ],
     "ref": "\"...\\datasheets\\ALPHASENSE OPC-N3\\OPC-N3.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -18456,6 +18075,7 @@
     ],
     "ref": "\"...\\datasheets\\ALPHASENSE OPC-N3\\SPI Connector cable for OPC-N3 _ OPC-R2.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "6100052440",
@@ -18501,6 +18121,7 @@
      "delivered": "2024-08-05",
      "desc": "ariba / reichelt TELTONIKA TSW101 Switch, 5-Port, Gigabit Ethernet, PoE+ E3600803"
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "PR667006",
@@ -18536,6 +18157,7 @@
     ],
     "ref": "\"...\\datasheets\\_Cameras\\FLIR\\A70sc 95\\A50-A70-RDK-Datasheet-DE.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "42358753",
@@ -18589,6 +18211,7 @@
     ],
     "ref": "\"...\\datasheets\\_Cameras\\MICASENSE RedEdge-P\\RedEdge-P-Guide-Dec2021.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "42358870",
@@ -18642,6 +18265,7 @@
     ],
     "ref": "RedEdge-P-Guide-Dec2021.pdf",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "42358870",
@@ -18695,6 +18319,7 @@
     ],
     "ref": "\"...\\datasheets\\_Cameras\\MICASENSE RedEdge-P\\RedEdge-P and Altum-PT user interface board.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "42358870",
@@ -18748,6 +18373,7 @@
     ],
     "ref": "\".../datasheets/GIMBAL/GREMSY Gimbal/gremsy-t3v3-manual.pdf",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "42380929",
@@ -18794,6 +18420,7 @@
     "ds_files": [],
     "ref": "nicht vorhanden",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -18812,6 +18439,7 @@
     ],
     "ref": "\"...\\datasheets\\GIMBAL\\THORLABS SMA Fiber\\HASMA-AutoCADPDF.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1111958_6100065521",
@@ -18863,6 +18491,7 @@
     ],
     "ref": "\"...\\datasheets\\NEUTRIK NE8FDPU-TOP\\ne8fdpu-top-2.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -18881,6 +18510,7 @@
     ],
     "ref": "\"...\\datasheets\\EBM PAPST Luefter\\DC-Axialventilator-8314NHL-GER.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1154447_6100069850",
@@ -18918,6 +18548,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -18929,6 +18560,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -18951,6 +18583,7 @@
      "delivered": "2025-11-20",
      "desc": "RS-Components / Reichelt WAGO 788-304 (HBX-K1 - HBX-k3) TDK Lambda (MIRo-Netzteil für Signal Caution) EXSYS EX-1163HMS ("
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1041031_6100058243",
@@ -18986,6 +18619,7 @@
     ],
     "ref": "\"...\\datasheets\\AMPHENOL\\MIL_5015-3474748.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1064308_6000081476",
@@ -18998,12 +18632,6 @@
         "type": "delivery note",
         "label": "PR1064308_6000081476_Lieferschein.pdf",
         "rel": "Offers_Orders/00_general/Kleinteile_Stecker_etc/PR1064308_6000081476_Lieferschein.pdf",
-        "ok": true
-       },
-       {
-        "type": "delivery note",
-        "label": "PR1064308_6000081476_Lieferschein_2.pdf",
-        "rel": "Offers_Orders/00_general/Kleinteile_Stecker_etc/PR1064308_6000081476_Lieferschein_2.pdf",
         "ok": true
        }
       ],
@@ -19093,6 +18721,7 @@
      "delivered": "2025-11-20",
      "desc": "RS-Components / Reichelt WAGO 788-304 (HBX-K1 - HBX-k3) TDK Lambda (MIRo-Netzteil für Signal Caution) EXSYS EX-1163HMS ("
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "PR1041031_6100058243",
@@ -19132,6 +18761,7 @@
      "delivered": "2025-07-30",
      "desc": "distrelec Signal Construct SMZ1089 SMZ1089 TeileNr. 471006268143 8x E3600803"
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "6100050475",
@@ -19187,6 +18817,7 @@
      "delivered": "2026-02-13",
      "desc": "Ariba diverse Anbieter nVent RAYCHEM Kantenschutz, , Polyolefin, Schwarz, B. 0.9mm, L. 1.2m 0000126490 (RS Components Gm"
     },
+    "_subpart": false,
     "orders": [
      {
       "no": "6100050475",
@@ -19275,6 +18906,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -19293,6 +18925,7 @@
     ],
     "ref": "\".../datasheets/WEIDMUELLER Reihenklemme/1521740000_de.pdf\"",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -19304,6 +18937,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": []
    },
    {
@@ -19315,6 +18949,7 @@
     "ds_files": [],
     "ref": "\"...\\datasheets\\ICOTEC\\45728_QVT-CLICK-20.PDF\"",
     "order": null,
+    "_subpart": false,
     "orders": [
      {
       "no": "42396745",
@@ -19361,6 +18996,7 @@
     "ds_files": [],
     "ref": "",
     "order": null,
+    "_subpart": false,
     "orders": []
    }
   ],
@@ -19582,12 +19218,6 @@
       "type": "delivery note",
       "label": "PR1064308_6000081476_Lieferschein.pdf",
       "rel": "Offers_Orders/00_general/Kleinteile_Stecker_etc/PR1064308_6000081476_Lieferschein.pdf",
-      "ok": true
-     },
-     {
-      "type": "delivery note",
-      "label": "PR1064308_6000081476_Lieferschein_2.pdf",
-      "rel": "Offers_Orders/00_general/Kleinteile_Stecker_etc/PR1064308_6000081476_Lieferschein_2.pdf",
       "ok": true
      }
     ],
@@ -20971,6 +20601,12 @@
      },
      {
       "type": "content",
+      "label": "20983_118291_Seitenwand.pdf",
+      "rel": "Offers_Orders/Zeppelin shipments/2026/20983_118291_Seitenwand.pdf",
+      "ok": true
+     },
+     {
+      "type": "content",
       "label": "20983_1322_Stehbolzen_Sechskant-Schraube_Anklebe.pdf",
       "rel": "Offers_Orders/Zeppelin shipments/2026/20983_1322_Stehbolzen_Sechskant-Schraube_Anklebe.pdf",
       "ok": true
@@ -22191,12 +21827,6 @@
       "ok": true
      },
      {
-      "type": "order copy",
-      "label": "42395123_Bestellkopie_2.pdf",
-      "rel": "Offers_Orders/00_general/Spannungsstecker/42395123_Bestellkopie_2.pdf",
-      "ok": true
-     },
-     {
       "type": "delivery note",
       "label": "42395123_Lieferschein.pdf",
       "rel": "Offers_Orders/00_general/Spannungsstecker/42395123_Lieferschein.pdf",
@@ -22321,12 +21951,6 @@
       "type": "delivery note",
       "label": "PR1064308_6000081476_Lieferschein.pdf",
       "rel": "Offers_Orders/00_general/Kleinteile_Stecker_etc/PR1064308_6000081476_Lieferschein.pdf",
-      "ok": true
-     },
-     {
-      "type": "delivery note",
-      "label": "PR1064308_6000081476_Lieferschein_2.pdf",
-      "rel": "Offers_Orders/00_general/Kleinteile_Stecker_etc/PR1064308_6000081476_Lieferschein_2.pdf",
       "ok": true
      }
     ],
@@ -22475,12 +22099,6 @@
       "type": "order copy",
       "label": "42363395_Bestellkopie.pdf",
       "rel": "Offers_Orders/00_general/MERZ Hauptschalter/42363395_Bestellkopie.pdf",
-      "ok": true
-     },
-     {
-      "type": "order copy",
-      "label": "42363395_Bestellkopie_2.pdf",
-      "rel": "Offers_Orders/00_general/MERZ Hauptschalter/42363395_Bestellkopie_2.pdf",
       "ok": true
      },
      {
@@ -23507,12 +23125,6 @@
       "label": "PR916014_6100047894 (RS) 2.pdf",
       "rel": "Offers_Orders/01_MIRO/2025/PR916014_6100047894 (RS) 2.pdf",
       "ok": true
-     },
-     {
-      "type": "content",
-      "label": "PR916014_6100047894 (RS).pdf",
-      "rel": "Offers_Orders/01_MIRO/2025/PR916014_6100047894 (RS).pdf",
-      "ok": true
      }
     ],
     "comp_ids": [],
@@ -23538,12 +23150,6 @@
       "type": "order copy",
       "label": "42368923_Bestellkopie.pdf",
       "rel": "Offers_Orders/02_1_GC-Sampler/42368923_Bestellkopie.pdf",
-      "ok": true
-     },
-     {
-      "type": "order copy",
-      "label": "42368923_Bestellkopie2.pdf",
-      "rel": "Offers_Orders/02_1_GC-Sampler/42368923_Bestellkopie2.pdf",
       "ok": true
      },
      {
@@ -23842,12 +23448,6 @@
       "type": "order copy",
       "label": "42397201_Bestellkopie.pdf",
       "rel": "Offers_Orders/02_1_GC-Sampler/USB extension/42397201_Bestellkopie.pdf",
-      "ok": true
-     },
-     {
-      "type": "order copy",
-      "label": "42397201_Bestellkopie_2.pdf",
-      "rel": "Offers_Orders/02_1_GC-Sampler/USB extension/42397201_Bestellkopie_2.pdf",
       "ok": true
      },
      {
@@ -24181,12 +23781,6 @@
       "type": "order copy",
       "label": "42385970_Bestellkopie.pdf",
       "rel": "Offers_Orders/02_MR_VOCUS_1/winkler Heizung/42385970_Bestellkopie.pdf",
-      "ok": true
-     },
-     {
-      "type": "order copy",
-      "label": "42385970_Bestellkopie_2.pdf",
-      "rel": "Offers_Orders/02_MR_VOCUS_1/winkler Heizung/42385970_Bestellkopie_2.pdf",
       "ok": true
      },
      {
@@ -25211,12 +24805,6 @@
       "label": "PR1073213_6100061533_Lieferschein_FILS_Schalter.pdf",
       "rel": "Offers_Orders/02_MR_VOCUS_2/MRV2-3-Einschub/Siemens FILS/PR1073213_6100061533_Lieferschein_FILS_Schalter.pdf",
       "ok": true
-     },
-     {
-      "type": "delivery note",
-      "label": "PR1073213_6100061533_Lieferschein_FILS_Schalter_2.pdf",
-      "rel": "Offers_Orders/02_MR_VOCUS_2/MRV2-3-Einschub/Siemens FILS/PR1073213_6100061533_Lieferschein_FILS_Schalter_2.pdf",
-      "ok": true
      }
     ],
     "comp_ids": [],
@@ -25348,12 +24936,6 @@
       "type": "order copy",
       "label": "42355544_Bestellkopie.pdf",
       "rel": "Offers_Orders/02_MR_VOCUS_2/VACUUBRAND MD4CNT/42355544_Bestellkopie.pdf",
-      "ok": true
-     },
-     {
-      "type": "order copy",
-      "label": "42355544_Bestellkopie_2.pdf",
-      "rel": "Offers_Orders/02_MR_VOCUS_2/VACUUBRAND MD4CNT/42355544_Bestellkopie_2.pdf",
       "ok": true
      },
      {
@@ -26788,12 +26370,6 @@
       "ok": true
      },
      {
-      "type": "offer",
-      "label": "42358403_Angebot_2.pdf",
-      "rel": "Offers_Orders/USV/42358403_Angebot_2.pdf",
-      "ok": true
-     },
-     {
       "type": "order copy",
       "label": "42358403_Bestellkopie.pdf",
       "rel": "Offers_Orders/USV/42358403_Bestellkopie.pdf",
@@ -26934,6 +26510,12 @@
       "type": "content",
       "label": "20983_118203_Klemmschelle.pdf",
       "rel": "Offers_Orders/Zeppelin shipments/2026/20983_118203_Klemmschelle.pdf",
+      "ok": true
+     },
+     {
+      "type": "content",
+      "label": "20983_118291_Seitenwand.pdf",
+      "rel": "Offers_Orders/Zeppelin shipments/2026/20983_118291_Seitenwand.pdf",
       "ok": true
      },
      {
@@ -27271,12 +26853,7 @@
     "linked": [
      "koH:KOH-8",
      "koH:KOH-4",
-     "koH:KOH-8",
-     "koH:KOH-8 · Photonendetektor",
-     "koH:KOH-8 · RH-Sensor",
-     "koH:KOH-8 · Drucksensor Flussrohr",
-     "koH:KOH-8 · Drucksensor Messzelle",
-     "koH:KOH-8 · Leistungsmesskopf"
+     "koH:KOH-8"
     ],
     "text": "Lieferscheine KOH-8 KOH-4 Ocean optics Faser 42358988 KOH-8_KOH-4_Ocean_optics_Faser_42358988.pdf"
    },
@@ -27370,9 +26947,7 @@
      "KOH-100"
     ],
     "linked": [
-     "koH:KOH-100",
-     "koH:KOH-100 · Rack-Ventilatoren",
-     "koH:KOH-Rack (Rückseite) · KOH-100 Pumpensteuerung"
+     "koH:KOH-100"
     ],
     "text": "KOH-100_Leybold_Pumpe KOH-100 Leybold Pumpe 42359935 KOH-100_Leybold_Pumpe_Lieferschein_42359935.pdf"
    },
@@ -27396,9 +26971,7 @@
      "KOH-100"
     ],
     "linked": [
-     "koH:KOH-100",
-     "koH:KOH-100 · Rack-Ventilatoren",
-     "koH:KOH-Rack (Rückseite) · KOH-100 Pumpensteuerung"
+     "koH:KOH-100"
     ],
     "text": "KOH-100_Leybold_Pumpe KOH-100 Materialise NV 3D Druck Pumpenabdeckung CoC KOH-100_Materialise_NV_3D_Druck_Pumpenabdeckung_CoC.pdf"
    },
@@ -27496,8 +27069,7 @@
     ],
     "linked": [
      "koH:KOH-3",
-     "koH:KOH-3",
-     "koH:KOH-3 · Drucksensor Farbstoff"
+     "koH:KOH-3"
     ],
     "text": "KOH-3_FZJ_Farbstoffpumpsystem KOH-3 Axflow Farbstoffpumpe 42358564 KOH-3_Axflow_Farbstoffpumpe_Lieferschein_42358564.pdf"
    },
@@ -27515,19 +27087,28 @@
       "label": "KOH-3_Setra_Drucksensor_Farbstoff_Lieferschein_42358562.pdf",
       "rel": "Instruments/07_koh/Lieferscheine/KOH-3_FZJ_Farbstoffpumpsystem/KOH-3_Setra_Drucksensor_Farbstoff_Lieferschein_42358562.pdf",
       "ok": true
+     },
+     {
+      "type": "delivery note",
+      "label": "KOH-8_Setra_Drucksensor_Flussrohr_Messzelle_Lieferschein_42358562.pdf",
+      "rel": "Instruments/07_koh/Lieferscheine/KOH-8_FZJ_Laserplatte/KOH-8_Setra_Drucksensor_Flussrohr_Messzelle_Lieferschein_42358562.pdf",
+      "ok": true
      }
     ],
     "comp_ids": [
-     "KOH-3"
+     "KOH-3",
+     "KOH-8"
     ],
     "linked": [
      "koH:KOH-3",
+     "koH:KOH-8",
      "koH:KOH-3",
      "koH:KOH-3 · Drucksensor Farbstoff",
+     "koH:KOH-8",
      "koH:KOH-8 · Drucksensor Flussrohr",
      "koH:KOH-8 · Drucksensor Messzelle"
     ],
-    "text": "KOH-3_FZJ_Farbstoffpumpsystem KOH-3 Setra Drucksensor Farbstoff 42358562 KOH-3_Setra_Drucksensor_Farbstoff_Lieferschein_42358562.pdf"
+    "text": "KOH-3_FZJ_Farbstoffpumpsystem KOH-3 Setra Drucksensor Farbstoff 42358562 KOH-3_Setra_Drucksensor_Farbstoff_Lieferschein_42358562.pdf KOH-8_Setra_Drucksensor_Flussrohr_Messzelle_Lieferschein_42358562.pdf"
    },
    {
     "no": "42366996",
@@ -27551,7 +27132,6 @@
     "linked": [
      "koH:KOH-3",
      "koH:KOH-3",
-     "koH:KOH-3 · Drucksensor Farbstoff",
      "koH:KOH-Rack (Rückseite) · Swagelok- Schottverschraubung"
     ],
     "text": "KOH-3_FZJ_Farbstoffpumpsystem KOH-3 Swagelok Kipphebelventil 42366996 KOH-3_Swagelok_Kipphebelventil_42366996.pdf"
@@ -27578,7 +27158,6 @@
     "linked": [
      "koH:KOH-3",
      "koH:KOH-3",
-     "koH:KOH-3 · Drucksensor Farbstoff",
      "koH:KOH-Rack (Rückseite) · Swagelok- Schottverschraubung"
     ],
     "text": "KOH-3_FZJ_Farbstoffpumpsystem KOH-3 Swagelok Schnellkupplungen 42381718 KOH-3_Swagelok_Schnellkupplungen_42381718.pdf"
@@ -27614,13 +27193,7 @@
      "koH:KOH-8",
      "koH:KOH-4",
      "koH:KOH-4 · Spiegelmotor",
-     "koH:KOH-4 · Temperaturregler",
-     "koH:KOH-8",
-     "koH:KOH-8 · Photonendetektor",
-     "koH:KOH-8 · RH-Sensor",
-     "koH:KOH-8 · Drucksensor Flussrohr",
-     "koH:KOH-8 · Drucksensor Messzelle",
-     "koH:KOH-8 · Leistungsmesskopf"
+     "koH:KOH-8"
     ],
     "text": "KOH-4_FZJ_Elektronik KOH-4 Newport Spiegelmotor 42358556 KOH-4_Newport_Spiegelmotor_Lieferschein_42358556.pdf KOH-8_Newport_PicomountMirrorholder_42358556.pdf"
    },
@@ -27645,9 +27218,7 @@
     ],
     "linked": [
      "koH:KOH-4",
-     "koH:KOH-4",
-     "koH:KOH-4 · Spiegelmotor",
-     "koH:KOH-4 · Temperaturregler"
+     "koH:KOH-4"
     ],
     "text": "KOH-4_FZJ_Elektronik KOH-4 OceanOptics Monochromator 42355121 KOH-4_OceanOptics_Monochromator_Lieferschein_42355121.pdf"
    },
@@ -27673,7 +27244,6 @@
     "linked": [
      "koH:KOH-4",
      "koH:KOH-4",
-     "koH:KOH-4 · Spiegelmotor",
      "koH:KOH-4 · Temperaturregler"
     ],
     "text": "KOH-4_FZJ_Elektronik KOH-4 Omega Temperaturregler 42358560 KOH-4_Omega_Temperaturregler_Lieferschein_42358560.pdf"
@@ -27773,11 +27343,6 @@
     "linked": [
      "koH:KOH-8",
      "koH:KOH-8",
-     "koH:KOH-8 · Photonendetektor",
-     "koH:KOH-8 · RH-Sensor",
-     "koH:KOH-8 · Drucksensor Flussrohr",
-     "koH:KOH-8 · Drucksensor Messzelle",
-     "koH:KOH-8 · Leistungsmesskopf",
      "koH:KOH-Rack (Rückseite) · Edelstahlwellschlauch"
     ],
     "text": "KOH-8_FZJ_Laserplatte 42248566 Vacom Spannringe 42248566 42248566_Vacom_Spannringe_42248566.pdf"
@@ -27803,12 +27368,7 @@
     ],
     "linked": [
      "koH:KOH-8",
-     "koH:KOH-8",
-     "koH:KOH-8 · Photonendetektor",
-     "koH:KOH-8 · RH-Sensor",
-     "koH:KOH-8 · Drucksensor Flussrohr",
-     "koH:KOH-8 · Drucksensor Messzelle",
-     "koH:KOH-8 · Leistungsmesskopf"
+     "koH:KOH-8"
     ],
     "text": "KOH-8_FZJ_Laserplatte KOH-8 BEST SchlauchBlower KOH-8_BEST_SchlauchBlower_Lieferschein.pdf"
    },
@@ -27834,11 +27394,7 @@
     "linked": [
      "koH:KOH-8",
      "koH:KOH-8",
-     "koH:KOH-8 · Photonendetektor",
-     "koH:KOH-8 · RH-Sensor",
-     "koH:KOH-8 · Drucksensor Flussrohr",
-     "koH:KOH-8 · Drucksensor Messzelle",
-     "koH:KOH-8 · Leistungsmesskopf"
+     "koH:KOH-8 · Photonendetektor"
     ],
     "text": "KOH-8_FZJ_Laserplatte KOH-8 Photek Gatingmodul 42358563 KOH-8_Photek_Gatingmodul_Lieferschein_42358563.pdf"
    },
@@ -27864,11 +27420,7 @@
     "linked": [
      "koH:KOH-8",
      "koH:KOH-8",
-     "koH:KOH-8 · Photonendetektor",
-     "koH:KOH-8 · RH-Sensor",
-     "koH:KOH-8 · Drucksensor Flussrohr",
-     "koH:KOH-8 · Drucksensor Messzelle",
-     "koH:KOH-8 · Leistungsmesskopf"
+     "koH:KOH-8 · Photonendetektor"
     ],
     "text": "KOH-8_FZJ_Laserplatte KOH-8 Photek Photonendetektor 41858699 KOH-8_Photek_Photonendetektor_41858699.pdf"
    },
@@ -27894,10 +27446,6 @@
     "linked": [
      "koH:KOH-8",
      "koH:KOH-8",
-     "koH:KOH-8 · Photonendetektor",
-     "koH:KOH-8 · RH-Sensor",
-     "koH:KOH-8 · Drucksensor Flussrohr",
-     "koH:KOH-8 · Drucksensor Messzelle",
      "koH:KOH-8 · Leistungsmesskopf"
     ],
     "text": "KOH-8_FZJ_Laserplatte KOH-8 Thorlabs Powermeter und Adapter 42358974 KOH-8_Thorlabs_Powermeter_und_Adapter_42358974.pdf"
@@ -27924,10 +27472,6 @@
     "linked": [
      "koH:KOH-8",
      "koH:KOH-8",
-     "koH:KOH-8 · Photonendetektor",
-     "koH:KOH-8 · RH-Sensor",
-     "koH:KOH-8 · Drucksensor Flussrohr",
-     "koH:KOH-8 · Drucksensor Messzelle",
      "koH:KOH-8 · Leistungsmesskopf"
     ],
     "text": "KOH-8_FZJ_Laserplatte KOH-8 Thorlabs tubes and mirror 42389458 6100031595 6100025965 42306308 42205737 42151919 KOH-8_Thorlabs_tubes_and_mirror_42389458_6100031595_6100025965_42306308_42205737_42151919.pdf"
@@ -27955,12 +27499,7 @@
      "koH:KOH-2",
      "koH:KOH-5",
      "koH:KOH-8",
-     "koH:KOH-8",
-     "koH:KOH-8 · Photonendetektor",
-     "koH:KOH-8 · RH-Sensor",
-     "koH:KOH-8 · Drucksensor Flussrohr",
-     "koH:KOH-8 · Drucksensor Messzelle",
-     "koH:KOH-8 · Leistungsmesskopf"
+     "koH:KOH-8"
     ],
     "text": "KOH-8_FZJ_Laserplatte KOH-8 Ultra-100 Laser LaserHead 41861341 KOH-8_Ultra-100_Laser_LaserHead_Lieferschein_41861341.pdf"
    },
@@ -27986,11 +27525,7 @@
     "linked": [
      "koH:KOH-8",
      "koH:KOH-8",
-     "koH:KOH-8 · Photonendetektor",
-     "koH:KOH-8 · RH-Sensor",
-     "koH:KOH-8 · Drucksensor Flussrohr",
-     "koH:KOH-8 · Drucksensor Messzelle",
-     "koH:KOH-8 · Leistungsmesskopf"
+     "koH:KOH-8 · RH-Sensor"
     ],
     "text": "KOH-8_FZJ_Laserplatte KOH-8 Vaisala RHSensor 42358225 KOH-8_Vaisala_RHSensor_Lieferschein_42358225.pdf"
    },
