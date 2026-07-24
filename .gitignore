@@ -7,6 +7,8 @@
 
 # --- confidential documents (already the authoritative copies in Teams) ------
 Documentation/Certification Documentation/
+# locally-generated archive of order documents grouped by rack (copies of Teams docs)
+Order_Delivery_Notes/
 # GC Sampler is versioned (PID source + notes); keep large released drawings out
 GC Sampler/**/*.pdf
 GC Sampler/**/*.PDF
