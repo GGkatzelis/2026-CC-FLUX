@@ -22,6 +22,12 @@ Documentation/*.xlsx
 ccflux_config.js
 Documentation/ccflux_config.js
 
+# --- sciebo manifests and move logs (file names include people's names) ------
+data_submission/sciebo_state/
+# per-user sciebo path, and the generated status page (rebuilt by status_page.py)
+data_submission/settings_local.py
+data_submission/output/
+
 # --- unrelated / stray archives ----------------------------------------------
 *.zip
 *.7z

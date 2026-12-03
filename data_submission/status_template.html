@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>CC-FLUX 2026 data status</title>
+<style>
+:root {
+  color-scheme: light;
+  --page: #f9f9f9; --surface: #ffffff; --ink: #191919; --ink2: #666666;
+  --grid: #e7e7e7; --axis: #c2c2c2; --border: rgba(11,11,11,0.10);
+  --accent: #257de0;
+  --lv-log: #cce3fd; --lv-quicklook: #84b9f3; --lv-raw: #2370cd; --lv-processed: #0e3d7e;
+  --lv-archived: #0aac23;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 56px; }
+body { margin: 0; background: var(--page); color: var(--ink);
+  font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+nav { position: sticky; top: 0; z-index: 5; background: var(--surface);
+  border-bottom: 1px solid var(--border); padding: 0 24px; display: flex; gap: 4px;
+  align-items: center; overflow-x: auto; white-space: nowrap; }
+nav b { margin-right: 16px; font-size: 14px; }
+nav a { color: var(--ink2); text-decoration: none; padding: 13px 10px; font-size: 14px; }
+nav a:hover, nav a:focus-visible { color: var(--ink); }
+main { max-width: 1320px; margin: 0 auto; padding: 8px 24px 80px; }
+section { margin-top: 44px; }
+h1 { font-size: 30px; line-height: 1.2; margin: 28px 0 6px; }
+h2 { font-size: 22px; margin: 0 0 4px; }
+h3 { font-size: 16px; margin: 28px 0 8px; }
+p { margin: 6px 0; max-width: 78ch; }
+.lead { color: var(--ink2); }
+.sub { color: var(--ink2); margin-bottom: 16px; }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 16px; }
+code, pre { font: 13px/1.5 ui-monospace, "Cascadia Mono", Consolas, monospace; }
+code { background: #f1f1f1; padding: 1px 5px; border-radius: 4px; }
+pre { margin: 0; overflow-x: auto; }
+.tag { display: inline-block; font-size: 12px; font-weight: 600; letter-spacing: .03em;
+  text-transform: uppercase; color: var(--ink2); border: 1px solid var(--axis);
+  border-radius: 4px; padding: 0 6px; margin-left: 8px; vertical-align: 3px; }
+
+.tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 20px; }
+.tile { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 14px 16px; }
+.tile b { display: block; font-size: 30px; line-height: 1.15; font-weight: 600; }
+.tile span { color: var(--ink2); font-size: 13px; }
+
+.flights { display: grid; grid-template-columns: 380px 1fr; gap: 16px; align-items: start; }
+.overview { margin: 0; background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 10px; }
+.overview figcaption { color: var(--ink2); font-size: 13px; padding: 4px 6px 2px; }
+.fgrid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+.fcard { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 10px 12px; }
+.fcard header { display: flex; justify-content: space-between; align-items: baseline; }
+.fcard header span { color: var(--ink2); font-size: 13px; }
+.fcard p { margin: 2px 0; font-size: 13px; }
+.ftimes { color: var(--ink2); font-variant-numeric: tabular-nums; }
+.fnote { color: var(--ink2); font-style: italic; }
+.map { display: block; width: 100%; height: auto; }
+.map.mini { margin: 6px 0; }
+.trk { fill: none; stroke-linejoin: round; stroke-linecap: round; }
+.trk.all { stroke: var(--accent); stroke-width: 1.6; opacity: .55; }
+.trk.all:hover { opacity: 1; stroke-width: 3; }
+.trk.ghost { stroke: #dcdcdc; stroke-width: 1; }
+.trk.one { stroke: var(--accent); stroke-width: 2; }
+.site { fill: var(--ink); stroke: var(--surface); stroke-width: 2; }
+.sitelabel { font-size: 11px; fill: var(--ink); paint-order: stroke; stroke: var(--surface); stroke-width: 3; }
+
+.sbars { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 14px 16px 12px; margin-top: 12px; }
+.sbars h3 { margin: 0 0 2px; }
+.sbars .sub { margin: 0 0 10px; font-size: 13px; }
+.sb-row { display: grid; grid-template-columns: 250px 1fr 130px; gap: 14px; align-items: center; padding: 5px 0; }
+.sb-name b { display: block; font-size: 14px; }
+.sb-name small, .sb-val small { display: block; color: var(--ink2); font-size: 12px; }
+.sb-bar { display: flex; gap: 2px; height: 30px; }
+.seg { display: flex; align-items: center; justify-content: center; min-width: 3px; border-radius: 4px;
+  font-size: 12px; font-weight: 600; overflow: hidden; white-space: nowrap; }
+.seg.lv-none { background: #ececec; color: var(--ink2); font-weight: 400; }
+.sb-val b { font-size: 18px; font-weight: 600; }
+.sbars .legend { margin: 8px 0 0; }
+.legend { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 18px; padding: 0; margin: 12px 0 4px; font-size: 13px; }
+.legend li { display: flex; align-items: center; gap: 8px; }
+.sw { display: inline-flex; width: 44px; height: 22px; align-items: center; justify-content: center;
+  border-radius: 4px; font-size: 10.5px; font-weight: 700; letter-spacing: .03em; }
+.findings { margin: 10px 0 0; padding-left: 20px; max-width: 100ch; }
+.findings li { margin: 4px 0; }
+
+.mwrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--border); border-radius: 8px; }
+table.matrix { border-collapse: separate; border-spacing: 2px; width: 100%; padding: 6px; }
+.matrix th, .matrix td { padding: 0; }
+.matrix thead th { font-weight: 400; font-size: 12px; color: var(--ink2); padding: 4px 2px 6px; vertical-align: bottom; }
+.matrix thead th b { display: block; color: var(--ink); font-size: 13px; }
+.matrix thead th span, .matrix thead th i { display: block; font-style: normal; }
+.matrix thead th i { font-size: 12px; color: var(--ink); height: 14px; }
+.matrix th.rowh { text-align: left; padding: 5px 12px 5px 8px; min-width: 250px; font-weight: 400; }
+.matrix th.rowh b { display: block; font-size: 14px; }
+.matrix th.rowh small { display: block; color: var(--ink2); font-size: 12px; line-height: 1.35; }
+.matrix th.rowh .snote { font-style: italic; }
+.matrix td.own { font-size: 12.5px; color: var(--ink2); padding: 0 10px 0 4px; min-width: 130px; max-width: 200px; }
+.matrix th.own, .matrix th.exp { text-align: left; padding-left: 4px; }
+.matrix td.exp { font-size: 12.5px; padding: 0 10px 0 4px; min-width: 104px; white-space: nowrap; }
+.matrix td.exp.tba { color: var(--axis); }
+.matrix tbody tr + tr th.rowh, .matrix tbody tr + tr td.own, .matrix tbody tr + tr td.exp { border-top: 1px solid var(--grid); }
+td.c { text-align: center; font-size: 10.5px; font-weight: 700; letter-spacing: .03em;
+  height: 38px; min-width: 40px; border-radius: 4px; }
+.matrix.flight td.c { min-width: 66px; }
+td.c[data-c] { cursor: pointer; }
+td.c[data-c]:hover, td.c[data-c]:focus-visible, td.c.sel { outline: 2px solid var(--ink); outline-offset: 1px; }
+.lv-none { color: var(--axis); font-weight: 400; }
+.sw.lv-none { border: 1px solid var(--grid); }
+.lv-log { background: var(--lv-log); color: #0b0b0b; }
+.lv-quicklook { background: var(--lv-quicklook); color: #0b0b0b; }
+.lv-raw { background: var(--lv-raw); color: #fff; }
+.lv-processed { background: var(--lv-processed); color: #fff; }
+.lv-archived { background: var(--lv-archived); color: #fff; }
+
+.detail { margin-top: 8px; background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 12px 16px; }
+.detail .hint { color: var(--ink2); margin: 0; font-size: 13px; }
+.detail h4 { margin: 0 0 6px; font-size: 14px; }
+.detail ul { margin: 0; padding: 0; list-style: none; max-height: 260px; overflow: auto; }
+.detail li { display: grid; grid-template-columns: 54px 1fr 80px; gap: 10px; align-items: center;
+  padding: 3px 0; border-top: 1px solid var(--grid); font-size: 13px; }
+.detail li code { background: none; padding: 0; overflow-wrap: anywhere; }
+.detail li .sz { text-align: right; color: var(--ink2); font-variant-numeric: tabular-nums; }
+
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.three { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+table.plain { border-collapse: collapse; width: 100%; font-size: 14px; }
+table.plain th, table.plain td { text-align: left; padding: 6px 10px 6px 0; border-bottom: 1px solid var(--grid); vertical-align: top; }
+table.plain th { color: var(--ink2); font-weight: 600; font-size: 13px; }
+table.names { margin-top: 10px; }
+table.names td { padding: 4px 14px 4px 0; }
+table.names code { background: none; padding: 0; }
+.card h3 { margin-top: 0; }
+.card ul, .card ol { margin: 6px 0 0; padding-left: 20px; }
+.card li { margin: 4px 0; }
+footer { color: var(--ink2); font-size: 13px; margin-top: 48px; }
+@media screen and (max-width: 1100px) {
+  .flights, .two, .three { grid-template-columns: 1fr; }
+  .fgrid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@page { size: 420mm 297mm; margin: 10mm; }
+@media print {
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { background: #fff; }
+  nav, .detail { display: none; }
+  main { max-width: none; padding: 0; }
+  section { margin-top: 0; }
+  .card, .tile, .fcard, .overview, .sbars, .matrix tr { break-inside: avoid; }
+  h2, h3, .sub, .legend { break-after: avoid; }
+  section { break-before: page; }
+}
+</style>
+</head>
+<body>
+<nav>
+  <b>CC-FLUX 2026</b>
+  <a href="#flights">Flights</a>
+  <a href="#status">Data status</a>
+  <a href="#structure">Sciebo structure</a>
+  <a href="#format">Submission format</a>
+  <a href="#next">Next steps</a>
+</nav>
+<main>
+
+<h1>CC-FLUX 2026: data status</h1>
+<p class="lead">What every platform has on the shared Sciebo folder, per flight and per day, and how we
+propose to get from preliminary files to a checked, common archive.</p>
+<div class="tiles">
+  <div class="tile"><b>{{N_FLIGHTS}}</b><span>Zeppelin flights, 3 August to 4 October</span></div>
+  <div class="tile"><b>{{HOURS}} h</b><span>airborne in total</span></div>
+  <div class="tile"><b>{{N_HAVE}} of {{N_STREAMS}}</b><span>data streams with at least one file on Sciebo</span></div>
+  <div class="tile"><b>{{N_ARCH}} of {{N_STREAMS}}</b><span>data streams in the archive (time-series format not yet agreed)</span></div>
+</div>
+{{SUMMARY}}
+<p class="sub" style="margin-top:14px">Generated {{GENERATED}} from the names of the {{N_FILES}} files on Sciebo. Online for everyone: <a href="{{PAGES_URL}}">{{PAGES_URL}}</a>.
+The page does not open the files, and data that a team holds elsewhere appears as &ldquo;nothing on Sciebo&rdquo;.</p>
+
+<section id="flights">
+<h2>Flights</h2>
+<p class="sub">Times are UTC and come from the 10 Hz noseboom files (airborne = more than 40 m above, or 1.5 km
+away from, the airfield), not from an official flight log. Targets follow the quicklook decks. Please correct
+anything that is wrong.</p>
+{{FLIGHTS}}
+</section>
+
+<section id="status">
+<h2>Data status</h2>
+<p class="sub">Each cell shows the most complete thing found for that stream on that flight or day.
+Streams and responsibilities are taken from the campaign white paper and need confirming.</p>
+{{LEGEND}}
+{{FINDINGS}}
+
+<h3>Zeppelin, per flight</h3>
+<p class="sub">The last three rows are land-surface products derived along the flight tracks.</p>
+{{M_ZEPPELIN}}
+
+<h3>Cologne container, per day</h3>
+<p class="sub">&#9992; marks a flight day. One daily rack quicklook covers the five FZJ rack instruments. The instrument
+list follows the rack quicklooks and the white paper; for the October days we do not know what was running.</p>
+{{M_CONTAINER}}
+
+<h3>Loobos tower, per day</h3>
+<p class="sub">One row per delivered file (ICOS interim L2 and three additional files). The files come with a data
+description workbook that gives the variables, units, licence (CC BY 4.0) and the references to cite; it sits in the
+same archive folder. <b>Timestamps in these files are CET, not UTC.</b></p>
+{{M_LOOBOS}}
+
+<h3>Mobile, W&uuml;stebach and UAS, per day</h3>
+{{M_GROUND}}
+</section>
+
+<section id="structure">
+<h2>Sciebo structure</h2>
+<p class="sub">The shared folder was reorganised on 3 December 2026. Every file was moved, none was changed or
+deleted (2,321 files verified by checksum).</p>
+<div class="two">
+<div class="card">
+<pre>CC-FLUX_prelim_Data/
+  1_Data/
+    CC-FLUX_2026_Data_Status.html and .pdf, submission format
+    Incoming - Upload/       you upload here
+    Archive - Download/      checked data, read from here
+      Zeppelin/              one folder per flight
+      Ground/                container, MobiLab, towers, UAS
+      Campaign-wide/         land cover, NDVI, tree species
+      Metadata/              one file per instrument
+      _Originals/            files exactly as submitted
+  2_Logs/                    flight log, sampler logs, tube IDs
+  3_Quicklooks/              one folder per day
+  4_Planning/                routes, sites, forecasts
+  5_Meetings/                presentations
+  6_Media/                   photos, logo
+  _Prelim (as uploaded)/     existing data, unchanged</pre>
+</div>
+<div class="card">
+<h3>Where things went</h3>
+<table class="plain">
+<tr><th>Before</th><th>Now</th></tr>
+<tr><td>GC Samples, Partector_Pro, SIF_Data, MIRO_example_data, FLIR products, example data</td><td><code>_Prelim (as uploaded)/</code></td></tr>
+<tr><td>Land cover, NDVI, tree species</td><td><code>1_Data/Archive - Download/Campaign-wide/</code></td></tr>
+<tr><td>Loobos_data</td><td><code>1_Data/Archive - Download/Ground/Loobos/</code></td></tr>
+<tr><td>Campaign quicklook / Noseboom_10Hz</td><td><code>_Prelim (as uploaded)/Noseboom_10Hz</code></td></tr>
+<tr><td>Campaign quicklook / date folders</td><td><code>3_Quicklooks/</code></td></tr>
+<tr><td>Flight routes, MobiLab routes, EURAD-IM forecasts</td><td><code>4_Planning/</code></td></tr>
+<tr><td>Presentations</td><td><code>5_Meetings/</code></td></tr>
+<tr><td>Photos, Logo</td><td><code>6_Media/</code></td></tr>
+</table>
+<p style="margin-top:12px">Data stay in <code>_Prelim</code> until the owner has delivered them in the common
+format and they have passed the check. Nothing is removed from <code>_Prelim</code> without the owner's agreement.</p>
+</div>
+</div>
+</section>
+
+<section id="format">
+<h2>Submission format <span class="tag">Proposal</span></h2>
+<p class="sub">A draft for discussion, adapted from the format used for SAPHFIRE 2026. Every submitted file is
+read by a tool that checks it and writes a harmonised copy into the archive, so the files have to be predictable.</p>
+<div class="three">
+<div class="card">
+<h3>Time series</h3>
+<p>Vocus, Picarro, MIRO, kOH, Partector, OPC, FLOX, noseboom, container, MobiLab, UAS.</p>
+<ul>
+<li>CSV, one file per instrument per UTC day</li>
+<li>First column <code>time_utc</code>, UTC only</li>
+<li>Unit in every column name: <code>NO2 [ppbv]</code></li>
+<li>Native time resolution, no averaging</li>
+<li>Missing values blank or <code>NaN</code>, never -999 or 0</li>
+</ul>
+</div>
+<div class="card">
+<h3>Samples</h3>
+<p>GC sorbent tubes, cartridges, UAS tubes.</p>
+<ul>
+<li>Same CSV rules, one row per sample</li>
+<li><code>time_utc</code> and <code>time_utc_end</code> give the sampling interval</li>
+<li>A <code>sample_id</code> column links to the tube log</li>
+</ul>
+</div>
+<div class="card">
+<h3>Geospatial and external</h3>
+<p>FLIR, MicaSense, land cover, NDVI, tree species; Loobos, W&uuml;stebach, VITAL-II.</p>
+<ul>
+<li>Kept in their own format (GeoTIFF, GeoPackage, ICOS files)</li>
+<li>Checked for naming, coverage and a description file only</li>
+<li>Raw imagery stays with the owner; products go to Sciebo</li>
+</ul>
+</div>
+</div>
+<div class="two" style="margin-top:12px">
+<div class="card">
+<h3>File names</h3>
+<pre>YYYY-MM-DD.PLATFORM.INSTRUMENT.INSTITUTION.csv
+
+2026-08-06.ZEP.VOCUS.FZJ.csv
+2026-08-06.ZEP.GC.FZJ.csv
+2026-08-07.MOBILAB.PTRMS.FZJ.csv
+2026-08-09.CONT.SMPS.KIT.csv
+Metadata.ZEP.VOCUS.FZJ.txt</pre>
+<p style="margin-top:10px">The date is the UTC day of the data. The tool assigns the file to its flight, so
+nobody has to cut data at take-off and landing.</p>
+</div>
+<div class="card">
+<h3>Specific to an airborne flux campaign</h3>
+<ul>
+<li><b>One position and time reference.</b> Zeppelin instruments do not add their own latitude and longitude;
+position comes from the noseboom file. Platforms with their own GPS (MobiLab, UAS, bicycles) include it.</li>
+<li><b>Lag time is stated.</b> The metadata says whether the inlet delay has been removed and how large it is.</li>
+<li><b>Preliminary or final is stated.</b> A newer upload of the same file becomes a new version; earlier
+versions are kept.</li>
+<li><b>One metadata file per instrument</b> with PI, co-authors, calibration and uncertainty. The author list
+for data papers is built from it.</li>
+</ul>
+</div>
+</div>
+<div class="card" style="margin-top:12px">
+<h3>File names for every data stream</h3>
+<p>One scheme for all platforms: date, platform, instrument, institution. Please use exactly these tokens.
+Geospatial products and external standards keep their own names.</p>
+{{FILENAMES}}
+</div>
+<p class="sub" style="margin-top:12px">Full draft: <code>1_Data/CC-FLUX_2026_Data_Submission_Format_DRAFT.md</code> on Sciebo.</p>
+</section>
+
+<section id="next">
+<h2>Next steps</h2>
+<div class="two">
+<div class="card">
+<h3>To decide together</h3>
+<ol>
+<li>Is the stream list complete and are the responsible people right?</li>
+<li>Do we adopt the file naming and the three data classes as proposed?</li>
+<li>Who owns the noseboom data, and which version (raw or processed) is the reference for position and wind?</li>
+<li>Which ground platforms ran in October?</li>
+<li>An expected submission date for every data stream (the empty column in the tables above).</li>
+</ol>
+</div>
+<div class="card">
+<h3>What happens then</h3>
+<ol>
+<li>Each team sends <b>one test day</b> in the agreed format to <code>Incoming - Upload</code>.</li>
+<li>The file is checked; the team gets a short list of anything to fix.</li>
+<li>Accepted files appear in <code>Archive - Download</code> and turn green on this page.</li>
+<li>This page is rebuilt whenever something changes.</li>
+</ol>
+</div>
+</div>
+</section>
+
+<footer>CC-FLUX 2026 &middot; joint CHANEL and ClimStress Zeppelin campaign &middot; white paper
+doi:10.5281/zenodo.21359720 &middot; page generated {{GENERATED}}</footer>
+</main>
+<script>
+const DETAIL = {{DETAIL_JSON}};
+const LABEL = {{LEVEL_LABELS}};
+const SHORT = {log: "LOG", quicklook: "QL", raw: "RAW", processed: "PROC", archived: "ARCH"};
+function size(b) { return b >= 1e9 ? (b / 1e9).toFixed(1) + " GB" : b >= 1e6 ? (b / 1e6).toFixed(1) + " MB" : Math.max(1, Math.round(b / 1e3)) + " kB"; }
+function show(td) {
+  const d = DETAIL[td.dataset.c];
+  if (!d) return;
+  document.querySelectorAll("td.c.sel").forEach(e => e.classList.remove("sel"));
+  td.classList.add("sel");
+  const box = document.getElementById("detail-" + td.dataset.c.split("|")[0]);
+  box.textContent = "";
+  const h = document.createElement("h4");
+  h.textContent = d.t + ": " + d.lv + ", " + d.f.length + (d.f.length === 1 ? " file" : " files");
+  const ul = document.createElement("ul");
+  for (const [lv, path, bytes] of d.f) {
+    const li = document.createElement("li");
+    const sw = document.createElement("span"); sw.className = "sw lv-" + lv; sw.textContent = SHORT[lv]; sw.title = LABEL[lv];
+    const c = document.createElement("code"); c.textContent = path;
+    const s = document.createElement("span"); s.className = "sz"; s.textContent = size(bytes);
+    li.append(sw, c, s); ul.append(li);
+  }
+  box.append(h, ul);
+}
+document.addEventListener("click", e => { const td = e.target.closest("td.c[data-c]"); if (td) show(td); });
+document.addEventListener("keydown", e => {
+  if ((e.key === "Enter" || e.key === " ") && e.target.matches("td.c[data-c]")) { e.preventDefault(); show(e.target); }
+});
+</script>
+</body>
+</html>
