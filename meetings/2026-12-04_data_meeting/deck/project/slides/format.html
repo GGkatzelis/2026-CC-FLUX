@@ -1,0 +1,27 @@
+<section id="format" data-transition="fade">
+<p class="eyebrow">3 · PROPOSAL</p>
+<h2>The format on one slide</h2>
+<div class="two">
+<ul class="rules">
+<li>One CSV file per day and instrument</li>
+<li>File name: date, platform, instrument, institution</li>
+<li>Time in UTC, first column <b>time_utc</b></li>
+<li>The unit in every column header</li>
+<li>Missing values are NaN or blank, never a fill value</li>
+<li>Native time resolution, no averaging</li>
+<li>One metadata file per instrument</li>
+</ul>
+<div class="example">
+<p class="clabel">EXAMPLE</p>
+<p class="mono big">2026-08-06.ZEP.VOCUS.FZJ.csv</p>
+<div class="code">
+<p class="mono">time_utc,C5H8 [ppbv],C10H16 [ppbv]</p>
+<p class="mono">2026-08-06 09:30:00.000,0.41,0.12</p>
+<p class="mono">2026-08-06 09:30:00.100,NaN,0.12</p>
+</div>
+<p class="mono big second">Metadata.ZEP.VOCUS.FZJ.txt</p>
+<p class="small">The status page lists the exact name for every data stream.</p>
+</div>
+</div>
+<p class="foot">CC-FLUX data meeting · 4 December 2026</p>
+</section>

@@ -1,0 +1,62 @@
+{
+ "v": 5,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-03T16:28:49Z"
+ },
+ "lists": "css",
+ "format": {
+  "v": 1,
+  "shared": [
+   "project/deck.css"
+  ]
+ },
+ "title": "CC-FLUX data meeting, 4 December 2026",
+ "order": [
+  "cover",
+  "agenda",
+  "vital",
+  "live",
+  "flow",
+  "format",
+  "loobos",
+  "talks",
+  "timeline",
+  "decisions",
+  "next"
+ ],
+ "cover": "cover",
+ "sections": {
+  "s1": {
+   "description": "Opening and agenda of the meeting.",
+   "start": "cover"
+  },
+  "s2": {
+   "description": "First talk: VITAL-II measurements.",
+   "start": "vital"
+  },
+  "s3": {
+   "description": "Data status page, Sciebo and how the data are handled.",
+   "start": "live"
+  },
+  "s4": {
+   "description": "Platform talks with status and quicklooks.",
+   "start": "talks"
+  },
+  "s5": {
+   "description": "Submission timelines, decisions and next steps.",
+   "start": "timeline"
+  }
+ },
+ "faces": {
+  "space-grotesk": {
+   "family": "Space Grotesk",
+   "href": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Inter:wght@400;600&display=swap"
+  },
+  "inter": {
+   "family": "Inter",
+   "href": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Inter:wght@400;600&display=swap"
+  }
+ },
+ "designSystems": []
+}
