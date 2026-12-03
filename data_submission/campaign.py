@@ -212,14 +212,16 @@ CONTAINER = [
 # August in half-hourly steps; their timestamps are CET, not UTC (see the data
 # description workbook delivered with them). The last two rows are announced in the
 # white paper but not delivered.
-LOO = A + "Ground/Loobos/CC-Flux_NL-Loo_"
+LOO = A + "_Originals/Loobos/CC-Flux_NL-Loo_"      # as delivered: one file per product, CET
+LOO_DAILY = A + r"Ground/Loobos/(?P<y>\d{4})-(?P<m>\d\d)-(?P<d>\d\d)\.LOOBOS\."   # converted, see convert_loobos.py
 LOO_OWNER = "Fry, van der Molen, Ganzeveld, Holzinger (WUR / Utrecht)"
 AUG_VOC = (dt.date(YEAR, 8, 3), dt.date(YEAR, 8, 15))
 
 
 def _loo(token, name, measures, pattern, span=AUG, extra_rules=()):
-    return S(token, name, measures, LOO_OWNER, "external",
-             [(LOO + pattern, "archived", {"range": span}), *extra_rules])
+    return S(token, name, measures, LOO_OWNER, "time series",
+             [(LOO_DAILY + token + r"\.", "archived"),
+              (LOO + pattern, "processed", {"range": span}), *extra_rules])
 
 
 LOOBOS = [
@@ -267,6 +269,7 @@ KIT_ROWS = ("PTRMS", "METEO", "GAS-KIT", "CPC", "FIDAS", "SMPS", "AE33")
 NAME_PARTS = {   # (platform key, stream token): (platform, instrument, institution)
     ("zeppelin", "PARTECTOR"): ("ZEP", "PARTECTOR", "GUF"),
     **{("container", t): ("CONT", "TRACEGAS" if t == "GAS-KIT" else t, "KIT") for t in KIT_ROWS},
+    ("loobos", "VOC"): ("LOOBOS", "VOC", "UU"),
     ("ground", "MOBILAB"): ("MOBILAB", "<INSTRUMENT>", "FZJ"),
     ("ground", "WUESTEBACH"): ("WUEST", "PTRMS", "KIT"),
     ("ground", "UAS-WIND"): ("UAS", "WIND", "UT"),
@@ -288,11 +291,9 @@ OWN_FORMAT = {   # geospatial and external streams keep their own names
 
 def file_names(pk: str, s: Stream) -> tuple[str, str]:
     """(data file name, metadata file name) a stream is expected to use."""
-    if pk == "loobos":
-        return "CC-Flux_NL-Loo_<product>.csv (ICOS naming, as delivered)", "Data description workbook"
     if s.token in OWN_FORMAT:
         return OWN_FORMAT[s.token], "README per product"
-    plat, instr, inst = NAME_PARTS.get((pk, s.token), (PLATFORM_TOKEN.get(pk, "?"), s.token, "FZJ"))
+    plat, instr, inst = NAME_PARTS.get((pk, s.token), (PLATFORM_TOKEN.get(pk, "?"), s.token, "WUR" if pk == "loobos" else "FZJ"))
     return f"YYYY-MM-DD.{plat}.{instr}.{inst}.csv", f"Metadata.{plat}.{instr}.{inst}.txt"
 
 

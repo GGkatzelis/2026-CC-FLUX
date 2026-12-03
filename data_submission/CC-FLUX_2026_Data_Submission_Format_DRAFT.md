@@ -84,15 +84,15 @@ YYYY-MM-DD.PLATFORM.INSTRUMENT.INSTITUTION.csv
 | Cologne container | FIDAS 200 | `YYYY-MM-DD.CONT.FIDAS.KIT.csv` | `Metadata.CONT.FIDAS.KIT.txt` |
 | Cologne container | SMPS | `YYYY-MM-DD.CONT.SMPS.KIT.csv` | `Metadata.CONT.SMPS.KIT.txt` |
 | Cologne container | Aethalometer AE33 (optional) | `YYYY-MM-DD.CONT.AE33.KIT.csv` | `Metadata.CONT.AE33.KIT.txt` |
-| Loobos tower | ICOS eddy-covariance fluxes | `CC-Flux_NL-Loo_<product>.csv (ICOS naming, as delivered)` | `Data description workbook` |
-| Loobos tower | ICOS meteorology | `CC-Flux_NL-Loo_<product>.csv (ICOS naming, as delivered)` | `Data description workbook` |
-| Loobos tower | ICOS meteorology, single sensors | `CC-Flux_NL-Loo_<product>.csv (ICOS naming, as delivered)` | `Data description workbook` |
-| Loobos tower | ICOS auxiliary data | `CC-Flux_NL-Loo_<product>.csv (ICOS naming, as delivered)` | `Data description workbook` |
-| Loobos tower | Ozone | `CC-Flux_NL-Loo_<product>.csv (ICOS naming, as delivered)` | `Data description workbook` |
-| Loobos tower | NO2 (LGR) | `CC-Flux_NL-Loo_<product>.csv (ICOS naming, as delivered)` | `Data description workbook` |
-| Loobos tower | VOC (PTR-MS) | `CC-Flux_NL-Loo_<product>.csv (ICOS naming, as delivered)` | `Data description workbook` |
-| Loobos tower | NH3 and NO | `CC-Flux_NL-Loo_<product>.csv (ICOS naming, as delivered)` | `Data description workbook` |
-| Loobos tower | Hyperspectral radiometer | `CC-Flux_NL-Loo_<product>.csv (ICOS naming, as delivered)` | `Data description workbook` |
+| Loobos tower | ICOS eddy-covariance fluxes | `YYYY-MM-DD.LOOBOS.FLUXES.WUR.csv` | `Metadata.LOOBOS.FLUXES.WUR.txt` |
+| Loobos tower | ICOS meteorology | `YYYY-MM-DD.LOOBOS.METEO.WUR.csv` | `Metadata.LOOBOS.METEO.WUR.txt` |
+| Loobos tower | ICOS meteorology, single sensors | `YYYY-MM-DD.LOOBOS.METEOSENS.WUR.csv` | `Metadata.LOOBOS.METEOSENS.WUR.txt` |
+| Loobos tower | ICOS auxiliary data | `YYYY-MM-DD.LOOBOS.AUXDATA.WUR.csv` | `Metadata.LOOBOS.AUXDATA.WUR.txt` |
+| Loobos tower | Ozone | `YYYY-MM-DD.LOOBOS.O3.WUR.csv` | `Metadata.LOOBOS.O3.WUR.txt` |
+| Loobos tower | NO2 (LGR) | `YYYY-MM-DD.LOOBOS.NO2.WUR.csv` | `Metadata.LOOBOS.NO2.WUR.txt` |
+| Loobos tower | VOC (PTR-MS) | `YYYY-MM-DD.LOOBOS.VOC.UU.csv` | `Metadata.LOOBOS.VOC.UU.txt` |
+| Loobos tower | NH3 and NO | `YYYY-MM-DD.LOOBOS.NH3-NO.WUR.csv` | `Metadata.LOOBOS.NH3-NO.WUR.txt` |
+| Loobos tower | Hyperspectral radiometer | `YYYY-MM-DD.LOOBOS.RADIOMETER.WUR.csv` | `Metadata.LOOBOS.RADIOMETER.WUR.txt` |
 | Mobile, Wüstebach and UAS | MobiLab | `YYYY-MM-DD.MOBILAB.<INSTRUMENT>.FZJ.csv` | `Metadata.MOBILAB.<INSTRUMENT>.FZJ.txt` |
 | Mobile, Wüstebach and UAS | Wüstebach tower | `YYYY-MM-DD.WUEST.PTRMS.KIT.csv` | `Metadata.WUEST.PTRMS.KIT.txt` |
 | Mobile, Wüstebach and UAS | UAS Sinthern: wind | `YYYY-MM-DD.UAS.WIND.UT.csv` | `Metadata.UAS.WIND.UT.txt` |
@@ -170,7 +170,7 @@ CCFLUX_<product>_<period>_<resolution>.tif      campaign-wide
 
 Each product comes with a short README stating the source data, the coordinate reference system, the processing steps and the contact. Raw imagery is too large for Sciebo and stays with its owner; the README says where.
 
-**External standards** (ICOS files from Loobos and Wüstebach, VITAL-II products) are accepted as delivered, together with their data description file. The tool checks only that the files are complete for the agreed period.
+**External standards** (ICOS files from Loobos and Wüstebach, VITAL-II products) are accepted as delivered, together with their data description file. Upload them to `Incoming - Upload` like every other file. Where the description file gives a unit for every column and states the time zone, we convert the files to the time-series format on our side (daily files, `time_utc`, units in the header) and keep the files as delivered in `_Originals`. Files that cannot be converted this way stay as delivered.
 
 ## 7. The metadata file
 

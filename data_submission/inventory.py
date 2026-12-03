@@ -65,7 +65,8 @@ def scan(root: Path | None = None):
     cells, off_grid, unmatched = defaultdict(list), [], []
     n = 0
     for p in sorted(root.rglob("*")):
-        if not p.is_file() or p.parent in (root, root / "1_Data"):   # status page, PDF, format draft
+        if not p.is_file() or p.parent in (root, root / "1_Data", settings.ARCHIVE / "Metadata"):
+            # status page, PDF, format draft; metadata files
             continue
         n += 1
         rel = p.relative_to(root).as_posix()

@@ -201,9 +201,10 @@ list follows the rack quicklooks and the white paper; for the October days we do
 {{M_CONTAINER}}
 
 <h3>Loobos tower, per day</h3>
-<p class="sub">One row per delivered file (ICOS interim L2 and three additional files). The files come with a data
-description workbook that gives the variables, units, licence (CC BY 4.0) and the references to cite; it sits in the
-same archive folder. <b>Timestamps in these files are CET, not UTC.</b></p>
+<p class="sub">One row per delivered file. Loobos delivers one file per product in its own format (CET, units in a
+description workbook, CC BY 4.0). We convert on our side and keep the files as delivered in <code>_Originals</code>.
+VOC, NO2 and ozone are converted to daily UTC files. <b>The four ICOS files are not converted yet: the workbook
+gives no unit for most of their columns.</b></p>
 {{M_LOOBOS}}
 
 <h3>Mobile, W&uuml;stebach and UAS, per day</h3>
@@ -239,7 +240,7 @@ deleted (2,321 files verified by checksum).</p>
 <tr><th>Before</th><th>Now</th></tr>
 <tr><td>GC Samples, Partector_Pro, SIF_Data, MIRO_example_data, FLIR products, example data</td><td><code>_Prelim (as uploaded)/</code></td></tr>
 <tr><td>Land cover, NDVI, tree species</td><td><code>1_Data/Archive - Download/Campaign-wide/</code></td></tr>
-<tr><td>Loobos_data</td><td><code>1_Data/Archive - Download/Ground/Loobos/</code></td></tr>
+<tr><td>Loobos_data</td><td><code>1_Data/Archive - Download/_Originals/Loobos/</code> as delivered, <code>Ground/Loobos/</code> converted</td></tr>
 <tr><td>Campaign quicklook / Noseboom_10Hz</td><td><code>_Prelim (as uploaded)/Noseboom_10Hz</code></td></tr>
 <tr><td>Campaign quicklook / date folders</td><td><code>3_Quicklooks/</code></td></tr>
 <tr><td>Flight routes, MobiLab routes, EURAD-IM forecasts</td><td><code>4_Planning/</code></td></tr>
