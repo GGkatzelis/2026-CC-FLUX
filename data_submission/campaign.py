@@ -104,7 +104,7 @@ def S(token, name, measures, owner, data_class, rules=(), note=""):
 # {"keys": [...]} or {"range": (first day, last day)}.
 ZEPPELIN = [
     S("NOSEBOOM", "Noseboom", "3D wind, T, RH, p, position (10 Hz)",
-      "to be confirmed", "time series", [
+      "Pfannerstill", "time series", [
           (P + r"Noseboom_10Hz/Flight_(?P<fid>CC\d{4})_.*_processed(_legs)?\.csv", "processed"),
           (P + r"Noseboom_10Hz/Flight_(?P<fid>CC\d{4})_.*\.csv", "raw"),
       ]),
@@ -140,45 +140,54 @@ ZEPPELIN = [
           (P + r"Partector_Pro/.*CSV_Formate/partector_(?P<m>\d\d)_(?P<d>\d)\.csv", "raw"),
           (Q + r"\d{8}/Flight_(?P<fid>CC\d{4})_Partector_", "quicklook"),
       ]),
-    S("OPC", "OPC-N3 (x2)", "Particle size distribution", "Dey", "time series"),
-    S("FLOX", "AirFLOX", "Solar-induced fluorescence (SIF)", "Bendig, Rascher", "time series", [
+    S("OPC", "OPC-N3 (x2)", "Particle size distribution", "Dey; Frankfurt team to be confirmed", "time series"),
+    S("FLOX", "AirFLOX", "Solar-induced fluorescence (SIF)", "Dey (Bendig, Rascher)", "time series", [
+        # the same instrument was also run on the ground at the airfield
+        (P + r"SIF_Data/Raw_data/Airfield_FLOX/(?P<yy>\d\d)(?P<m>\d\d)(?P<d>\d\d)/", "raw"),
         (P + r"SIF_Data/(FLUO|FULL)/(?P<yy>\d\d)(?P<m>\d\d)(?P<d>\d\d)/", "raw"),
         (P + r"SIF_Data/Raw_data/(FLUO|FULL)_(?P<yy>\d\d)(?P<m>\d\d)(?P<d>\d\d)/", "raw"),
         (P + r"SIF_Data/Raw_data/Telemetry_data/Aug_(?P<d>\d\d)_2026_FLOX", "log", {"month": 8}),
     ]),
-    S("FLIR", "FLIR thermal camera", "Land surface temperature", "Pfannerstill", "geospatial", [
+    S("FLIR", "FLIR thermal camera", "Land surface temperature", "Dey", "geospatial", [
         (RS + r"FLIR_LST/Flights/Flight_(?P<fid>CC\d{4})/", "processed"),
     ]),
-    S("MICASENSE", "MicaSense RedEdge-P", "Multispectral imagery", "Pfannerstill", "geospatial"),
-    S("GOPRO", "GoPro", "Visual imagery", "Pfannerstill", "geospatial"),
+    S("MICASENSE", "MicaSense RedEdge-P", "Multispectral imagery", "Bendig", "geospatial"),
+    S("GOPRO", "GoPro", "Visual imagery", "Dey", "geospatial"),
 ]
 
+NOT_COMPLETE = "Processed products; the flight of 9 August is not complete."
 SURFACE = [   # derived products along the flight tracks
     S("LULC", "Land cover", "Land use / land cover in a 1 km corridor", "Dey", "geospatial",
-      [(CW + r"Land Cover data/Flights/Flight_(?P<fid>CC\d{4})/", "archived"),
-       (RS + r"Land Cover data/Flights/Flight_(?P<fid>CC\d{4})/", "processed")]),
+      [(CW + r"Land Cover data/Flights/Flight_(?P<fid>CC\d{4})/", "processed"),
+       (RS + r"Land Cover data/Flights/Flight_(?P<fid>CC\d{4})/", "processed")], note=NOT_COMPLETE),
     S("NDVI", "NDVI", "Sentinel-2 NDVI in a 1 km corridor", "Dey", "geospatial",
-      [(CW + r"NDVI/Flights/Flight_(?P<fid>CC\d{4})/", "archived"),
-       (RS + r"NDVI/Flights/Flight_(?P<fid>CC\d{4})/", "processed")]),
+      [(CW + r"NDVI/Flights/Flight_(?P<fid>CC\d{4})/", "processed"),
+       (RS + r"NDVI/Flights/Flight_(?P<fid>CC\d{4})/", "processed")], note=NOT_COMPLETE),
     S("TREES", "Tree species", "Tree species maps along the track", "Dey", "geospatial",
-      [(CW + r"Tree_species/Flights/Flight_(?P<fid>CC\d{4})/", "archived"),
-       (RS + r"Tree_species/Flights/Flight_(?P<fid>CC\d{4})/", "processed")]),
+      [(CW + r"Tree_species/Flights/Flight_(?P<fid>CC\d{4})/", "processed"),
+       (RS + r"Tree_species/Flights/Flight_(?P<fid>CC\d{4})/", "processed")], note=NOT_COMPLETE),
 ]
 
 AUG = (dt.date(YEAR, 8, 1), dt.date(YEAR, 8, 15))
+MOBI_OWNER = "Wegener, Adam"
+MOBI_QL = [(Q + r"\d{8}/CCFLUX_MOBILAB_quicklook_" + DATE, "quicklook")]
 GROUND = [
-    S("MOBILAB", "MobiLab", "VOCs, trace gases, particles (mobile)", "Wegener, Adam", "time series",
-      [(Q + r"\d{8}/CCFLUX_MOBILAB_quicklook_" + DATE, "quicklook")]),
+    # one quicklook per day covers all MobiLab rows; the instrument list is still to come
+    S("MOBILAB-GAS", "MobiLab: inorganic trace gases", "Inorganic trace gases (mobile)", MOBI_OWNER,
+      "time series", MOBI_QL),
+    S("MOBILAB-PARTICLES", "MobiLab: particles", "Particle measurements (mobile)", MOBI_OWNER,
+      "time series", MOBI_QL),
+    S("MOBILAB-VOC", "MobiLab: VOCs (GC)", "VOCs by gas chromatography (mobile)", MOBI_OWNER,
+      "time series", MOBI_QL),
     S("WUESTEBACH", "Wüstebach tower", "PTR-MS 4000 VOCs (ICOS CO2 and H2O fluxes as delivered)",
       "Bogena; Saathoff (KIT)", "time series"),
     S("UAS-WIND", "UAS Sinthern: wind", "3D wind profiles", "Platis, Bange (Tübingen)",
-      "time series"),
+      "external", note="All drone data are archived by the Tübingen team; we link to them."),
     S("UAS-TUBES", "UAS Sinthern: sorbent tubes, ozone", "Offline VOCs, O3", "Tillmann",
       "samples"),
     S("UAS-NO2", "UAS Sinthern: NO2 profiles", "NO2 profiles", "Sobotta (BASt)", "time series"),
-    S("FLOX-GROUND", "Airfield FLOX", "SIF reference at the airfield", "Bendig, Rascher",
-      "time series",
-      [(P + r"SIF_Data/Raw_data/Airfield_FLOX/(?P<yy>\d\d)(?P<m>\d\d)(?P<d>\d\d)/", "raw")]),
+    S("FLOX-SELHAUSEN", "FLOX Selhausen", "SIF ground reference near Forschungszentrum Jülich",
+      "Bendig, Rascher", "time series"),
     S("BIKES", "Bicycle sensors", "Low-cost air pollutant sensors", "Nölscher", "time series"),
     S("VITAL", "VITAL-II", "Doppler lidars, radiometers, profiling", "Löhnert (Cologne)",
       "external"),
@@ -210,8 +219,8 @@ CONTAINER = [
 
 # Loobos tower (ICOS NL-Loo), one row per delivered file. The files cover 1 to 15
 # August in half-hourly steps; their timestamps are CET, not UTC (see the data
-# description workbook delivered with them). The last two rows are announced in the
-# white paper but not delivered.
+# description workbook delivered with them). NH3/NO and the hyperspectral radiometer of
+# the white paper are left out: decided at the data meeting on 4 December 2026.
 LOO = A + "_Originals/Loobos/CC-Flux_NL-Loo_"      # as delivered: one file per product, CET
 LOO_DAILY = A + r"Ground/Loobos/(?P<y>\d{4})-(?P<m>\d\d)-(?P<d>\d\d)\.LOOBOS\."   # converted, see convert_loobos.py
 LOO_OWNER = "Fry, van der Molen, Ganzeveld, Holzinger (WUR / Utrecht)"
@@ -238,8 +247,6 @@ LOOBOS = [
     _loo("NO2", "NO2 (LGR)", "NO2 concentration", r"NO2\.csv"),
     _loo("VOC", "VOC (PTR-MS)", "VOC concentrations and fluxes, 19 compounds",
          r"VOC_fluxes_2026_08\.csv", span=AUG_VOC),
-    S("NH3-NO", "NH3 and NO", "Announced in the white paper", LOO_OWNER, "external"),
-    S("RADIOMETER", "Hyperspectral radiometer", "Announced in the white paper", LOO_OWNER, "external"),
 ]
 
 
@@ -256,7 +263,7 @@ PLATFORMS = [
 PLATFORM_TOKEN = {"zeppelin": "ZEP", "container": "CONT", "loobos": "LOOBOS"}
 PLATFORM_TOKENS = {   # token: what it stands for (shown in the format document)
     "ZEP": "Zeppelin", "CONT": "Cologne container", "MOBILAB": "MobiLab",
-    "UAS": "UAS at Sinthern", "AIRFIELD": "Ground instruments at Essen/Mülheim",
+    "UAS": "UAS at Sinthern", "SELHAUSEN": "Selhausen site",
     "BIKE": "Bicycle sensors", "WUEST": "Wüstebach tower", "LOOBOS": "Loobos tower",
 }
 INSTITUTION_TOKENS = {
@@ -270,12 +277,14 @@ NAME_PARTS = {   # (platform key, stream token): (platform, instrument, institut
     ("zeppelin", "PARTECTOR"): ("ZEP", "PARTECTOR", "GUF"),
     **{("container", t): ("CONT", "TRACEGAS" if t == "GAS-KIT" else t, "KIT") for t in KIT_ROWS},
     ("loobos", "VOC"): ("LOOBOS", "VOC", "UU"),
-    ("ground", "MOBILAB"): ("MOBILAB", "<INSTRUMENT>", "FZJ"),
+    ("ground", "MOBILAB-GAS"): ("MOBILAB", "<INSTRUMENT>", "FZJ"),
+    ("ground", "MOBILAB-PARTICLES"): ("MOBILAB", "<INSTRUMENT>", "FZJ"),
+    ("ground", "MOBILAB-VOC"): ("MOBILAB", "<INSTRUMENT>", "FZJ"),
     ("ground", "WUESTEBACH"): ("WUEST", "PTRMS", "KIT"),
     ("ground", "UAS-WIND"): ("UAS", "WIND", "UT"),
     ("ground", "UAS-TUBES"): ("UAS", "TUBES", "FZJ"),
     ("ground", "UAS-NO2"): ("UAS", "NO2", "BAST"),
-    ("ground", "FLOX-GROUND"): ("AIRFIELD", "FLOX", "FZJ"),
+    ("ground", "FLOX-SELHAUSEN"): ("SELHAUSEN", "FLOX", "FZJ"),
     ("ground", "BIKES"): ("BIKE", "<SENSOR>", "FZJ"),
 }
 OWN_FORMAT = {   # geospatial and external streams keep their own names
@@ -286,6 +295,7 @@ OWN_FORMAT = {   # geospatial and external streams keep their own names
     "MICASENSE": "Flight_CCMMDD_MICASENSE_<product>_<resolution>.tif",
     "GOPRO": "Imagery stays with the owner",
     "VITAL": "As delivered by VITAL-II",
+    "UAS-WIND": "Link to the Tübingen archive",
 }
 
 
@@ -299,7 +309,41 @@ def file_names(pk: str, s: Stream) -> tuple[str, str]:
 
 # Expected date of submission per stream, as the teams reply. Key = (platform
 # key, stream token), value = free text such as "15 Jan 2027". Empty = not agreed.
-EXPECTED_SUBMISSION: dict[tuple[str, str], str] = {
+EXPECTED_SUBMISSION: dict[tuple[str, str], str] = {   # data meeting, 4 December 2026
+    ('zeppelin', 'NOSEBOOM'): 'March 2027',
+    ('zeppelin', 'VOCUS'): 'March 2027',
+    ('zeppelin', 'PICARRO'): 'March 2027',
+    ('zeppelin', 'MIRO'): 'March 2027',
+    ('zeppelin', 'KOH'): 'March 2027',
+    ('zeppelin', 'GC'): 'March 2027',
+    ('zeppelin', 'PARTECTOR'): 'TBD, aim January 2027',
+    ('zeppelin', 'OPC'): 'March 2027',
+    ('zeppelin', 'FLOX'): 'March 2027',
+    ('zeppelin', 'FLIR'): 'January 2027',
+    ('zeppelin', 'MICASENSE'): 'March 2027',
+    ('zeppelin', 'GOPRO'): 'January 2027',
+    ('container', 'O3'): 'February 2027',
+    ('container', 'ICAD-NOX'): 'February 2027',
+    ('container', 'ICAD-HONO'): 'February 2027',
+    ('container', 'PICARRO-GHG'): 'February 2027',
+    ('container', 'PICARRO-HCHO'): 'February 2027',
+    ('container', 'KOH'): 'March 2027',
+    ('container', 'CARTRIDGE'): 'March 2027',
+    ('container', 'PTRMS'): 'TBD',
+    ('container', 'METEO'): 'January 2027',
+    ('container', 'GAS-KIT'): 'January 2027',
+    ('container', 'CPC'): 'January 2027',
+    ('container', 'FIDAS'): 'January 2027',
+    ('container', 'SMPS'): 'January 2027',
+    ('container', 'AE33'): 'January 2027',
+    ('ground', 'MOBILAB-GAS'): 'February 2027',
+    ('ground', 'MOBILAB-PARTICLES'): 'February 2027',
+    ('ground', 'MOBILAB-VOC'): 'April 2027',
+    ('ground', 'WUESTEBACH'): 'TBD',
+    ('ground', 'UAS-WIND'): 'Archived in Tübingen; link to follow',
+    ('ground', 'UAS-NO2'): 'Pending',
+    ('ground', 'FLOX-SELHAUSEN'): 'Can be provided',
+    ('ground', 'BIKES'): 'March 2027',
 }
 
 

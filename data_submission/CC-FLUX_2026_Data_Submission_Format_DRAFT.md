@@ -91,25 +91,25 @@ YYYY-MM-DD.PLATFORM.INSTRUMENT.INSTITUTION.csv
 | Loobos tower | Ozone | `YYYY-MM-DD.LOOBOS.O3.WUR.csv` | `Metadata.LOOBOS.O3.WUR.txt` |
 | Loobos tower | NO2 (LGR) | `YYYY-MM-DD.LOOBOS.NO2.WUR.csv` | `Metadata.LOOBOS.NO2.WUR.txt` |
 | Loobos tower | VOC (PTR-MS) | `YYYY-MM-DD.LOOBOS.VOC.UU.csv` | `Metadata.LOOBOS.VOC.UU.txt` |
-| Loobos tower | NH3 and NO | `YYYY-MM-DD.LOOBOS.NH3-NO.WUR.csv` | `Metadata.LOOBOS.NH3-NO.WUR.txt` |
-| Loobos tower | Hyperspectral radiometer | `YYYY-MM-DD.LOOBOS.RADIOMETER.WUR.csv` | `Metadata.LOOBOS.RADIOMETER.WUR.txt` |
-| Mobile, Wüstebach and UAS | MobiLab | `YYYY-MM-DD.MOBILAB.<INSTRUMENT>.FZJ.csv` | `Metadata.MOBILAB.<INSTRUMENT>.FZJ.txt` |
+| Mobile, Wüstebach and UAS | MobiLab: inorganic trace gases | `YYYY-MM-DD.MOBILAB.<INSTRUMENT>.FZJ.csv` | `Metadata.MOBILAB.<INSTRUMENT>.FZJ.txt` |
+| Mobile, Wüstebach and UAS | MobiLab: particles | `YYYY-MM-DD.MOBILAB.<INSTRUMENT>.FZJ.csv` | `Metadata.MOBILAB.<INSTRUMENT>.FZJ.txt` |
+| Mobile, Wüstebach and UAS | MobiLab: VOCs (GC) | `YYYY-MM-DD.MOBILAB.<INSTRUMENT>.FZJ.csv` | `Metadata.MOBILAB.<INSTRUMENT>.FZJ.txt` |
 | Mobile, Wüstebach and UAS | Wüstebach tower | `YYYY-MM-DD.WUEST.PTRMS.KIT.csv` | `Metadata.WUEST.PTRMS.KIT.txt` |
-| Mobile, Wüstebach and UAS | UAS Sinthern: wind | `YYYY-MM-DD.UAS.WIND.UT.csv` | `Metadata.UAS.WIND.UT.txt` |
+| Mobile, Wüstebach and UAS | UAS Sinthern: wind | `Link to the Tübingen archive` | `README per product` |
 | Mobile, Wüstebach and UAS | UAS Sinthern: sorbent tubes, ozone | `YYYY-MM-DD.UAS.TUBES.FZJ.csv` | `Metadata.UAS.TUBES.FZJ.txt` |
 | Mobile, Wüstebach and UAS | UAS Sinthern: NO2 profiles | `YYYY-MM-DD.UAS.NO2.BAST.csv` | `Metadata.UAS.NO2.BAST.txt` |
-| Mobile, Wüstebach and UAS | Airfield FLOX | `YYYY-MM-DD.AIRFIELD.FLOX.FZJ.csv` | `Metadata.AIRFIELD.FLOX.FZJ.txt` |
+| Mobile, Wüstebach and UAS | FLOX Selhausen | `YYYY-MM-DD.SELHAUSEN.FLOX.FZJ.csv` | `Metadata.SELHAUSEN.FLOX.FZJ.txt` |
 | Mobile, Wüstebach and UAS | Bicycle sensors | `YYYY-MM-DD.BIKE.<SENSOR>.FZJ.csv` | `Metadata.BIKE.<SENSOR>.FZJ.txt` |
 | Mobile, Wüstebach and UAS | VITAL-II | `As delivered by VITAL-II` | `README per product` |
 
-**Platform tokens:** `ZEP` (Zeppelin), `CONT` (Cologne container), `MOBILAB` (MobiLab), `UAS` (UAS at Sinthern), `AIRFIELD` (Ground instruments at Essen/Mülheim), `BIKE` (Bicycle sensors), `WUEST` (Wüstebach tower), `LOOBOS` (Loobos tower).
+**Platform tokens:** `ZEP` (Zeppelin), `CONT` (Cologne container), `MOBILAB` (MobiLab), `UAS` (UAS at Sinthern), `SELHAUSEN` (Selhausen site), `BIKE` (Bicycle sensors), `WUEST` (Wüstebach tower), `LOOBOS` (Loobos tower).
 
 **Institution tokens:** `FZJ` (Forschungszentrum Jülich), `KIT` (Karlsruhe Institute of Technology), `GUF` (Goethe University Frankfurt), `UOC` (University of Cologne), `UT` (University of Tübingen), `BAST` (Federal Highway Research Institute), `WUR` (Wageningen University), `UU` (Utrecht University).
 <!-- NAMES:END -->
 
 ## 4. Time series
 
-**Rule 1. CSV.** Comma separated, period as the decimal separator. No semicolons, no decimal commas, no tab-separated or Excel files. HDF5 is accepted for size distributions and spectra; the layout will follow the SAPHFIRE one (flat, one dataset per quantity, a `units` attribute on each).
+**Rule 1. CSV, HDF5 or NetCDF.** CSV is comma separated with a period as the decimal separator: no semicolons, no decimal commas, no tab-separated or Excel files. HDF5 (`.h5`) and NetCDF (`.nc`) are accepted as well, with the same file name and the layout used for SAPHIR and SAPHFIRE (flat, one dataset or variable per quantity, a `units` attribute on each). An HDF5 or NetCDF file carries its metadata inside, as global attributes with the keys of section 7, so no separate metadata file is needed. The archive returns the data in the format they were submitted in.
 
 **Rule 2. Time is UTC.** The first column is named `time_utc`:
 
@@ -183,6 +183,7 @@ instrument         = VOCUS
 institution        = FZJ
 data_level         = preliminary        # preliminary or final
 instrument_long    = Vocus PTR-ToF-MS, Tofwerk
+instrument_serial  = serial number or other unique identifier of the instrument
 measured_quantities = VOCs and OVOCs, mixing ratios
 pi_name            = Firstname Lastname
 pi_email           = f.lastname@institute.org
@@ -219,7 +220,7 @@ The `coauthors` line is how author lists for data papers are built. Please give 
 
 1. **File naming.** Is a separate platform field acceptable, or should platform and instrument be one token?
 2. **Position reference.** Who owns the noseboom data, and is the raw or the processed version the reference?
-3. **Vocus data volume.** A full 10 Hz peak list per flight is large as CSV. HDF5 may be the better default for the Vocus.
+3. **HDF5 and NetCDF layout.** Agreed at the data meeting on 4 December 2026 that both are accepted for input and output with the metadata inside. The exact attribute names still need to be written down, starting from the SAPHIR and SAPHFIRE files.
 4. **Lag time.** Should teams deliver lag-corrected data, or should lags be determined centrally against the vertical wind?
 5. **Release.** The white paper commits to release through FZJ and earth-data.de. If that portal prescribes a format or metadata set, the archive format should carry those fields from the start.
-6. **Deadlines.** Dates for the first preliminary submission and for final data.
+6. **Deadlines.** Expected submission dates were collected at the data meeting on 4 December 2026 and are shown on the status page. Open: Partector, Fusion PTR-MS, Wüstebach, BASt.

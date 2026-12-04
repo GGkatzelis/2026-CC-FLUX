@@ -262,7 +262,7 @@ read by a tool that checks it and writes a harmonised copy into the archive, so 
 <h3>Time series</h3>
 <p>Vocus, Picarro, MIRO, kOH, Partector, OPC, FLOX, noseboom, container, MobiLab, UAS.</p>
 <ul>
-<li>CSV, one file per instrument per UTC day</li>
+<li>CSV, HDF5 or NetCDF, one file per instrument per UTC day</li>
 <li>First column <code>time_utc</code>, UTC only</li>
 <li>Unit in every column name: <code>NO2 [ppbv]</code></li>
 <li>Native time resolution, no averaging</li>
@@ -282,8 +282,8 @@ read by a tool that checks it and writes a harmonised copy into the archive, so 
 <h3>Geospatial and external</h3>
 <p>FLIR, MicaSense, land cover, NDVI, tree species; Loobos, W&uuml;stebach, VITAL-II.</p>
 <ul>
-<li>Kept in their own format (GeoTIFF, GeoPackage, ICOS files)</li>
-<li>Checked for naming, coverage and a description file only</li>
+<li>Uploaded in their own format (GeoTIFF, GeoPackage, ICOS files)</li>
+<li>Tabular files are converted on our side where units and time zone are documented; originals are kept</li>
 <li>Raw imagery stays with the owner; products go to Sciebo</li>
 </ul>
 </div>
@@ -309,7 +309,7 @@ position comes from the noseboom file. Platforms with their own GPS (MobiLab, UA
 <li><b>Lag time is stated.</b> The metadata says whether the inlet delay has been removed and how large it is.</li>
 <li><b>Preliminary or final is stated.</b> A newer upload of the same file becomes a new version; earlier
 versions are kept.</li>
-<li><b>One metadata file per instrument</b> with PI, co-authors, calibration and uncertainty. The author list
+<li><b>One metadata file per instrument</b> with PI, co-authors, instrument serial number, calibration and uncertainty. HDF5 and NetCDF files carry the same metadata inside. The author list
 for data papers is built from it.</li>
 </ul>
 </div>
@@ -331,9 +331,9 @@ Geospatial products and external standards keep their own names.</p>
 <ol>
 <li>Is the stream list complete and are the responsible people right?</li>
 <li>Do we adopt the file naming and the three data classes as proposed?</li>
-<li>Who owns the noseboom data, and which version (raw or processed) is the reference for position and wind?</li>
+<li>Which noseboom version (raw or processed) is the reference for position and wind?</li>
 <li>Which ground platforms ran in October?</li>
-<li>An expected submission date for every data stream (the empty column in the tables above).</li>
+<li>Expected submission dates still open: Partector, Fusion PTR-MS, W&uuml;stebach, BASt, and the rows marked &ldquo;to be agreed&rdquo;.</li>
 </ol>
 </div>
 <div class="card">

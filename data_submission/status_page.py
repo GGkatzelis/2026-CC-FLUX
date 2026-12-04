@@ -287,6 +287,22 @@ def to_pdf(page, pdf) -> bool:
     return pdf.exists()
 
 
+def redirect_page() -> str:
+    """The HTML on sciebo: it opens the online page, so it is never out of date."""
+    url = E(settings.PAGES_URL)
+    return f"""<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta http-equiv="refresh" content="0; url={url}">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CC-FLUX 2026 Data Status</title>
+<script>location.replace("{url}");</script>
+<style>body{{font-family:Segoe UI,Arial,sans-serif;margin:40px 16px;background:#fff;color:#1f2328}}
+a{{color:#0b5cad}}</style></head>
+<body><h1>CC-FLUX 2026 data status</h1>
+<p>Opening the live status page: <a href="{url}">{url}</a></p></body></html>
+"""
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--publish", action="store_true", help="also copy the page into the sciebo folder")
@@ -303,7 +319,10 @@ if __name__ == "__main__":
         dest = settings.DATA                     # next to Incoming and Archive
         todo = [out, settings.FORMAT_DRAFT] + ([pdf] if made_pdf else [])
         for src in todo:
-            shutil.copyfile(src, dest / src.name)
+            if src == out:      # as for SAPHFIRE: the sciebo HTML only forwards to the online page
+                (dest / src.name).write_text(redirect_page(), encoding="utf-8")
+            else:
+                shutil.copyfile(src, dest / src.name)
             print(f"copied to {dest / src.name}")
             stale = settings.SCIEBO_ROOT / src.name      # earlier copies sat in the root
             if stale.exists():
