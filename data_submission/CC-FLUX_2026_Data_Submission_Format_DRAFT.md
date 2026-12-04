@@ -26,10 +26,10 @@ For your first upload, send **one single day** and say so, before converting the
 
 | Class | Typical data | What you deliver |
 |---|---|---|
-| **Time series** | Vocus, Picarro, MIRO, kOH, Partector, OPC, FLOX, noseboom, container instruments, MobiLab, UAS wind and NO2 | CSV as in sections 3 and 4 |
-| **Samples** | GC sorbent tubes, cartridges, UAS tubes | CSV as in sections 3 and 5 |
+| **Time series** | Vocus, Picarro, MIRO, kOH, Partector, OPC, FLOX, noseboom, container instruments, MobiLab, UAS NO2 | CSV as in sections 3 and 4 |
+| **Samples** | GC sorbent tubes, cartridges | CSV as in sections 3 and 5 |
 | **Geospatial** | FLIR, MicaSense, land cover, NDVI, tree species | Your own format, as in section 6 |
-| **External standard** | Loobos and Wüstebach ICOS files, VITAL-II | As delivered, as in section 6 |
+| **External standard** | Loobos and Wüstebach ICOS files; VITAL-II and UAS wind (linked, kept in their own archives) | As delivered, as in section 6 |
 
 Flux products (wavelet fluxes along flight legs, footprints) are not covered yet. Their format will be defined once the first flux calculations exist.
 
@@ -96,20 +96,21 @@ YYYY-MM-DD.PLATFORM.INSTRUMENT.INSTITUTION.csv
 | Mobile, Wüstebach and UAS | MobiLab: VOCs (GC) | `YYYY-MM-DD.MOBILAB.<INSTRUMENT>.FZJ.csv` | `Metadata.MOBILAB.<INSTRUMENT>.FZJ.txt` |
 | Mobile, Wüstebach and UAS | Wüstebach tower | `YYYY-MM-DD.WUEST.PTRMS.KIT.csv` | `Metadata.WUEST.PTRMS.KIT.txt` |
 | Mobile, Wüstebach and UAS | UAS Sinthern: wind | `Link to the Tübingen archive` | `README per product` |
-| Mobile, Wüstebach and UAS | UAS Sinthern: sorbent tubes, ozone | `YYYY-MM-DD.UAS.TUBES.FZJ.csv` | `Metadata.UAS.TUBES.FZJ.txt` |
 | Mobile, Wüstebach and UAS | UAS Sinthern: NO2 profiles | `YYYY-MM-DD.UAS.NO2.BAST.csv` | `Metadata.UAS.NO2.BAST.txt` |
+| Mobile, Wüstebach and UAS | BASt: additional measurements | `YYYY-MM-DD.MOBILAB.<INSTRUMENT>.BAST.csv` | `Metadata.MOBILAB.<INSTRUMENT>.BAST.txt` |
+| Mobile, Wüstebach and UAS | FLOX at the airfield | `YYYY-MM-DD.AIRFIELD.FLOX.FZJ.csv` | `Metadata.AIRFIELD.FLOX.FZJ.txt` |
 | Mobile, Wüstebach and UAS | FLOX Selhausen | `YYYY-MM-DD.SELHAUSEN.FLOX.FZJ.csv` | `Metadata.SELHAUSEN.FLOX.FZJ.txt` |
 | Mobile, Wüstebach and UAS | Bicycle sensors | `YYYY-MM-DD.BIKE.<SENSOR>.FZJ.csv` | `Metadata.BIKE.<SENSOR>.FZJ.txt` |
-| Mobile, Wüstebach and UAS | VITAL-II | `As delivered by VITAL-II` | `README per product` |
+| Mobile, Wüstebach and UAS | VITAL-II | `Link to the VITAL-II data` | `README per product` |
 
-**Platform tokens:** `ZEP` (Zeppelin), `CONT` (Cologne container), `MOBILAB` (MobiLab), `UAS` (UAS at Sinthern), `SELHAUSEN` (Selhausen site), `BIKE` (Bicycle sensors), `WUEST` (Wüstebach tower), `LOOBOS` (Loobos tower).
+**Platform tokens:** `ZEP` (Zeppelin), `CONT` (Cologne container), `MOBILAB` (MobiLab), `UAS` (UAS at Sinthern), `AIRFIELD` (Airfield (ground)), `SELHAUSEN` (Selhausen site), `BIKE` (Bicycle sensors), `WUEST` (Wüstebach tower), `LOOBOS` (Loobos tower).
 
 **Institution tokens:** `FZJ` (Forschungszentrum Jülich), `KIT` (Karlsruhe Institute of Technology), `GUF` (Goethe University Frankfurt), `UOC` (University of Cologne), `UT` (University of Tübingen), `BAST` (Federal Highway Research Institute), `WUR` (Wageningen University), `UU` (Utrecht University).
 <!-- NAMES:END -->
 
 ## 4. Time series
 
-**Rule 1. CSV, HDF5 or NetCDF.** CSV is comma separated with a period as the decimal separator: no semicolons, no decimal commas, no tab-separated or Excel files. HDF5 (`.h5`) and NetCDF (`.nc`) are accepted as well, with the same file name and the layout used for SAPHIR and SAPHFIRE (flat, one dataset or variable per quantity, a `units` attribute on each). An HDF5 or NetCDF file carries its metadata inside, as global attributes with the keys of section 7, so no separate metadata file is needed. The archive returns the data in the format they were submitted in.
+**Rule 1. CSV, HDF5 or NetCDF.** CSV is comma separated with a period as the decimal separator: no semicolons, no decimal commas, no tab-separated or Excel files. HDF5 (`.h5`) and NetCDF (`.nc`) are accepted as well, with the same file name and the layout used for SAPHIR and SAPHFIRE (flat, one dataset or variable per quantity, a `units` attribute on each). An HDF5 or NetCDF file carries its metadata inside, as global attributes with the keys of section 7, so no separate metadata file is needed. The archive provides every time series as CSV and as NetCDF4 (`.nc`), written on our side from whichever format was submitted. A NetCDF4 file is an HDF5 file, so the same file opens with NetCDF tools and with HDF5 tools. It holds a `time` coordinate (seconds since 1970-01-01 00:00:00 UTC), one variable per quantity with `units` and `long_name`, and every field of the metadata file of section 7 as a global attribute, together with the source file and the conversion history. The data and the description of the instrument therefore travel in one file.
 
 **Rule 2. Time is UTC.** The first column is named `time_utc`:
 
@@ -220,7 +221,7 @@ The `coauthors` line is how author lists for data papers are built. Please give 
 
 1. **File naming.** Is a separate platform field acceptable, or should platform and instrument be one token?
 2. **Position reference.** Who owns the noseboom data, and is the raw or the processed version the reference?
-3. **HDF5 and NetCDF layout.** Agreed at the data meeting on 4 December 2026 that both are accepted for input and output with the metadata inside. The exact attribute names still need to be written down, starting from the SAPHIR and SAPHFIRE files.
+3. **HDF5 and NetCDF layout.** Agreed at the data meeting on 4 December 2026 that both are accepted for input and output with the metadata inside. The archive writes NetCDF4 as described under rule 1 (`to_netcdf.py`); the Loobos files are the first case. Open: whether submitted HDF5 and NetCDF files must use exactly these attribute names.
 4. **Lag time.** Should teams deliver lag-corrected data, or should lags be determined centrally against the vertical wind?
 5. **Release.** The white paper commits to release through FZJ and earth-data.de. If that portal prescribes a format or metadata set, the archive format should carry those fields from the start.
 6. **Deadlines.** Expected submission dates were collected at the data meeting on 4 December 2026 and are shown on the status page. Open: Partector, Fusion PTR-MS, Wüstebach, BASt.

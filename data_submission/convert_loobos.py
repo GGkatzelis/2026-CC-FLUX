@@ -5,7 +5,8 @@ the units in a description workbook. This script
 
   1. moves the delivered files (data, description workbook, figures) to  Archive - Download/_Originals/Loobos/
      (rename only, logged to sciebo_state/moves_<time>.csv), and
-  2. writes one file per UTC day and product to  Archive - Download/Ground/Loobos/
+  2. writes one file per UTC day and product to  Archive - Download/Ground/Loobos/,
+     as CSV and as NetCDF4 with the metadata inside (see to_netcdf.py),
      plus one metadata file per product to  Archive - Download/Metadata/.
 
 Only products whose columns all have a unit in the workbook are converted. Units are
@@ -25,6 +26,7 @@ import openpyxl
 
 import campaign as C
 import settings
+import to_netcdf
 
 GROUND = settings.ARCHIVE / "Ground" / "Loobos"
 ORIGINALS = settings.ARCHIVE / "_Originals" / "Loobos"
@@ -158,6 +160,8 @@ def convert(token: str, apply: bool) -> None:
         f"references         = see _Originals/Loobos/{WORKBOOK}, sheet Description",
         "comments           = " + " ".join(comments),
         ""]), encoding="utf-8")
+    for day in sorted(days):                     # the same data as NetCDF4, metadata inside
+        to_netcdf.convert(GROUND / pattern.format(date=day), METADATA)
 
 
 if __name__ == "__main__":

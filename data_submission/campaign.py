@@ -142,8 +142,6 @@ ZEPPELIN = [
       ]),
     S("OPC", "OPC-N3 (x2)", "Particle size distribution", "Dey; Frankfurt team to be confirmed", "time series"),
     S("FLOX", "AirFLOX", "Solar-induced fluorescence (SIF)", "Dey (Bendig, Rascher)", "time series", [
-        # the same instrument was also run on the ground at the airfield
-        (P + r"SIF_Data/Raw_data/Airfield_FLOX/(?P<yy>\d\d)(?P<m>\d\d)(?P<d>\d\d)/", "raw"),
         (P + r"SIF_Data/(FLUO|FULL)/(?P<yy>\d\d)(?P<m>\d\d)(?P<d>\d\d)/", "raw"),
         (P + r"SIF_Data/Raw_data/(FLUO|FULL)_(?P<yy>\d\d)(?P<m>\d\d)(?P<d>\d\d)/", "raw"),
         (P + r"SIF_Data/Raw_data/Telemetry_data/Aug_(?P<d>\d\d)_2026_FLOX", "log", {"month": 8}),
@@ -183,14 +181,19 @@ GROUND = [
       "Bogena; Saathoff (KIT)", "time series"),
     S("UAS-WIND", "UAS Sinthern: wind", "3D wind profiles", "Platis, Bange (Tübingen)",
       "external", note="All drone data are archived by the Tübingen team; we link to them."),
-    S("UAS-TUBES", "UAS Sinthern: sorbent tubes, ozone", "Offline VOCs, O3", "Tillmann",
-      "samples"),
     S("UAS-NO2", "UAS Sinthern: NO2 profiles", "NO2 profiles", "Sobotta (BASt)", "time series"),
+    S("BAST-EXTRA", "BASt: additional measurements",
+      "Further measurements related to the MobiLab drives, to be specified",
+      "Sobotta (BASt)", "time series"),
+    # three FLOX systems: one on the Zeppelin (AirFLOX) and two on the ground
+    S("FLOX-AIRFIELD", "FLOX at the airfield", "SIF ground reference at the airfield",
+      "Dey (Bendig, Rascher)", "time series",
+      [(P + r"SIF_Data/Raw_data/Airfield_FLOX/(?P<yy>\d\d)(?P<m>\d\d)(?P<d>\d\d)/", "raw")]),
     S("FLOX-SELHAUSEN", "FLOX Selhausen", "SIF ground reference near Forschungszentrum Jülich",
       "Bendig, Rascher", "time series"),
     S("BIKES", "Bicycle sensors", "Low-cost air pollutant sensors", "Nölscher", "time series"),
     S("VITAL", "VITAL-II", "Doppler lidars, radiometers, profiling", "Löhnert (Cologne)",
-      "external"),
+      "external", note="VITAL-II keeps its own data archive; we link to it."),
 ]
 
 # Cologne container, one row per instrument. The FZJ rack rows follow what the
@@ -263,7 +266,7 @@ PLATFORMS = [
 PLATFORM_TOKEN = {"zeppelin": "ZEP", "container": "CONT", "loobos": "LOOBOS"}
 PLATFORM_TOKENS = {   # token: what it stands for (shown in the format document)
     "ZEP": "Zeppelin", "CONT": "Cologne container", "MOBILAB": "MobiLab",
-    "UAS": "UAS at Sinthern", "SELHAUSEN": "Selhausen site",
+    "UAS": "UAS at Sinthern", "AIRFIELD": "Airfield (ground)", "SELHAUSEN": "Selhausen site",
     "BIKE": "Bicycle sensors", "WUEST": "Wüstebach tower", "LOOBOS": "Loobos tower",
 }
 INSTITUTION_TOKENS = {
@@ -282,8 +285,9 @@ NAME_PARTS = {   # (platform key, stream token): (platform, instrument, institut
     ("ground", "MOBILAB-VOC"): ("MOBILAB", "<INSTRUMENT>", "FZJ"),
     ("ground", "WUESTEBACH"): ("WUEST", "PTRMS", "KIT"),
     ("ground", "UAS-WIND"): ("UAS", "WIND", "UT"),
-    ("ground", "UAS-TUBES"): ("UAS", "TUBES", "FZJ"),
     ("ground", "UAS-NO2"): ("UAS", "NO2", "BAST"),
+    ("ground", "BAST-EXTRA"): ("MOBILAB", "<INSTRUMENT>", "BAST"),
+    ("ground", "FLOX-AIRFIELD"): ("AIRFIELD", "FLOX", "FZJ"),
     ("ground", "FLOX-SELHAUSEN"): ("SELHAUSEN", "FLOX", "FZJ"),
     ("ground", "BIKES"): ("BIKE", "<SENSOR>", "FZJ"),
 }
@@ -294,7 +298,7 @@ OWN_FORMAT = {   # geospatial and external streams keep their own names
     "FLIR": "Flight_CCMMDD_FLIR_<product>_<resolution>.tif",
     "MICASENSE": "Flight_CCMMDD_MICASENSE_<product>_<resolution>.tif",
     "GOPRO": "Imagery stays with the owner",
-    "VITAL": "As delivered by VITAL-II",
+    "VITAL": "Link to the VITAL-II data",
     "UAS-WIND": "Link to the Tübingen archive",
 }
 
@@ -342,6 +346,10 @@ EXPECTED_SUBMISSION: dict[tuple[str, str], str] = {   # data meeting, 4 December
     ('ground', 'WUESTEBACH'): 'TBD',
     ('ground', 'UAS-WIND'): 'Archived in Tübingen; link to follow',
     ('ground', 'UAS-NO2'): 'Pending',
+    ('ground', 'BAST-EXTRA'): 'Pending',
+    ('ground', 'VITAL'): 'Own archive; link to follow',
+    **{('loobos', t): 'February 2027 (final)'
+       for t in ('FLUXES', 'METEO', 'METEOSENS', 'AUXDATA', 'O3', 'NO2', 'VOC')},
     ('ground', 'FLOX-SELHAUSEN'): 'Can be provided',
     ('ground', 'BIKES'): 'March 2027',
 }
